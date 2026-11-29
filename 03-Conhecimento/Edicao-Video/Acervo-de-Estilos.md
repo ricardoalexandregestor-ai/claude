@@ -10,6 +10,7 @@ Três identidades prontas. Todas mantêm: rosto livre, logo durante o vídeo, ca
 |---|---|---|---|---|---|---|
 | **RA Premium** | autoridade, conteúdo educativo | azul-marinho + dourado, títulos serifa itálica + caixa alta, etiquetas com ícone | caixa dourada na palavra falada | slideleft, zoomin, fadewhite, Ken Burns em imagens de IA | lo-fi / tech | `estilo_ra.py`, [[Estilo-RA]], `plano-exemplo-vd01.json` |
 | **Editorial Papel** | institucional, lista de serviços | fundo de papel creme, vídeo num cartão com borda preta e sombra dura, tarjas tortas, polaroids | marcador amarelo (pacote Fábrica) | coverleft / revealup / coverup ("virar página") | lo-fi | `estilo_papel.py` + `receitas.py` do pacote, `plano-exemplo-papel.json` |
+| **Executivo Cinematográfico** (preferido para institucional) | serviços, apresentação da agência, público empresarial | preto/grafite + dourado, cenas em ação em câmera lenta com cor escura, degradê embaixo, tipografia fina (nº 01/06 + fio dourado), vazamento de luz quente nas viradas, brilho passando na logo | discreta: branca, palavra falada em dourado, sem caixa | cortes no tempo da música + luz | cinematográfica corporativa (piano + cordas, 100 BPM) | `estilo_executivo.py`, `plano-exemplo-executivo.json` |
 | **Cinema + WhatsApp** | anúncio direto com CTA de WhatsApp | cor de cinema (sombras azuladas, luz quente), granulado, vinheta, glitch RGB | Anton gigante, palavra falada em verde #25D366 | slide rápido + glitch, fadeblack no cartão | trap/pop 125 BPM | `estilo_cinema.py`, `plano-exemplo-cinema.json` |
 
 ## Peças por estilo
@@ -28,3 +29,8 @@ Três identidades prontas. Todas mantêm: rosto livre, logo durante o vídeo, ca
 - Tela dividida (split-screen) com palavra-chave em tipografia gigante na metade de baixo.
 - Estilo "Documentário": barras pretas finas, legenda pequena em caixa baixa, transições em corte seco.
 - Estilo "Neon tech": fundo escuro, contornos neon, ícones de dados animados.
+
+## Regras do Ricardo (29/11)
+- **Não misturar vídeos**: cada pasta = um vídeo, só com as falas do roteiro dela. Se faltar fala, cobrir com cenas dele em ação (sem som) e tipografia, nunca com fala de outro assunto.
+- **Tom profissional**: nada de adesivo, rabisco, confete ou som "de desenho". Preferir o Executivo Cinematográfico ou o RA Premium para trabalho.
+- **Capa**: fazer a capa de todo Reels (frame dele com cor tratada, monograma + "RICARDO ALEXANDRE · ESTRATEGISTA DIGITAL" no topo, frase em serifa itálica, título branco e a palavra-chave numa faixa dourada com texto azul-marinho).
