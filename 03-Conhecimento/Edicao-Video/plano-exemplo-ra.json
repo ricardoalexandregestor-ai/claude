@@ -1,0 +1,227 @@
+{
+ "base": "video1/base_ra.mp4",
+ "saida": "video1/final.mp4",
+ "trabalho": "video1/trabalho_ra",
+ "legenda": {
+  "palavras": "video1/palavras_corte.json",
+  "y": 1300,
+  "esconde": [
+   [
+    19.4,
+    22.0
+   ],
+   [
+    26.85,
+    29.95
+   ],
+   [
+    32.0,
+    36.3
+   ],
+   [
+    41.95,
+    45.3
+   ],
+   [
+    50.0,
+    60
+   ]
+  ]
+ },
+ "pecas": [
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "“não preciso de gerenciamento…”",
+    "titulo": "Eu mesmo faço"
+   },
+   "em": 0.1,
+   "dur": 2.9,
+   "som": "whoosh"
+  },
+  {
+   "tipo": "nome",
+   "args": {
+    "nome": "Ricardo Alexandre",
+    "cargo": "Estrategista digital"
+   },
+   "em": 3.2,
+   "dur": 3.6,
+   "som": "click"
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "erros que",
+    "titulo": "Todo mundo comete"
+   },
+   "em": 8.75,
+   "dur": 2.75,
+   "som": "swish"
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "primeiro erro",
+    "titulo": "Texto demais"
+   },
+   "em": 11.6,
+   "dur": 4.95,
+   "som": "whoosh"
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "segundo erro",
+    "titulo": "Público mal definido"
+   },
+   "em": 16.8,
+   "dur": 5.2,
+   "som": "whoosh"
+  },
+  {
+   "tipo": "pilulas",
+   "args": {
+    "itens": [
+     "Fala com todo mundo",
+     "Não vende pra ninguém"
+    ],
+    "tempos": [
+     0.05,
+     1.4
+    ]
+   },
+   "em": 19.45,
+   "dur": 2.55,
+   "som": "pop"
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "terceiro erro",
+    "titulo": "Investimento sem estratégia"
+   },
+   "em": 22.1,
+   "dur": 7.8,
+   "som": "whoosh"
+  },
+  {
+   "tipo": "pilulas",
+   "args": {
+    "itens": [
+     "Depende do nicho",
+     "Existe valor mínimo"
+    ],
+    "tempos": [
+     0.05,
+     1.5
+    ]
+   },
+   "em": 26.9,
+   "dur": 3.05,
+   "som": "pop"
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "quarto erro",
+    "titulo": "Não analisar concorrentes"
+   },
+   "em": 30.05,
+   "dur": 7.7,
+   "som": "whoosh"
+  },
+  {
+   "tipo": "pilulas",
+   "args": {
+    "itens": [
+     "Quanto o mercado investe",
+     "Como ele se posiciona"
+    ],
+    "tempos": [
+     1.1,
+     2.8
+    ]
+   },
+   "em": 32.0,
+   "dur": 4.3,
+   "som": "pop"
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "o mais importante",
+    "titulo": "Conteúdo fraco"
+   },
+   "em": 37.9,
+   "dur": 7.0,
+   "som": "impact"
+  },
+  {
+   "tipo": "pilulas",
+   "args": {
+    "itens": [
+     "Não chamou atenção",
+     "Não teve curiosidade",
+     "Não entrega valor"
+    ],
+    "tempos": [
+     0.05,
+     1.05,
+     2.25
+    ]
+   },
+   "em": 42.0,
+   "dur": 3.3,
+   "som": "pop"
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "tráfego pago",
+    "titulo": "Não é só apertar o botão"
+   },
+   "em": 46.95,
+   "dur": 3.05,
+   "som": "whoosh"
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "titulo": "Estratégia é"
+   },
+   "em": 50.05,
+   "dur": 4.65,
+   "som": "swish"
+  },
+  {
+   "tipo": "pilulas",
+   "args": {
+    "itens": [
+     "Teste",
+     "Otimização",
+     "Organização"
+    ],
+    "tempos": [
+     0.85,
+     1.45,
+     3.55
+    ]
+   },
+   "em": 50.05,
+   "dur": 4.65
+  },
+  {
+   "deco": "confete",
+   "em": 55.0
+  }
+ ],
+ "sons": [
+  {
+   "som": "ding",
+   "em": 55.1,
+   "db": -14
+  }
+ ],
+ "_nota": "Exemplo real (Reels 5 erros do tráfego, 29/11/2026). Tempos em segundos do corte.mp4."
+}
