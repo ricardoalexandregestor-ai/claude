@@ -67,3 +67,11 @@ Exemplo completo de plano: [[plano-exemplo-ra.json]].
 - Rodar a detecção de rosto **por segundo**, não só o resumo: a pessoa senta e levanta e o rosto muda de altura.
 - `recorte.py`: o limiar mínimo de -45 dB evita que o áudio limpo demais faça respiração contar como voz.
 - Conferir se os clipes seguem o roteiro antes de editar (no vd01 só um seguia) e perguntar ao Ricardo.
+
+## Locução coberta com IA (vd01 IA, 29/11)
+- Trecho em que o Ricardo lê o celular = locução: cobrir com **imagens geradas no Magnific** (plano grátis: 20 imagens/dia, 9:16, prompts "navy blue + gold, no faces, no text") e com B-roll dele em ação.
+- Cada imagem com **Ken Burns** (`zoompan` 1,0→1,14 ou inverso + pan leve), uma imagem por ideia da frase, trocando com `xfade` de 0,25 s (smoothleft, slideup, zoomin, smoothup, circleopen) e swish baixinho.
+- Transição para a locução com `fadewhite` + som "impact".
+- O download das imagens precisa do host `pikaso.cdnpk.net` liberado na rede da nuvem (já liberado no ambiente "Default 01").
+- Música por vídeo, combinando com o tema: tecnologia/IA → synth arpeggio, 110 BPM (vidIQ, 25 créditos).
+- Etiqueta única em destaque (`pilulas` com 1 item) para cada benefício falado; letra no máximo 36 px para frases de até 28 caracteres.

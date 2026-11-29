@@ -1,13 +1,13 @@
 {
- "base": "vd01/base.mp4",
- "saida": "vd01/final_voz.mp4",
- "trabalho": "vd01/trabalho",
+ "base": "vd01b/base.mp4",
+ "saida": "vd01b/final_voz.mp4",
+ "trabalho": "vd01b/trabalho",
  "legenda": {
-  "palavras": "vd01/palavras_vd01.json",
+  "palavras": "vd01b/palavras.json",
   "y": 1300,
   "esconde": [
    [
-    36.3,
+    33.2,
     60
    ]
   ]
@@ -16,56 +16,23 @@
   {
    "tipo": "titulo",
    "args": {
-    "kicker": "está precisando investir no",
-    "titulo": "Marketing digital da sua empresa?"
+    "kicker": "hoje, a",
+    "titulo": "Inteligência artificial"
    },
    "em": 0.1,
-   "dur": 2.75,
+   "dur": 3.11,
    "y": 240,
    "som": "whoosh"
   },
   {
    "tipo": "titulo",
    "args": {
-    "kicker": "comigo você",
-    "titulo": "Encontra"
+    "kicker": "mas será que ela é",
+    "titulo": "Suficiente?"
    },
-   "em": 3.25,
-   "dur": 6.5,
-   "y": 250
-  },
-  {
-   "tipo": "pilulas",
-   "args": {
-    "itens": [
-     "Consultoria especializada",
-     "Profissionais graduados",
-     "Gestão de mídias sociais",
-     "Criativos",
-     "Captação e edição de vídeos",
-     "Tráfego pago"
-    ],
-    "icones": [
-     "check",
-     "check",
-     "check",
-     "check",
-     "check",
-     "check"
-    ],
-    "px": 30,
-    "tempos": [
-     0.5,
-     1.2,
-     1.9,
-     2.6,
-     3.3,
-     4.0
-    ]
-   },
-   "em": 3.3,
-   "dur": 6.45,
-   "y": 1090
+   "em": 3.26,
+   "dur": 3.14,
+   "y": 240
   },
   {
    "tipo": "titulo",
@@ -74,7 +41,7 @@
     "titulo": "Pode te ajudar",
     "fundo": true
    },
-   "em": 11.38,
+   "em": 8.21,
    "dur": 1.87,
    "y": 880
   },
@@ -101,7 +68,7 @@
      4.65
     ]
    },
-   "em": 13.3,
+   "em": 10.13,
    "dur": 5.64,
    "y": 900
   },
@@ -112,7 +79,7 @@
     "titulo": "Grande diferença",
     "fundo": true
    },
-   "em": 19.49,
+   "em": 16.32,
    "dur": 1.29,
    "y": 900
   },
@@ -133,7 +100,7 @@
      0.96
     ]
    },
-   "em": 20.83,
+   "em": 17.66,
    "dur": 3.01,
    "y": 950
   },
@@ -144,9 +111,9 @@
     "titulo": "Substituir o humano",
     "fundo": true
    },
-   "em": 24.53,
-   "dur": 3.33,
-   "y": 900
+   "em": 21.36,
+   "dur": 3.31,
+   "y": 990
   },
   {
    "tipo": "titulo",
@@ -155,150 +122,151 @@
     "titulo": "Tecnologia",
     "fundo": true
    },
-   "em": 27.91,
-   "dur": 1.69,
-   "y": 900
+   "em": 24.82,
+   "dur": 1.6,
+   "y": 1080
   },
   {
    "tipo": "pilulas",
    "args": {
     "itens": [
-     "Trabalhar melhor",
-     "Decisões mais inteligentes",
+     "Trabalhar melhor"
+    ],
+    "icones": [
+     "check"
+    ],
+    "px": 36,
+    "tempos": [
+     0.05
+    ]
+   },
+   "em": 26.52,
+   "dur": 1.05,
+   "y": 1120
+  },
+  {
+   "tipo": "pilulas",
+   "args": {
+    "itens": [
+     "Decisões mais inteligentes"
+    ],
+    "icones": [
+     "check"
+    ],
+    "px": 36,
+    "tempos": [
+     0.05
+    ]
+   },
+   "em": 27.64,
+   "dur": 2.12,
+   "y": 1120
+  },
+  {
+   "tipo": "pilulas",
+   "args": {
+    "itens": [
      "Resultados cada vez melhores"
     ],
     "icones": [
-     "check",
-     "check",
      "check"
     ],
-    "px": 34,
+    "px": 36,
     "tempos": [
-     0.05,
-     1.29,
-     3.71
+     0.05
     ]
    },
-   "em": 29.65,
-   "dur": 6.7,
-   "y": 900
+   "em": 29.84,
+   "dur": 1.82,
+   "y": 1120
   },
   {
    "tipo": "titulo",
    "args": {
-    "kicker": "vem conhecer nossa empresa",
-    "titulo": "E alavancar a sua"
+    "kicker": "para os nossos",
+    "titulo": "Clientes",
+    "fundo": true
    },
-   "em": 36.8,
-   "dur": 3.0,
-   "y": 1250
+   "em": 31.72,
+   "dur": 1.75,
+   "y": 1080
   }
  ],
  "sons": [
   {
    "som": "whoosh",
-   "em": 2.85,
-   "db": -15
-  },
-  {
-   "som": "swish",
-   "em": 9.55,
+   "em": 6.38,
    "db": -15
   },
   {
    "som": "whoosh",
-   "em": 18.94,
-   "db": -17
+   "em": 15.77,
+   "db": -16
   },
   {
-   "som": "whoosh",
-   "em": 23.84,
+   "som": "impact",
+   "em": 20.68,
    "db": -17
   },
   {
    "som": "swish",
-   "em": 36.35,
-   "db": -15
+   "em": 24.69,
+   "db": -21
+  },
+  {
+   "som": "swish",
+   "em": 26.42,
+   "db": -21
+  },
+  {
+   "som": "swish",
+   "em": 27.52,
+   "db": -21
+  },
+  {
+   "som": "swish",
+   "em": 29.74,
+   "db": -21
+  },
+  {
+   "som": "swish",
+   "em": 31.62,
+   "db": -21
+  },
+  {
+   "som": "pop",
+   "em": 10.2,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 11.05,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 12.15,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 14.75,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 17.68,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 18.59,
+   "db": -19
   },
   {
    "som": "ding",
-   "em": 37.0,
+   "em": 33.6,
    "db": -14
-  },
-  {
-   "som": "pop",
-   "em": 3.77,
-   "db": -19
-  },
-  {
-   "som": "pop",
-   "em": 4.47,
-   "db": -19
-  },
-  {
-   "som": "pop",
-   "em": 5.17,
-   "db": -19
-  },
-  {
-   "som": "pop",
-   "em": 5.87,
-   "db": -19
-  },
-  {
-   "som": "pop",
-   "em": 6.57,
-   "db": -19
-  },
-  {
-   "som": "pop",
-   "em": 7.27,
-   "db": -19
-  },
-  {
-   "som": "pop",
-   "em": 13.37,
-   "db": -19
-  },
-  {
-   "som": "pop",
-   "em": 14.22,
-   "db": -19
-  },
-  {
-   "som": "pop",
-   "em": 15.32,
-   "db": -19
-  },
-  {
-   "som": "pop",
-   "em": 17.92,
-   "db": -19
-  },
-  {
-   "som": "pop",
-   "em": 20.85,
-   "db": -19
-  },
-  {
-   "som": "pop",
-   "em": 21.76,
-   "db": -19
-  },
-  {
-   "som": "pop",
-   "em": 29.67,
-   "db": -19
-  },
-  {
-   "som": "pop",
-   "em": 30.91,
-   "db": -19
-  },
-  {
-   "som": "pop",
-   "em": 33.33,
-   "db": -19
   }
  ]
 }
