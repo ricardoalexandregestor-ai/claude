@@ -36,3 +36,8 @@ maior componente) e põe sobre um fundo animado da marca (`fundos.py` gera 4 fun
 - Troca de fundo da Fábrica (`palavras_atras` + `fundo`) falhou no recorte em vários pontos: preferir `recorta.py`.
 - Selo da logo não pode coincidir com `t_headline`/`k_palavra_gigante` (ambos no topo).
 - Whisper erra "tráfego" → "tráfico": sempre passar a troca no `legenda.py`.
+
+## Referência a alcançar
+Ver `03-Conhecimento/Referencia-edicao-corretor.md`: título em duas vozes com filete dourado, crachá nome+função,
+pílulas (listas e chamada link + WhatsApp verde), mapa de satélite com contorno e pinos, drone, ritmo calmo-médio.
+Peças que ainda não existem na Fábrica e precisam ser criadas: título duas vozes, crachá vertical, pílulas, mapa.
