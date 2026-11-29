@@ -1,0 +1,30 @@
+---
+tags: [edicao-video, reels, estilos]
+criado: 2026-11-29
+---
+# Acervo de estilos de edição (Reels do Ricardo)
+
+Três identidades prontas. Todas mantêm: rosto livre, logo durante o vídeo, cartão final com a logo, -14 LUFS.
+
+| Estilo | Quando usar | Visual | Legenda | Transições | Trilha | Arquivos |
+|---|---|---|---|---|---|---|
+| **RA Premium** | autoridade, conteúdo educativo | azul-marinho + dourado, títulos serifa itálica + caixa alta, etiquetas com ícone | caixa dourada na palavra falada | slideleft, zoomin, fadewhite, Ken Burns em imagens de IA | lo-fi / tech | `estilo_ra.py`, [[Estilo-RA]], `plano-exemplo-vd01.json` |
+| **Editorial Papel** | institucional, lista de serviços | fundo de papel creme, vídeo num cartão com borda preta e sombra dura, tarjas tortas, polaroids | marcador amarelo (pacote Fábrica) | coverleft / revealup / coverup ("virar página") | lo-fi | `estilo_papel.py` + `receitas.py` do pacote, `plano-exemplo-papel.json` |
+| **Cinema + WhatsApp** | anúncio direto com CTA de WhatsApp | cor de cinema (sombras azuladas, luz quente), granulado, vinheta, glitch RGB | Anton gigante, palavra falada em verde #25D366 | slide rápido + glitch, fadeblack no cartão | trap/pop 125 BPM | `estilo_cinema.py`, `plano-exemplo-cinema.json` |
+
+## Peças por estilo
+- **RA**: `titulo` (kicker + título + fio dourado, `fundo` opcional), `pilulas` (ícone check/x/!), `nome` (tarja).
+- **Papel**: pacote (`gancho`, `destaque`, `impacto`, `carimbo`, `lista`) + `item` (etiqueta numerada que empilha).
+- **Cinema**: `kin` (título que bate na tela com tremida), `whats` (conversa de WhatsApp com "digitando..."), `botao` (botão verde pulsando).
+
+## Lições técnicas (29/11)
+- Imagem em loop (`-loop 1`) **sempre** com `-t` e `shortest=1`, senão o ffmpeg não termina.
+- Grafo grande com vídeo + áudio num comando só pode travar: montar em etapas (vídeo → overlay → mux do áudio).
+- A transição `hblur` do xfade trava neste ffmpeg; usar `slideleft` + glitch (`rgbashift`).
+- Glitch: `rgbashift=rh=14:bh=-14:enable='lt(t,0.3)'` no gancho e nas viradas.
+- Cor de cinema: `eq=contrast=1.14:saturation=0.92, colorbalance (sombras +azul, luz +laranja), curves=medium_contrast, noise=alls=7:allf=t, vignette=PI/4.2`.
+
+## Próximas variações para testar
+- Tela dividida (split-screen) com palavra-chave em tipografia gigante na metade de baixo.
+- Estilo "Documentário": barras pretas finas, legenda pequena em caixa baixa, transições em corte seco.
+- Estilo "Neon tech": fundo escuro, contornos neon, ícones de dados animados.
