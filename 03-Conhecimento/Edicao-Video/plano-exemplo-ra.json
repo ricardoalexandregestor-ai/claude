@@ -1,30 +1,30 @@
 {
- "base": "video1/base_ra.mp4",
- "saida": "video1/final.mp4",
- "trabalho": "video1/trabalho_ra",
+ "base": "video1/base_ra2.mp4",
+ "saida": "video1/final_voz.mp4",
+ "trabalho": "video1/trabalho_ra2",
  "legenda": {
-  "palavras": "video1/palavras_corte.json",
+  "palavras": "video1/palavras_corte2.json",
   "y": 1300,
   "esconde": [
    [
-    19.4,
-    22.0
+    19.87,
+    22.54
    ],
    [
-    26.85,
-    29.95
+    27.24,
+    30.34
    ],
    [
-    32.0,
-    36.3
+    32.76,
+    37.06
    ],
    [
-    41.95,
-    45.3
+    42.41,
+    45.76
    ],
    [
-    50.0,
-    60
+    50.42,
+    70
    ]
   ]
  },
@@ -45,7 +45,7 @@
     "nome": "Ricardo Alexandre",
     "cargo": "Estrategista digital"
    },
-   "em": 3.2,
+   "em": 2.93,
    "dur": 3.6,
    "som": "click"
   },
@@ -55,7 +55,7 @@
     "kicker": "erros que",
     "titulo": "Todo mundo comete"
    },
-   "em": 8.75,
+   "em": 8.41,
    "dur": 2.75,
    "som": "swish"
   },
@@ -65,7 +65,7 @@
     "kicker": "primeiro erro",
     "titulo": "Texto demais"
    },
-   "em": 11.6,
+   "em": 11.31,
    "dur": 4.95,
    "som": "whoosh"
   },
@@ -75,7 +75,7 @@
     "kicker": "segundo erro",
     "titulo": "Público mal definido"
    },
-   "em": 16.8,
+   "em": 17.34,
    "dur": 5.2,
    "som": "whoosh"
   },
@@ -89,9 +89,13 @@
     "tempos": [
      0.05,
      1.4
+    ],
+    "icones": [
+     "x",
+     "x"
     ]
    },
-   "em": 19.45,
+   "em": 19.92,
    "dur": 2.55,
    "som": "pop"
   },
@@ -101,7 +105,7 @@
     "kicker": "terceiro erro",
     "titulo": "Investimento sem estratégia"
    },
-   "em": 22.1,
+   "em": 22.64,
    "dur": 7.8,
    "som": "whoosh"
   },
@@ -115,9 +119,13 @@
     "tempos": [
      0.05,
      1.5
+    ],
+    "icones": [
+     "check",
+     "check"
     ]
    },
-   "em": 26.9,
+   "em": 27.29,
    "dur": 3.05,
    "som": "pop"
   },
@@ -127,7 +135,7 @@
     "kicker": "quarto erro",
     "titulo": "Não analisar concorrentes"
    },
-   "em": 30.05,
+   "em": 30.75,
    "dur": 7.7,
    "som": "whoosh"
   },
@@ -141,9 +149,13 @@
     "tempos": [
      1.1,
      2.8
+    ],
+    "icones": [
+     "check",
+     "check"
     ]
    },
-   "em": 32.0,
+   "em": 32.76,
    "dur": 4.3,
    "som": "pop"
   },
@@ -153,7 +165,7 @@
     "kicker": "o mais importante",
     "titulo": "Conteúdo fraco"
    },
-   "em": 37.9,
+   "em": 38.83,
    "dur": 7.0,
    "som": "impact"
   },
@@ -169,9 +181,14 @@
      0.05,
      1.05,
      2.25
+    ],
+    "icones": [
+     "x",
+     "x",
+     "x"
     ]
    },
-   "em": 42.0,
+   "em": 42.46,
    "dur": 3.3,
    "som": "pop"
   },
@@ -181,7 +198,7 @@
     "kicker": "tráfego pago",
     "titulo": "Não é só apertar o botão"
    },
-   "em": 46.95,
+   "em": 47.41,
    "dur": 3.05,
    "som": "whoosh"
   },
@@ -190,7 +207,7 @@
    "args": {
     "titulo": "Estratégia é"
    },
-   "em": 50.05,
+   "em": 50.47,
    "dur": 4.65,
    "som": "swish"
   },
@@ -206,22 +223,23 @@
      0.85,
      1.45,
      3.55
+    ],
+    "icones": [
+     "check",
+     "check",
+     "check"
     ]
    },
-   "em": 50.05,
-   "dur": 4.65
-  },
-  {
-   "deco": "confete",
-   "em": 55.0
+   "em": 50.47,
+   "dur": 4.88
   }
  ],
  "sons": [
   {
    "som": "ding",
-   "em": 55.1,
+   "em": 55.65,
    "db": -14
   }
  ],
- "_nota": "Exemplo real (Reels 5 erros do tráfego, 29/11/2026). Tempos em segundos do corte.mp4."
+ "_nota": "Exemplo real v2 (Reels 5 erros do tráfego, 29/11/2026). Tempos do corte2.mp4."
 }

@@ -88,7 +88,7 @@ def p_titulo(titulo, kicker="", **_):
     return (W, H), quadro
 
 # ── etiquetas brancas arredondadas (pílulas), uma embaixo da outra
-def p_pilulas(itens, tempos=None, **_):
+def p_pilulas(itens, tempos=None, icones=None, **_):
     W = 800
     f = F("mont", 40, 750)
     PH, GAP = 78, 18
@@ -101,12 +101,26 @@ def p_pilulas(itens, tempos=None, **_):
             p = ease((t - ts[i]) / 0.25)
             if p <= 0: continue
             txt = it.upper()
-            tw = L(txt, f) + 70
+            ic = (icones or [None] * len(itens))[i]
+            tw = L(txt, f) + 70 + (62 if ic else 0)
             tl = R.Tela(W, PH + 14)
             x = (W - tw) / 2
             tl.d.rounded_rectangle([int((x + 3) * S), int(9 * S), int((x + tw + 3) * S), int((PH + 9) * S)], radius=PH / 2 * S, fill=(0, 0, 0, 90))
             tl.d.rounded_rectangle([int(x * S), int(4 * S), int((x + tw) * S), int((PH + 4) * S)], radius=PH / 2 * S, fill=R.rgb(WHITE), outline=R.rgb(GOLD), width=3 * S)
-            tl.texto(W / 2, 4 + PH / 2 + 1, txt, f, NAVY, "mm")
+            if ic:
+                cx, cy, r = x + 14 + 27, 4 + PH / 2, 27
+                tl.d.ellipse([int((cx - r) * S), int((cy - r) * S), int((cx + r) * S), int((cy + r) * S)], fill=R.rgb(NAVY))
+                g = R.rgb(GOLD); lw = 6 * S
+                if ic == "check":
+                    tl.d.line([(cx - 12) * S, cy * S, (cx - 3) * S, (cy + 10) * S, (cx + 13) * S, (cy - 10) * S], fill=g, width=lw, joint="curve")
+                elif ic == "x":
+                    tl.d.line([(cx - 10) * S, (cy - 10) * S, (cx + 10) * S, (cy + 10) * S], fill=g, width=lw)
+                    tl.d.line([(cx - 10) * S, (cy + 10) * S, (cx + 10) * S, (cy - 10) * S], fill=g, width=lw)
+                else:
+                    tl.texto(cx, cy + 1, "!", F("mont", 40, 900), GOLD, "mm")
+                tl.texto(x + 14 + 54 + 18, 4 + PH / 2 + 1, txt, f, NAVY, "lm")
+            else:
+                tl.texto(W / 2, 4 + PH / 2 + 1, txt, f, NAVY, "mm")
             esc = 0.6 + 0.48 * ease(p / 0.7) if p < 0.7 else 1.0
             base.alpha_composite(R.move(tl.pronto(), esc=min(esc, 1.06), alfa=p), (0, int(i * (PH + GAP))))
         a = np.asarray(base).copy(); a[..., 3] = (a[..., 3] * sai).astype(np.uint8)
@@ -148,7 +162,7 @@ def gera_legenda(palavras, out, estilo="ra", cor_="gold", esconde=()):
                 return gi, max((i for i, w in enumerate(g) if w["s"] <= t), default=0)
     def desenha(gi, ativo):
         ws = [limpo(w["w"]).upper() for w in grupos[gi]]
-        esp = L(" ", f) + 6
+        esp = L(" ", f) + 22
         tot = sum(L(w, f) for w in ws) + esp * (len(ws) - 1)
         x = (W - tot) / 2
         tela = R.Tela(W, H)
@@ -158,7 +172,13 @@ def gera_legenda(palavras, out, estilo="ra", cor_="gold", esconde=()):
             dl.text(((xx + 4) * S, (H / 2 + 5) * S), w, font=f, fill=(0, 0, 0, 200), anchor="lm"); xx += L(w, f) + esp
         tela.im.alpha_composite(lay.filter(ImageFilter.GaussianBlur(5 * S))); tela.d = ImageDraw.Draw(tela.im)
         for i, w in enumerate(ws):
-            tela.texto(x, H / 2, w, f, GOLD if i == ativo else WHITE, "lm", contorno=2, cc=INK)
+            if i == ativo:
+                pw = L(w, f)
+                tela.d.rounded_rectangle([int((x - 14) * S), int((H / 2 - 44) * S), int((x + pw + 14) * S), int((H / 2 + 42) * S)],
+                                         radius=12 * S, fill=R.rgb(GOLD))
+                tela.texto(x, H / 2, w, f, NAVY, "lm")
+            else:
+                tela.texto(x, H / 2, w, f, WHITE, "lm", contorno=2, cc=INK)
             x += L(w, f) + esp
         return tela.pronto().tobytes()
     def quadros():
