@@ -1,0 +1,304 @@
+{
+ "base": "vd01/base.mp4",
+ "saida": "vd01/final_voz.mp4",
+ "trabalho": "vd01/trabalho",
+ "legenda": {
+  "palavras": "vd01/palavras_vd01.json",
+  "y": 1300,
+  "esconde": [
+   [
+    36.3,
+    60
+   ]
+  ]
+ },
+ "pecas": [
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "está precisando investir no",
+    "titulo": "Marketing digital da sua empresa?"
+   },
+   "em": 0.1,
+   "dur": 2.75,
+   "y": 240,
+   "som": "whoosh"
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "comigo você",
+    "titulo": "Encontra"
+   },
+   "em": 3.25,
+   "dur": 6.5,
+   "y": 250
+  },
+  {
+   "tipo": "pilulas",
+   "args": {
+    "itens": [
+     "Consultoria especializada",
+     "Profissionais graduados",
+     "Gestão de mídias sociais",
+     "Criativos",
+     "Captação e edição de vídeos",
+     "Tráfego pago"
+    ],
+    "icones": [
+     "check",
+     "check",
+     "check",
+     "check",
+     "check",
+     "check"
+    ],
+    "px": 30,
+    "tempos": [
+     0.5,
+     1.2,
+     1.9,
+     2.6,
+     3.3,
+     4.0
+    ]
+   },
+   "em": 3.3,
+   "dur": 6.45,
+   "y": 1090
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "a inteligência artificial",
+    "titulo": "Pode te ajudar",
+    "fundo": true
+   },
+   "em": 11.38,
+   "dur": 1.87,
+   "y": 880
+  },
+  {
+   "tipo": "pilulas",
+   "args": {
+    "itens": [
+     "Pesquisa",
+     "Planejamento",
+     "Otimização de campanhas",
+     "Análise de dados"
+    ],
+    "icones": [
+     "check",
+     "check",
+     "check",
+     "check"
+    ],
+    "px": 36,
+    "tempos": [
+     0.1,
+     0.95,
+     2.05,
+     4.65
+    ]
+   },
+   "em": 13.3,
+   "dur": 5.64,
+   "y": 900
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "mas existe uma",
+    "titulo": "Grande diferença",
+    "fundo": true
+   },
+   "em": 19.49,
+   "dur": 1.29,
+   "y": 900
+  },
+  {
+   "tipo": "pilulas",
+   "args": {
+    "itens": [
+     "Saber usar",
+     "Saber usar estrategicamente"
+    ],
+    "icones": [
+     "x",
+     "check"
+    ],
+    "px": 34,
+    "tempos": [
+     0.05,
+     0.96
+    ]
+   },
+   "em": 20.83,
+   "dur": 3.01,
+   "y": 950
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "no fim, não é sobre",
+    "titulo": "Substituir o humano",
+    "fundo": true
+   },
+   "em": 24.53,
+   "dur": 3.33,
+   "y": 900
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "é sobre usar a",
+    "titulo": "Tecnologia",
+    "fundo": true
+   },
+   "em": 27.91,
+   "dur": 1.69,
+   "y": 900
+  },
+  {
+   "tipo": "pilulas",
+   "args": {
+    "itens": [
+     "Trabalhar melhor",
+     "Decisões mais inteligentes",
+     "Resultados cada vez melhores"
+    ],
+    "icones": [
+     "check",
+     "check",
+     "check"
+    ],
+    "px": 34,
+    "tempos": [
+     0.05,
+     1.29,
+     3.71
+    ]
+   },
+   "em": 29.65,
+   "dur": 6.7,
+   "y": 900
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "vem conhecer nossa empresa",
+    "titulo": "E alavancar a sua"
+   },
+   "em": 36.8,
+   "dur": 3.0,
+   "y": 1250
+  }
+ ],
+ "sons": [
+  {
+   "som": "whoosh",
+   "em": 2.85,
+   "db": -15
+  },
+  {
+   "som": "swish",
+   "em": 9.55,
+   "db": -15
+  },
+  {
+   "som": "whoosh",
+   "em": 18.94,
+   "db": -17
+  },
+  {
+   "som": "whoosh",
+   "em": 23.84,
+   "db": -17
+  },
+  {
+   "som": "swish",
+   "em": 36.35,
+   "db": -15
+  },
+  {
+   "som": "ding",
+   "em": 37.0,
+   "db": -14
+  },
+  {
+   "som": "pop",
+   "em": 3.77,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 4.47,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 5.17,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 5.87,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 6.57,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 7.27,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 13.37,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 14.22,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 15.32,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 17.92,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 20.85,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 21.76,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 29.67,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 30.91,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 33.33,
+   "db": -19
+  }
+ ]
+}

@@ -43,7 +43,7 @@ def ajusta(txt, nome, peso, maxpx, maxw):
     return F(nome, px, peso), px
 
 # ── título da referência: linha pequena em serifa itálica + título grande em caixa alta + fio dourado
-def p_titulo(titulo, kicker="", **_):
+def p_titulo(titulo, kicker="", fundo=False, **_):
     W = 800
     titulo = titulo.upper()
     fT, pxT = ajusta(titulo, "mont", 800, 92, 760)
@@ -63,6 +63,13 @@ def p_titulo(titulo, kicker="", **_):
     def quadro(t, D):
         sai = min(1, (D - t) / R.SAI)
         tela = R.Tela(W, H)
+        if fundo:   # placa azul translúcida atrás do título (leitura sobre fundo movimentado)
+            pf = ease(t / 0.3)
+            larg_max = max(L(ln, fT) for ln in linhas)
+            larg_max = max(larg_max, L(kicker, fK) if kicker else 0) + 80
+            x0 = (W - larg_max) / 2
+            tela.d.rounded_rectangle([int(x0 * S), int(2 * S), int((x0 + larg_max) * S), int((H - 8) * S)], radius=22 * S,
+                                     fill=R.rgb(NAVY, int(175 * pf)))
         base = tela.pronto()
         if kicker:
             pk = ease(t / 0.35)
@@ -88,10 +95,10 @@ def p_titulo(titulo, kicker="", **_):
     return (W, H), quadro
 
 # ── etiquetas brancas arredondadas (pílulas), uma embaixo da outra
-def p_pilulas(itens, tempos=None, icones=None, **_):
+def p_pilulas(itens, tempos=None, icones=None, px=40, **_):
     W = 800
-    f = F("mont", 40, 750)
-    PH, GAP = 78, 18
+    f = F("mont", px, 750)
+    PH, GAP = int(78 * px / 40), int(18 * px / 40)
     H = int(len(itens) * (PH + GAP) + 20)
     ts = tempos or [0.1 + 0.5 * i for i in range(len(itens))]
     def quadro(t, D):
@@ -102,23 +109,23 @@ def p_pilulas(itens, tempos=None, icones=None, **_):
             if p <= 0: continue
             txt = it.upper()
             ic = (icones or [None] * len(itens))[i]
-            tw = L(txt, f) + 70 + (62 if ic else 0)
+            tw = L(txt, f) + 70 + (PH * 0.7 + 8 if ic else 0)
             tl = R.Tela(W, PH + 14)
             x = (W - tw) / 2
             tl.d.rounded_rectangle([int((x + 3) * S), int(9 * S), int((x + tw + 3) * S), int((PH + 9) * S)], radius=PH / 2 * S, fill=(0, 0, 0, 90))
             tl.d.rounded_rectangle([int(x * S), int(4 * S), int((x + tw) * S), int((PH + 4) * S)], radius=PH / 2 * S, fill=R.rgb(WHITE), outline=R.rgb(GOLD), width=3 * S)
             if ic:
-                cx, cy, r = x + 14 + 27, 4 + PH / 2, 27
+                r = PH * 0.35; k = r / 27; cx, cy = x + 12 + r, 4 + PH / 2
                 tl.d.ellipse([int((cx - r) * S), int((cy - r) * S), int((cx + r) * S), int((cy + r) * S)], fill=R.rgb(NAVY))
-                g = R.rgb(GOLD); lw = 6 * S
+                g = R.rgb(GOLD); lw = int(6 * k * S)
                 if ic == "check":
-                    tl.d.line([(cx - 12) * S, cy * S, (cx - 3) * S, (cy + 10) * S, (cx + 13) * S, (cy - 10) * S], fill=g, width=lw, joint="curve")
+                    tl.d.line([(cx - 12 * k) * S, cy * S, (cx - 3 * k) * S, (cy + 10 * k) * S, (cx + 13 * k) * S, (cy - 10 * k) * S], fill=g, width=lw, joint="curve")
                 elif ic == "x":
-                    tl.d.line([(cx - 10) * S, (cy - 10) * S, (cx + 10) * S, (cy + 10) * S], fill=g, width=lw)
-                    tl.d.line([(cx - 10) * S, (cy + 10) * S, (cx + 10) * S, (cy - 10) * S], fill=g, width=lw)
+                    tl.d.line([(cx - 10 * k) * S, (cy - 10 * k) * S, (cx + 10 * k) * S, (cy + 10 * k) * S], fill=g, width=lw)
+                    tl.d.line([(cx - 10 * k) * S, (cy + 10 * k) * S, (cx + 10 * k) * S, (cy - 10 * k) * S], fill=g, width=lw)
                 else:
                     tl.texto(cx, cy + 1, "!", F("mont", 40, 900), GOLD, "mm")
-                tl.texto(x + 14 + 54 + 18, 4 + PH / 2 + 1, txt, f, NAVY, "lm")
+                tl.texto(x + 12 + 2 * r + 18, 4 + PH / 2 + 1, txt, f, NAVY, "lm")
             else:
                 tl.texto(W / 2, 4 + PH / 2 + 1, txt, f, NAVY, "mm")
             esc = 0.6 + 0.48 * ease(p / 0.7) if p < 0.7 else 1.0

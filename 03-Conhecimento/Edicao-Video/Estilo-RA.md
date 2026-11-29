@@ -57,3 +57,13 @@ Exemplo completo de plano: [[plano-exemplo-ra.json]].
 - Linha pequena em serifa itálica + título grande em caixa alta com fio colorido embaixo.
 - Cartão de localização com pino, selo inclinado ("LOTES ESGOTADOS"), número grande ("APENAS 25%"), B-roll entre as falas.
 - Cartão final limpo com logo e contato. (Os .mp4 não trazem JSON; só a marca "Made with Remotion".)
+
+## Vídeo com vários clipes (vd01, 29/11)
+- **Estrutura**: abertura falada → tela de serviços (B-roll em câmera lenta com véu azul, título no topo e etiquetas com ✓ entrando no ritmo, música mais alta) → explicação falada → cartão final com a chamada.
+- **Transições**: `xfade` slideup/slideleft (0,4 s) entre partes, com whoosh/swish; corte seco entre clipes falados; fade no cartão. Estender o último quadro do clipe (`tpad clone 0,4 s`) para a transição não comer a fala.
+- **"Outro ângulo"**: clipe inteiro com zoom 1,12x, ou zoom a partir de uma frase (`overlay enable=gte(t,X)`).
+- **B-roll "em ação"**: os segundos antes de começar a falar (ele no notebook) desaceleram bem (`setpts*3,5` + `minterpolate`).
+- **Rosto alto no quadro** (de pé): títulos e etiquetas vão para baixo do queixo (y 880–1260) com `fundo: true` (placa azul translúcida) e a legenda fica em y 1300.
+- Rodar a detecção de rosto **por segundo**, não só o resumo: a pessoa senta e levanta e o rosto muda de altura.
+- `recorte.py`: o limiar mínimo de -45 dB evita que o áudio limpo demais faça respiração contar como voz.
+- Conferir se os clipes seguem o roteiro antes de editar (no vd01 só um seguia) e perguntar ao Ricardo.

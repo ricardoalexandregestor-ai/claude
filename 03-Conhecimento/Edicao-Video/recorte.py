@@ -15,7 +15,7 @@ n = len(a) // HOP
 env = 20 * np.log10(np.sqrt((a[:n * HOP].reshape(n, HOP) ** 2).mean(1)) + 1e-9)
 env = np.convolve(env, np.ones(3) / 3, "same")
 D = len(a) / SR
-THR = float(np.percentile(env, 20)) + 8   # piso de ruído + 8 dB
+THR = max(float(np.percentile(env, 20)) + 8, -45.0)   # piso de ruído + 8 dB (mín. -45)
 # trechos com voz (energia acima do limiar), unindo buracos < 0,12 s
 voz = env > THR
 runs, k = [], 0
