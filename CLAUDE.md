@@ -44,6 +44,9 @@ Comandos: `/bom-dia` · `/raio-x [cliente|carteira]` · `/relatorio [cliente]` �
 Plano de conectores para o modo agência: `99-Setup/06-Modo-Agencia.md`.
 
 ## Economia de tokens
+- **Vídeo (Fábrica)**: editar no notebook, lendo os vídeos direto do Google Drive para computador (G:), sem baixar nem
+  compartilhar link. Ferramentas e padrão RA em `99-Setup/fabrica-extras/` (ler o README antes; não recriar scripts).
+  Acervo do Ricardo: `03-Conhecimento/Acervo-RA.md`. Nunca abrir pasta do Drive como "qualquer pessoa com o link".
 - Respostas curtas e diretas. Sem repetir o pedido, sem resumo final redundante.
 - Pedidos recorrentes (tráfego, campanha, criativo, copy, carrossel): ir direto na skill
   correspondente, sem perguntar o que já está definido aqui ou na nota do cliente.
