@@ -139,6 +139,65 @@ R.TIPOS.update(palavra=p_palavra, abertura=p_abertura, servico=p_servico, cta=p_
 R.POS.update(palavra=(140, 830), abertura=(140, 1080), servico=(140, 1130), cta=(140, 1130), brilho=(0, 0), luz=(0, 0))
 R.DUR.update(palavra=1.0, abertura=1.8, servico=1.8, cta=3.0, brilho=1.3, luz=0.6)
 
+def p_chat(msg_in, msg_out, nome="Ricardo Alexandre", **_):
+    """Conversa estilo WhatsApp em azul-marinho e dourado (elegante)."""
+    W, H = 800, 470
+    fm = F("mont", 33, 550); fn = F("mont", 34, 750); fs = F("mont", 24, 500)
+    def bolha(tela, x, y, texto, fundo, cor_txt, direita):
+        linhas = R.quebra(texto, fm, 540)
+        bw = max(L(l, fm) for l in linhas) + 48; bh = 44 * len(linhas) + 30
+        x0 = x - bw if direita else x
+        tela.d.rounded_rectangle([int(x0 * S), int(y * S), int((x0 + bw) * S), int((y + bh) * S)], radius=18 * S, fill=R.rgb(fundo))
+        for i, l in enumerate(linhas): tela.texto(x0 + 24, y + 37 + i * 44, l, fm, cor_txt, "lm")
+    def quadro(t, D):
+        p = ease(t / 0.3); sai = min(1, (D - t) / 0.2)
+        tela = R.Tela(W, H)
+        tela.d.rounded_rectangle([int(10 * S), int(10 * S), int((W - 10) * S), int((H - 10) * S)], radius=30 * S, fill=R.rgb("#0A1124", 240), outline=R.rgb(GOLD), width=2 * S)
+        tela.d.line([int(40 * S), int(118 * S), int((W - 40) * S), int(118 * S)], fill=R.rgb(GOLD, 120), width=2 * S)
+        tela.d.ellipse([int(36 * S), int(30 * S), int(104 * S), int(98 * S)], fill=R.rgb(GOLD))
+        tela.texto(70, 65, "RA", F("mont", 28, 800), "#0A1124", "mm")
+        tela.texto(124, 50, nome, fn, WHITE, "lm"); tela.texto(124, 88, "online", fs, GOLD, "lm")
+        if t > 0.35:
+            if t < 0.9:
+                tela.d.rounded_rectangle([int(36 * S), int(150 * S), int(150 * S), int(204 * S)], radius=18 * S, fill=R.rgb("#1C2438"))
+                for k in range(3):
+                    a = 0.4 + 0.6 * abs(math.sin(t * 8 + k))
+                    tela.d.ellipse([int((60 + k * 30) * S), int(169 * S), int((76 + k * 30) * S), int(185 * S)], fill=R.rgb(GOLD, int(255 * a)))
+            else:
+                bolha(tela, 36, 148, msg_in, "#1C2438", WHITE, False)
+        if t > 1.35:
+            bolha(tela, W - 36, 300, msg_out, GOLD, "#0A1124", True)
+        return R.move(sombra(tela.pronto(), 14, 200), dy=110 * (1 - p), alfa=p * sai)
+    return (W, H), quadro
+
+def p_botao_ouro(txt="Fale comigo no WhatsApp", icone=None, **_):
+    W, H = 800, 180
+    f = F("mont", 40, 800)
+    ic = Image.open(icone).convert("RGBA").resize((110, 110), Image.LANCZOS) if icone else None
+    def quadro(t, D):
+        p = ease(t / 0.35); pul = 1 + 0.035 * math.sin(t * 6) if t > 0.5 else 1
+        tela = R.Tela(W, H)
+        bw = L(txt.upper(), f) + (170 if ic else 90); x0 = (W - bw) / 2
+        tela.d.rounded_rectangle([int(x0 * S), int(35 * S), int((x0 + bw) * S), int(145 * S)], radius=55 * S, fill=R.rgb("#0A1124", 235), outline=R.rgb(GOLD), width=3 * S)
+        tela.texto(x0 + (140 if ic else 45), 90, txt.upper(), f, GOLD, "lm")
+        im = tela.pronto()
+        if ic: im.alpha_composite(ic, (int(x0 + 18), 35))
+        return R.move(sombra(im, 14, 200), esc=(0.7 + 0.3 * p) * pul, alfa=p * min(1, (D - t) / 0.2))
+    return (W, H), quadro
+
+def p_emblema(arquivo, **_):
+    W, H = 800, 300
+    e = Image.open(arquivo).convert("RGBA").resize((240, 240), Image.LANCZOS)
+    def quadro(t, D):
+        q = min(1, t / 0.35); esc = (0.4 + 0.6 * ease(q)) * (1.08 if 0.45 < q < 0.9 else 1)
+        base = Image.new("RGBA", (W, H), (0, 0, 0, 0)); base.alpha_composite(e, ((W - 240) // 2, 30))
+        return R.move(base, esc=esc, alfa=min(1, q * 1.6) * min(1, (D - t) / 0.2))
+    return (W, H), quadro
+
+R.TIPOS.update(chat=p_chat, botao_ouro=p_botao_ouro, emblema=p_emblema)
+R.POS.update(chat=(140, 1000), botao_ouro=(140, 1320), emblema=(140, 900))
+R.DUR.update(chat=2.0, botao_ouro=2.5, emblema=1.2)
+
 def gera_legenda(palavras, out, estilo="exec", cor_="gold", esconde=()):
     """Legenda animada: as palavras entram uma a uma (sobem e acendem), a falada fica dourada."""
     W, H = 800, 170

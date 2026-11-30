@@ -1,0 +1,142 @@
+{
+ "base": "vd02e/base.mp4",
+ "saida": "vd02e/final_voz.mp4",
+ "trabalho": "vd02e/trabalho",
+ "legenda": {
+  "palavras": "vd02e/palavras.json",
+  "y": 1370,
+  "esconde": [
+   [
+    4.95,
+    6.9
+   ],
+   [
+    13.35,
+    60
+   ]
+  ]
+ },
+ "pecas": [
+  {
+   "tipo": "abertura",
+   "args": {
+    "kicker": "você sabe fazer",
+    "titulo": "Tráfego pago?"
+   },
+   "em": 0.05,
+   "dur": 1.52,
+   "y": 230,
+   "som": "whoosh",
+   "db": -19
+  },
+  {
+   "tipo": "abertura",
+   "args": {
+    "kicker": "mas não tá chegando",
+    "titulo": "Gente qualificada?"
+   },
+   "em": 1.6,
+   "dur": 1.65,
+   "y": 230,
+   "som": "swish",
+   "db": -21
+  },
+  {
+   "tipo": "abertura",
+   "args": {
+    "kicker": "no seu",
+    "titulo": "WhatsApp"
+   },
+   "em": 3.95,
+   "dur": 0.98,
+   "y": 230
+  },
+  {
+   "tipo": "emblema",
+   "args": {
+    "arquivo": "/tmp/claude-0/-home-user-claude/1930cdf2-18a9-5285-b798-743e8c5d5b19/scratchpad/icones/em_whatsapp.png"
+   },
+   "em": 3.4,
+   "dur": 1.5,
+   "y": 830,
+   "som": "pop",
+   "db": -20
+  },
+  {
+   "tipo": "chat",
+   "args": {
+    "msg_in": "Oi, Ricardo! Quero entender por que meu tráfego não traz cliente.",
+    "msg_out": "Te explico agora"
+   },
+   "em": 4.95,
+   "dur": 1.95,
+   "y": 1000,
+   "som": "notif",
+   "db": -17
+  },
+  {
+   "tipo": "luz",
+   "args": {},
+   "em": 6.55,
+   "dur": 0.6,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "tipo": "abertura",
+   "args": {
+    "kicker": "eu te explico como ser",
+    "titulo": "Mais assertivo"
+   },
+   "em": 6.95,
+   "dur": 2.6,
+   "y": 230,
+   "som": "whoosh",
+   "db": -19
+  },
+  {
+   "tipo": "abertura",
+   "args": {
+    "kicker": "e levar a sua marca",
+    "titulo": "Muito mais longe"
+   },
+   "em": 10.42,
+   "dur": 2.0,
+   "y": 230,
+   "som": "swish",
+   "db": -21
+  },
+  {
+   "tipo": "botao_ouro",
+   "args": {
+    "txt": "Fale comigo no WhatsApp",
+    "icone": "/tmp/claude-0/-home-user-claude/1930cdf2-18a9-5285-b798-743e8c5d5b19/scratchpad/icones/em_whatsapp.png"
+   },
+   "em": 13.85,
+   "dur": 2.7,
+   "y": 1330,
+   "som": "click",
+   "db": -18
+  },
+  {
+   "tipo": "brilho",
+   "args": {},
+   "em": 14.0,
+   "dur": 1.3,
+   "x": 0,
+   "y": 0
+  }
+ ],
+ "sons": [
+  {
+   "som": "swish",
+   "em": 8.58,
+   "db": -21
+  },
+  {
+   "som": "ding",
+   "em": 13.6,
+   "db": -20
+  }
+ ]
+}

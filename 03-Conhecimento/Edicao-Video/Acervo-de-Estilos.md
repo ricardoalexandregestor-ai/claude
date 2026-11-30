@@ -43,3 +43,10 @@ Três identidades prontas. Todas mantêm: rosto livre, logo durante o vídeo, ca
 - Degradê escuro no topo e embaixo para os textos lerem sobre a janela clara.
 - Título com espaçamento entre letras: calcular a largura com o espaçamento (senão corta nas laterais ou fica pequeno demais).
 - Antes de editar uma pasta, **listar de novo no Drive**: o Ricardo atualiza o conteúdo (no vd01 os clipes trocaram).
+
+## Recursos novos (30/11)
+- **Print real dentro do celular**: transformação de perspectiva (4 cantos da tela) + máscara de pele só na borda da tela para os dedos ficarem por cima (`social_insta.png` no vd01).
+- **Emblemas dourados das plataformas** (Meta, Google, Instagram, Facebook, WhatsApp): ícones do pacote `simple-icons` (npm) renderizados com `cairosvg`, anel dourado com degradê e miolo azul-marinho; entram um a um com pop.
+- Peças novas no `estilo_executivo.py`: `chat` (conversa azul e dourado), `botao_ouro` (botão com ícone), `emblema`.
+- **Capa padrão**: `capa.py src saida 'kicker' 'LINHA 1' 'DESTAQUE' x_rosto y_rosto [corFaixa] [corTexto]`.
+- **Drive**: pasta "Agência RA – Vídeos prontos". O conector só envia arquivos de até ~3 MB: capas vão direto; vídeos precisam de outro caminho.
