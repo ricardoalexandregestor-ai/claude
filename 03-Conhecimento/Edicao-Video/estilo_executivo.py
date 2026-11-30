@@ -63,12 +63,12 @@ def p_palavra(txt, **_):
 def p_abertura(kicker, titulo, **_):
     W, H = 800, 300
     fk, ft = F("serif", 70, 500), F("mont", 118, 800)
-    while L(titulo.upper(), ft) > 720: ft = F("mont", int(ft.size / S) - 6, 800)
+    while espaco(titulo.upper(), ft, 9) > 770: ft = F("mont", int(ft.size / S) - 4, 800)
     def quadro(t, D):
         tela = R.Tela(W, H)
-        pk = ease(t / 0.4); pt = ease((t - 0.2) / 0.45); pl = ease((t - 0.45) / 0.5)
-        tela.d.text((W / 2 * S, 70 * S), kicker, font=fk, fill=R.rgb(GOLD, int(255 * pk)), anchor="mm")
-        lay = R.Tela(W, H); texto_esp(lay.d, W / 2, 180, titulo.upper(), ft, WHITE, 10 + 30 * (1 - pt))
+        pk = ease(t / 0.3); pt = ease((t - 0.1) / 0.35); pl = ease((t - 0.3) / 0.4)
+        tela.d.text((W / 2 * S, 70 * S), kicker, font=fk, fill=R.rgb("#E8C987", int(255 * pk)), anchor="mm")
+        lay = R.Tela(W, H); texto_esp(lay.d, W / 2, 180, titulo.upper(), ft, WHITE, 3 + 6 * (1 - pt))
         tit = mascara_wipe(lay.pronto(), pt)
         base = tela.pronto(); base.alpha_composite(tit)
         d = ImageDraw.Draw(base); hw = 120 * pl
@@ -140,8 +140,9 @@ R.POS.update(palavra=(140, 830), abertura=(140, 1080), servico=(140, 1130), cta=
 R.DUR.update(palavra=1.0, abertura=1.8, servico=1.8, cta=3.0, brilho=1.3, luz=0.6)
 
 def gera_legenda(palavras, out, estilo="exec", cor_="gold", esconde=()):
-    W, H = 800, 160
-    f = F("mont", 56, 650)
+    """Legenda animada: as palavras entram uma a uma (sobem e acendem), a falada fica dourada."""
+    W, H = 800, 170
+    f = F("mont", 60, 700)
     limpo = lambda t: re.sub(r"[.!?…,;:]+$", "", t)
     grupos = R.agrupa(palavras, 3, 720, f, False)
     n = int((palavras[-1]["e"] + 0.4) * R.FPS) + 1
@@ -150,22 +151,32 @@ def gera_legenda(palavras, out, estilo="exec", cor_="gold", esconde=()):
         for gi, g in enumerate(grupos):
             ini = g[0]["s"] - 0.04
             nxt = grupos[gi + 1][0]["s"] - 0.04 if gi + 1 < len(grupos) else 1e9
-            if ini <= t < min(g[-1]["e"] + 0.25, nxt):
-                return gi, max((i for i, w in enumerate(g) if w["s"] <= t), default=0)
-    def desenha(gi, ativo):
-        ws = [limpo(w["w"]) for w in grupos[gi]]; esp = L(" ", f) + 4
+            if ini <= t < min(g[-1]["e"] + 0.3, nxt):
+                return gi
+    def desenha(gi, t):
+        g = grupos[gi]; ws = [limpo(w["w"]) for w in g]; esp = L(" ", f) + 6
         tot = sum(L(w, f) for w in ws) + esp * (len(ws) - 1); x = (W - tot) / 2
         tela = R.Tela(W, H)
+        ativo = max((i for i, w in enumerate(g) if w["s"] - 0.04 <= t), default=0)
         for i, w in enumerate(ws):
-            tela.texto(x, H / 2, w, f, GOLD if i == ativo else WHITE, "lm"); x += L(w, f) + esp
-        return sombra(tela.pronto(), 8, 210, 3).tobytes()
+            p = ease((t - (g[i]["s"] - 0.04)) / 0.16)
+            if p > 0:
+                cor = GOLD if i == ativo else WHITE
+                c = R.rgb(cor, int(255 * min(1, p * 1.3)))
+                tela.d.text((x * S, (H / 2 + 18 * (1 - p)) * S), w, font=f, fill=c, anchor="lm")
+            x += L(w, f) + esp
+        return sombra(tela.pronto(), 8, 220, 3).tobytes()
     def quadros():
         for k in range(n):
-            st = estado(k / R.FPS)
-            if st is None or any(a <= k / R.FPS < b for a, b in esconde): yield vazio
+            t = k / R.FPS; gi = estado(t)
+            if gi is None or any(a <= t < b for a, b in esconde): yield vazio; continue
+            g = grupos[gi]
+            animando = any(0 <= t - (w["s"] - 0.04) < 0.17 for w in g)
+            chave = (gi, max((i for i, w in enumerate(g) if w["s"] - 0.04 <= t), default=-1))
+            if animando: yield desenha(gi, t)
             else:
-                if st not in cache: cache.clear(); cache[st] = desenha(*st)
-                yield cache[st]
+                if chave not in cache: cache.clear(); cache[chave] = desenha(gi, t)
+                yield cache[chave]
     R.escreve(out, W, H, quadros())
     return dict(arquivo=str(out), w=W, h=H, dur=n / R.FPS)
 R.gera_legenda = gera_legenda

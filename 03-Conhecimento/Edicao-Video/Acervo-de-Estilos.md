@@ -34,3 +34,12 @@ Três identidades prontas. Todas mantêm: rosto livre, logo durante o vídeo, ca
 - **Não misturar vídeos**: cada pasta = um vídeo, só com as falas do roteiro dela. Se faltar fala, cobrir com cenas dele em ação (sem som) e tipografia, nunca com fala de outro assunto.
 - **Tom profissional**: nada de adesivo, rabisco, confete ou som "de desenho". Preferir o Executivo Cinematográfico ou o RA Premium para trabalho.
 - **Capa**: fazer a capa de todo Reels (frame dele com cor tratada, monograma + "RICARDO ALEXANDRE · ESTRATEGISTA DIGITAL" no topo, frase em serifa itálica, título branco e a palavra-chave numa faixa dourada com texto azul-marinho).
+
+## Executivo com fala (vd01 serviços, 30/11) — formato aprovado como base
+- **Ele fala do começo ao fim**: escolher o melhor take de cada trecho do roteiro (vários takes curtos), cortar pela energia da voz e juntar.
+- "Troca de câmera" com takes de enquadramento igual: zoom 1,0 / 1,18 (médio) / 1,35 (close) centrado no rosto, trocando por frase.
+- **Cenas de apoio por cima da voz** (cutaway com fade de 0,15 s) só quando ele cita algo visual: redes sociais, vídeo, criativo, tráfego (imagens de IA no Magnific, Ken Burns).
+- **Legenda animada**: as palavras entram uma a uma (sobem e acendem), a falada em dourado.
+- Degradê escuro no topo e embaixo para os textos lerem sobre a janela clara.
+- Título com espaçamento entre letras: calcular a largura com o espaçamento (senão corta nas laterais ou fica pequeno demais).
+- Antes de editar uma pasta, **listar de novo no Drive**: o Ricardo atualiza o conteúdo (no vd01 os clipes trocaram).
