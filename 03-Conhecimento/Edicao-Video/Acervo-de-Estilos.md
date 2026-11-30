@@ -49,4 +49,4 @@ Três identidades prontas. Todas mantêm: rosto livre, logo durante o vídeo, ca
 - **Emblemas dourados das plataformas** (Meta, Google, Instagram, Facebook, WhatsApp): ícones do pacote `simple-icons` (npm) renderizados com `cairosvg`, anel dourado com degradê e miolo azul-marinho; entram um a um com pop.
 - Peças novas no `estilo_executivo.py`: `chat` (conversa azul e dourado), `botao_ouro` (botão com ícone), `emblema`.
 - **Capa padrão**: `capa.py src saida 'kicker' 'LINHA 1' 'DESTAQUE' x_rosto y_rosto [corFaixa] [corTexto]`.
-- **Drive**: pasta "Agência RA – Vídeos prontos". O conector só envia arquivos de até ~3 MB: capas vão direto; vídeos precisam de outro caminho.
+- **Drive**: pasta "Agência RA – Vídeos prontos". O conector só envia até ~3 MB por arquivo: vídeos vão em HEVC 720p, 2 passadas (`-x265-params pass=1|2:stats=<arquivo próprio>`, nunca dois encodes com o mesmo stats), alvo 2,9 MB, áudio AAC 72k mono. Qualidade quase igual à original.
