@@ -1,0 +1,44 @@
+{
+  "data": "01/12/2026",
+  "subtitulo": "2 e-mails da Sarto - 2 aulas",
+  "tabela": [
+    ["1", "Turma Básica - Lesson 13", "AULA BASE", "30/11 08:29", "35 min"],
+    ["2", "Turma Intermediária - Lesson 23", "AULA BASE", "30/11 18:55", "30 min"]
+  ],
+  "aulas": [
+    {
+      "titulo": "Turma Básica - Lesson 13",
+      "formato": "base",
+      "fid": "16t1JlZMusdsyQ2Oars4hzkKBgnEYcf-c",
+      "meta": "Gravação de 30/11, 08:29, cerca de 53 min brutos",
+      "pedido": "Primeira aula Lesson 13 - Cortar a parte da aula que falamos sobre remédios para enjoo e sono.",
+      "conteudo": "<b>Conteúdo:</b> verbo <i>to be</i> com <i>is he / is she / are you</i> (nome, função, localização, estado físico e emocional, nacionalidade); <i>How old are you?</i>; negativas e contrações (<i>isn't, aren't, I am not</i>); vocabulário <i>fine, sick, upset, worried, expired, rested</i>; simulações de conversa.",
+      "itens": [
+        ["cortar", "<b>PEDIDO DA SARTO:</b> 00:27:20 a 00:34:00, conversa sobre remédios para enjoo e para dormir (de \"Ai, leva um Vonal\" até \"Bom, já trocamos aqui nossas receitas. Vamos lá.\")"],
+        ["cortar", "00:00 a 00:04:22: conversa pessoal antes da aula (viagem e finanças do aluno). Começar em \"Então, vamos começar\""],
+        ["cortar", "00:39:40 a 00:42:30 (aprox.): conversa sobre tripulantes ucranianos e a guerra"],
+        ["cortar", "00:51:50 até o fim: cronograma de embarque do aluno e despedida"],
+        ["manter", "todo o resto, que é a aula"]
+      ]
+    },
+    {
+      "titulo": "Turma Intermediária - Lesson 23",
+      "formato": "base",
+      "fid": "1GY85tcFBmpWuGpsR1ni0n854cxd_rk1v",
+      "meta": "Gravação de 30/11, 18:55, cerca de 42 min brutos",
+      "pedido": "Aula 23 do intermediário.",
+      "conteudo": "<b>Conteúdo:</b> presente contínuo (ação agora, situação temporária, plano futuro): sujeito + <i>to be</i> + <i>-ing</i>, regras de grafia (<i>using, studying, planning</i>), <i>state verbs</i> (<i>know, love, like</i>), <i>looking forward</i>, <i>how are you feeling</i>; exemplos por departamento (radar, pintura, peação, bomba, gerador, cozinha, enfermaria).",
+      "itens": [
+        ["cortar", "00:00 a 00:05:40: espera e problema de áudio no simulado de um aluno. Começar em \"Boa noite, alunos queridos. Vamos começar com a lição 23\""],
+        ["limpar", "por volta de 00:07:50: ruído de televisão no microfone de um aluno"],
+        ["cortar", "00:25:31 a 00:31:00: conversa sobre carreira, salário e embarcações estrangeiras. Voltar em \"Então, vamos ver os exemplos por departamento\""],
+        ["cortar", "00:40:54 até o fim: suporte da plataforma, simulados e despedida"],
+        ["manter", "todo o resto, que é a aula"]
+      ]
+    }
+  ],
+  "avisos": [
+    "<b>Lesson 12 Básica, turma da noite (25/11):</b> a Sarto confirmou por e-mail que essa aula não foi gravada. Não há vídeo de perguntas para ela."
+  ],
+  "controle": "<b>CONTROLE DESTA SOLICITAÇÃO: 2 aulas</b> (Básica Lesson 13, Intermediária Lesson 23).<br/>Nomes sugeridos: BAS-L13 - AULA BASE.mp4 / INT-L23 - AULA BASE.mp4"
+}
