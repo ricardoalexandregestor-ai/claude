@@ -1,0 +1,282 @@
+{
+ "base": "retro/base.mp4",
+ "saida": "retro/final_voz.mp4",
+ "trabalho": "retro/trabalho",
+ "legenda": {
+  "palavras": "retro/palavras.json",
+  "y": 1370,
+  "esconde": [
+   [
+    31.8,
+    99
+   ]
+  ]
+ },
+ "pecas": [
+  {
+   "tipo": "abertura",
+   "args": {
+    "kicker": "tudo começou",
+    "titulo": "Com uma ideia"
+   },
+   "em": 0.35,
+   "dur": 2.2,
+   "y": 1180
+  },
+  {
+   "tipo": "abertura",
+   "args": {
+    "kicker": "no início, era só eu",
+    "titulo": "E um notebook"
+   },
+   "em": 2.75,
+   "dur": 2.2,
+   "y": 1180
+  },
+  {
+   "tipo": "abertura",
+   "args": {
+    "kicker": "poucos seguidores,",
+    "titulo": "Muitas dúvidas"
+   },
+   "em": 5.15,
+   "dur": 2.2,
+   "y": 1180
+  },
+  {
+   "tipo": "abertura",
+   "args": {
+    "kicker": "mas eu sabia",
+    "titulo": "Onde queria chegar"
+   },
+   "em": 7.55,
+   "dur": 2.1,
+   "y": 1180
+  },
+  {
+   "tipo": "luz",
+   "args": {},
+   "em": 9.45,
+   "dur": 0.7,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "tipo": "palavra",
+   "args": {
+    "txt": "GRAVAR"
+   },
+   "em": 9.83,
+   "dur": 1.12,
+   "y": 1250
+  },
+  {
+   "tipo": "palavra",
+   "args": {
+    "txt": "ERRAR"
+   },
+   "em": 11.03,
+   "dur": 1.12,
+   "y": 1250
+  },
+  {
+   "tipo": "palavra",
+   "args": {
+    "txt": "GRAVAR DE NOVO"
+   },
+   "em": 12.23,
+   "dur": 1.12,
+   "y": 1250
+  },
+  {
+   "tipo": "palavra",
+   "args": {
+    "txt": "DIRIGIR"
+   },
+   "em": 13.43,
+   "dur": 1.12,
+   "y": 1250
+  },
+  {
+   "tipo": "palavra",
+   "args": {
+    "txt": "CAPTAR"
+   },
+   "em": 14.63,
+   "dur": 1.12,
+   "y": 1250
+  },
+  {
+   "tipo": "palavra",
+   "args": {
+    "txt": "PLANEJAR"
+   },
+   "em": 15.83,
+   "dur": 1.12,
+   "y": 1250
+  },
+  {
+   "tipo": "palavra",
+   "args": {
+    "txt": "EDITAR"
+   },
+   "em": 17.03,
+   "dur": 1.12,
+   "y": 1250
+  },
+  {
+   "tipo": "palavra",
+   "args": {
+    "txt": "ACREDITAR"
+   },
+   "em": 18.23,
+   "dur": 1.12,
+   "y": 1250
+  },
+  {
+   "tipo": "palavra",
+   "args": {
+    "txt": "EVOLUIR"
+   },
+   "em": 19.43,
+   "dur": 1.12,
+   "y": 1250
+  },
+  {
+   "tipo": "luz",
+   "args": {},
+   "em": 20.3,
+   "dur": 0.6,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "tipo": "cta",
+   "args": {
+    "kicker": "como se fosse",
+    "titulo": "A minha."
+   },
+   "em": 31.85,
+   "dur": 1.25,
+   "y": 1080
+  },
+  {
+   "tipo": "luz",
+   "args": {},
+   "em": 32.8,
+   "dur": 0.6,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "tipo": "abertura",
+   "args": {
+    "kicker": "cada post,",
+    "titulo": "Uma conquista"
+   },
+   "em": 36.267,
+   "dur": 2.7,
+   "y": 1250
+  },
+  {
+   "tipo": "abertura",
+   "args": {
+    "kicker": "cada vídeo,",
+    "titulo": "Uma evolução"
+   },
+   "em": 39.167,
+   "dur": 2.8,
+   "y": 1250
+  },
+  {
+   "tipo": "abertura",
+   "args": {
+    "kicker": "vamos crescer",
+    "titulo": "Juntos?"
+   },
+   "em": 42.767,
+   "dur": 3.3,
+   "y": 1250
+  },
+  {
+   "tipo": "brilho",
+   "args": {},
+   "em": 42.567,
+   "dur": 1.3,
+   "x": 0,
+   "y": 0
+  }
+ ],
+ "sons": [
+  {
+   "som": "impact",
+   "em": 9.8,
+   "db": -16
+  },
+  {
+   "som": "swish",
+   "em": 20.55,
+   "db": -20
+  },
+  {
+   "som": "whoosh",
+   "em": 33.0,
+   "db": -18
+  },
+  {
+   "som": "swish",
+   "em": 36.05,
+   "db": -21
+  },
+  {
+   "som": "swish",
+   "em": 39.05,
+   "db": -21
+  },
+  {
+   "som": "ding",
+   "em": 42.5,
+   "db": -19
+  },
+  {
+   "som": "click",
+   "em": 10.98,
+   "db": -24
+  },
+  {
+   "som": "click",
+   "em": 12.18,
+   "db": -24
+  },
+  {
+   "som": "click",
+   "em": 13.38,
+   "db": -24
+  },
+  {
+   "som": "click",
+   "em": 14.58,
+   "db": -24
+  },
+  {
+   "som": "click",
+   "em": 15.78,
+   "db": -24
+  },
+  {
+   "som": "click",
+   "em": 16.98,
+   "db": -24
+  },
+  {
+   "som": "click",
+   "em": 18.18,
+   "db": -24
+  },
+  {
+   "som": "click",
+   "em": 19.38,
+   "db": -24
+  }
+ ]
+}

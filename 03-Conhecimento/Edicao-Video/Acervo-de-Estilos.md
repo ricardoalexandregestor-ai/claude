@@ -50,3 +50,9 @@ Três identidades prontas. Todas mantêm: rosto livre, logo durante o vídeo, ca
 - Peças novas no `estilo_executivo.py`: `chat` (conversa azul e dourado), `botao_ouro` (botão com ícone), `emblema`.
 - **Capa padrão**: `capa.py src saida 'kicker' 'LINHA 1' 'DESTAQUE' x_rosto y_rosto [corFaixa] [corTexto]`.
 - **Drive**: pasta "Agência RA – Vídeos prontos". O conector só envia até ~3 MB por arquivo: vídeos vão em HEVC 720p, 2 passadas (`-x265-params pass=1|2:stats=<arquivo próprio>`, nunca dois encodes com o mesmo stats), alvo 2,9 MB, áudio AAC 72k mono. Qualidade quase igual à original.
+
+## Retrospectiva emocional (02/12) — "Minha evolução no marketing"
+- Estrutura em 4 atos (46 s): **começo** (cor envelhecida + granulado + fusões, frases em serifa) → **bastidores** (cortes de 1,2 s no tempo da música, uma palavra dourada por corte: GRAVAR, ERRAR, GRAVAR DE NOVO…) → **fala dele** (com cenas de apoio) → **evolução** (ANTES/HOJE em tela dividida, perfil do Instagram, vídeos de hoje) → logo + "vamos crescer juntos?".
+- Material de bastidor do Drive: pastas "Bastidor RA-VD-FT" (VD Bastidores, Bastidor Orlamare, Vídeo extra "feito no barco", VD-Reuniões, Fotos bastidores) e "Meus Videos extras" (falas dele para câmera). Evitar os dois .MOV de ~3 GB.
+- **Nunca usar** as pastas pessoais/jurídicas do Drive (documentos pessoais, conversas, gravações de ligação).
+- Trilha: piano + cordas crescendo (vidIQ, 25 créditos), alta onde não há fala e abaixada durante a fala.
