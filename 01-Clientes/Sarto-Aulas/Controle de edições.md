@@ -19,7 +19,9 @@ Regra: a cobrança é por aula (R$ 100; lote de 15 = R$ 1.500). O vídeo de perg
 | 4 | 26/11 | Básica | Lesson 12 | base (manhã); a turma da noite não foi gravada (Sarto confirmou) |
 | 5 | 01/12 | Básica | Lesson 13 | base, cortar a conversa sobre remédios |
 | 6 | 01/12 | Intermediária | Lesson 23 | base |
+| 7 | 04/12 | Básica | Lesson 14 | base |
+| 8 | 04/12 | Intermediária | Lesson 24 | base |
 
-**Lote 4 até 01/12: 6 de 15 aulas.**
+**Lote 4 até 04/12: 8 de 15 aulas.**
 
 Gerador de PDF: `_gerador/pedido_pdf.py` + um JSON por solicitação.

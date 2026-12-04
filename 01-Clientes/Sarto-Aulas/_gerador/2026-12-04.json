@@ -1,0 +1,41 @@
+{
+  "data": "04/12/2026",
+  "subtitulo": "2 e-mails da Sarto - 2 aulas",
+  "tabela": [
+    ["1", "Turma Básica - Lesson 14", "AULA BASE", "02/12 08:26", "20 min"],
+    ["2", "Turma Intermediária - Lesson 24", "AULA BASE", "02/12 18:58", "48 min"]
+  ],
+  "aulas": [
+    {
+      "titulo": "Turma Básica - Lesson 14",
+      "formato": "base",
+      "fid": "1IIaw4xggE2jGcnVqUWxFQh5ywTC_s2Ju",
+      "meta": "Gravação de 02/12, 08:26, cerca de 25 min brutos (aula com um aluno)",
+      "pedido": "(sem texto, só encaminhou as anotações)",
+      "conteudo": "<b>Conteúdo:</b> perguntas sobre terceiras pessoas com <i>his / her</i>: função (<i>What is his rank? Is he the chief engineer?</i>, diferença <i>the</i> × <i>a</i>), localização (<i>workshop, pump room, bridge wings, engine room stairs</i>), estado (<i>How is he? fine, sad, seasick, sleepy</i>), nacionalidade (<i>Where does he come from?</i>) e nome (<i>What is her name?</i>).",
+      "itens": [
+        ["cortar", "00:00 a 00:02:15: comentário da professora sobre a estratégia do curso para alunos embarcados (assunto interno). Começar em \"Então, vamos começar a lição 14\""],
+        ["cortar", "00:22:47 até o fim: conversa sobre o histórico de estudo do aluno, aviso do recesso de fim de ano e despedida"],
+        ["manter", "todo o resto, que é a aula"]
+      ]
+    },
+    {
+      "titulo": "Turma Intermediária - Lesson 24",
+      "formato": "base",
+      "fid": "1oXRsxx_z0ui7ZSiwOIZfn0PLAgUaWLkW",
+      "meta": "Gravação de 02/12, 18:58, cerca de 57 min brutos",
+      "pedido": "(sem texto, só encaminhou as anotações)",
+      "conteudo": "<b>Conteúdo:</b> speaking com presente contínuo: perguntas (inversão do <i>to be</i>) e pronomes interrogativos em manobra de fundeio (colher a amarra, freio, embreagem, barbutim, zona de chicoteio, pressão do óleo do molinete); tempo verbal certo nas respostas de rádio; passadiço (alarmes, posições, radar, piloto automático, cartas, VHF, ECDIS, correção de giro).",
+      "itens": [
+        ["cortar", "00:00 a 00:01:00: conversa antes da aula sobre onde a professora leciona. Começar em \"Vamos começar a aula 24\""],
+        ["cortar", "00:48:06 a 00:49:58: conversa dos alunos sobre documentação e praticagem no CIABA e queda de internet da professora"],
+        ["cortar", "por volta de 00:52:30 até o fim: proposta de cronograma até o Natal, prova final e despedida"],
+        ["manter", "todo o resto, que é a aula"]
+      ]
+    }
+  ],
+  "avisos": [
+    "<b>Formato:</b> a Sarto não indicou o formato nestes e-mails. Cada aula tem uma gravação só, então as duas seguem como AULA BASE."
+  ],
+  "controle": "<b>CONTROLE DESTA SOLICITAÇÃO: 2 aulas</b> (Básica Lesson 14, Intermediária Lesson 24).<br/>Nomes sugeridos: BAS-L14 - AULA BASE.mp4 / INT-L24 - AULA BASE.mp4"
+}
