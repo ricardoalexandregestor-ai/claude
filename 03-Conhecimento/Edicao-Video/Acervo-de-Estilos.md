@@ -72,3 +72,9 @@ Três identidades prontas. Todas mantêm: rosto livre, logo durante o vídeo, ca
 - Preto e branco de alto contraste com leve tom quente + granulado + faixas pretas (64 px), palavras em Anton com destaque âmbar (#F2A541), logo circular ("LOGO RA") como marca d'água e cartão final com brilho âmbar.
 - Transições: soco de zoom nos últimos 5 quadros de cada corte, flash branco de 2 quadros nas viradas de compasso, queimado de filme (luz laranja), glitch nas rajadas.
 - Regras do Ricardo: **sem data e sem número de clientes** nos textos; **nenhuma cena repetida**.
+
+## Retrospectiva v5 "Starburster" (04/12) — música enviada pelo Ricardo
+- Cor natural e nítida (contraste leve, saturação +12 %, unsharp), sem P&B. Formatos por compasso: tela cheia com movimento (zoom-out de soco / pan para os lados), tela dividida, faixa de cinema 2.39 sobre o mesmo vídeo desfocado, janela (PiP) com borda branca sobre fundo desfocado, três colunas, rajadas de 1 tempo.
+- Estrutura na música (98 BPM): subida 4 compassos (cortes de 2 tempos) → explosão (8 cortes de 1 tempo) → miolo de 7 compassos com formatos variados → respiro com ele em cena → logo HQ (gerada do PNG original de 5000 px) com brilho.
+- **Sincronismo**: aparar cada trecho no quadro exato da grade (somar a grade e arredondar o acumulado, não cada trecho). Depois buscar o **início da música** que maximiza o fluxo espectral nos tempos de corte reais (achou 10,88 s: mediana −4 ms, 22/29 cortes < 40 ms).
+- `compor` falha se o áudio da base for totalmente mudo (loudnorm −inf): pôr pelo menos um som discreto.

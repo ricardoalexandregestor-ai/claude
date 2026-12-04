@@ -231,6 +231,21 @@ R.TIPOS.update(tag=p_tag, contador=p_contador)
 R.POS.update(tag=(140, 300), contador=(140, 700))
 R.DUR.update(tag=2.2, contador=2.4)
 
+def p_linha(txt, **_):
+    """Palavra fina com espaçamento largo e dois fios que se abrem (elegante, sem caixa)."""
+    W, H = 800, 160
+    f = F("mont", 46, 300)
+    while espaco(txt.upper(), f, 18) > 720: f = F("mont", int(f.size / S) - 2, 300)
+    def quadro(t, D):
+        p = ease(t / 0.45); sai = min(1, (D - t) / 0.3)
+        tela = R.Tela(W, H)
+        texto_esp(tela.d, W / 2, 80, txt.upper(), f, WHITE, 18 + 14 * (1 - p))
+        hw = 60 * ease((t - 0.2) / 0.4)
+        tela.d.rectangle([int((W / 2 - hw) * S), int(128 * S), int((W / 2 + hw) * S), int(131 * S)], fill=R.rgb(GOLD))
+        return R.move(sombra(tela.pronto(), 10, 220), alfa=p * sai)
+    return (W, H), quadro
+R.TIPOS.update(linha=p_linha); R.POS.update(linha=(140, 1450)); R.DUR.update(linha=2.3)
+
 def gera_legenda(palavras, out, estilo="exec", cor_="gold", esconde=()):
     """Legenda animada: as palavras entram uma a uma (sobem e acendem), a falada fica dourada."""
     W, H = 800, 170
