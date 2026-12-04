@@ -94,7 +94,18 @@ def p_botao(txt="Chama no WhatsApp", **_):
         return R.move(tela.pronto(), esc=(0.6 + 0.4 * p) * pul, alfa=p)
     return (W, H), quadro
 
-R.TIPOS.update(kin=p_kin, whats=p_whats, botao=p_botao)
+import numpy as _np
+from PIL import Image as _Im
+def p_luz(**_):
+    W, H = 1080, 1920
+    yy, xx = _np.mgrid[0:H:4, 0:W:4]
+    def quadro(t, D):
+        k = math.sin(math.pi * min(1, t / D)); cx, cy = 200 + 700 * t / D, 500 + 300 * t / D
+        g = _np.exp(-(((xx - cx) / 420) ** 2 + ((yy - cy) / 620) ** 2)) * 160 * k
+        a = _Im.fromarray(g.astype(_np.uint8), "L").resize((W, H), _Im.BILINEAR)
+        im = _Im.new("RGBA", (W, H), (255, 150, 60, 0)); im.putalpha(a); return im
+    return (W, H), quadro
+R.TIPOS.update(kin=p_kin, whats=p_whats, botao=p_botao, luz=p_luz); R.POS.update(luz=(0,0)); R.DUR.update(luz=0.6)
 R.POS.update(kin=(140, 250), whats=(140, 1000), botao=(140, 1300))
 R.DUR.update(kin=1.6, whats=3.0, botao=3.0)
 if __name__ == "__main__":

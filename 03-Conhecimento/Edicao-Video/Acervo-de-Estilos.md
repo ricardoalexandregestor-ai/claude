@@ -67,3 +67,8 @@ Três identidades prontas. Todas mantêm: rosto livre, logo durante o vídeo, ca
 - Telas divididas em 3 (painéis entrando um por batida) e em 2 (fio dourado no meio, palavra em cima da emenda), mosaico 2×2 com os vídeos de hoje, rajadas de 0,6 s com glitch, etiqueta de lugar com pino (`tag`), contador animado (`contador`).
 - Versão SEM música para o Ricardo pôr música licenciada pela biblioteca do Instagram (música de série/artista não entra no arquivo: direitos autorais).
 - Drive: pastas de clientes não compartilhadas por link não baixam direto (volta tela de login). Usar só o que baixa ou pedir para compartilhar a pasta.
+
+## Retrospectiva v4 "P&B Cinema" (04/12)
+- Preto e branco de alto contraste com leve tom quente + granulado + faixas pretas (64 px), palavras em Anton com destaque âmbar (#F2A541), logo circular ("LOGO RA") como marca d'água e cartão final com brilho âmbar.
+- Transições: soco de zoom nos últimos 5 quadros de cada corte, flash branco de 2 quadros nas viradas de compasso, queimado de filme (luz laranja), glitch nas rajadas.
+- Regras do Ricardo: **sem data e sem número de clientes** nos textos; **nenhuma cena repetida**.
