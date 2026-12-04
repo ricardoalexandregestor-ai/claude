@@ -56,3 +56,9 @@ Três identidades prontas. Todas mantêm: rosto livre, logo durante o vídeo, ca
 - Material de bastidor do Drive: pastas "Bastidor RA-VD-FT" (VD Bastidores, Bastidor Orlamare, Vídeo extra "feito no barco", VD-Reuniões, Fotos bastidores) e "Meus Videos extras" (falas dele para câmera). Evitar os dois .MOV de ~3 GB.
 - **Nunca usar** as pastas pessoais/jurídicas do Drive (documentos pessoais, conversas, gravações de ligação).
 - Trilha: piano + cordas crescendo (vidIQ, 25 créditos), alta onde não há fala e abaixada durante a fala.
+
+## Corte na batida (retrospectiva v2, 04/12)
+- Música famosa (ex.: tema de série) não entra: direitos autorais derrubam/silenciam no Instagram. Gerar trilha original "no clima" (vidIQ) com BPM fixo no prompt.
+- Medir o BPM e o tempo forte com fluxo espectral (numpy); ajustar com `atempo` para BPM exato (99,5 → 100 = `atempo=1.005`) e `adelay` para o tempo forte cair nos cortes.
+- Grade de 100 BPM: compasso 2,4 s (cenas narrativas), 1,2 s (montagem com palavras), 0,6 s (rajadas finais com glitch RGB).
+- Conferir: desvio mediano entre corte e batida mais próxima (ficou −7 ms).
