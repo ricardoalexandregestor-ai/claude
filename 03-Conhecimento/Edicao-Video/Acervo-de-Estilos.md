@@ -62,3 +62,8 @@ Três identidades prontas. Todas mantêm: rosto livre, logo durante o vídeo, ca
 - Medir o BPM e o tempo forte com fluxo espectral (numpy); ajustar com `atempo` para BPM exato (99,5 → 100 = `atempo=1.005`) e `adelay` para o tempo forte cair nos cortes.
 - Grade de 100 BPM: compasso 2,4 s (cenas narrativas), 1,2 s (montagem com palavras), 0,6 s (rajadas finais com glitch RGB).
 - Conferir: desvio mediano entre corte e batida mais próxima (ficou −7 ms).
+
+## Retrospectiva v3 "Mosaico" (04/12) — só imagem e música
+- Telas divididas em 3 (painéis entrando um por batida) e em 2 (fio dourado no meio, palavra em cima da emenda), mosaico 2×2 com os vídeos de hoje, rajadas de 0,6 s com glitch, etiqueta de lugar com pino (`tag`), contador animado (`contador`).
+- Versão SEM música para o Ricardo pôr música licenciada pela biblioteca do Instagram (música de série/artista não entra no arquivo: direitos autorais).
+- Drive: pastas de clientes não compartilhadas por link não baixam direto (volta tela de login). Usar só o que baixa ou pedir para compartilhar a pasta.

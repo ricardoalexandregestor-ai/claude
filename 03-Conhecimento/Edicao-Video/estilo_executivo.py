@@ -198,6 +198,39 @@ R.TIPOS.update(chat=p_chat, botao_ouro=p_botao_ouro, emblema=p_emblema)
 R.POS.update(chat=(140, 1000), botao_ouro=(140, 1320), emblema=(140, 900))
 R.DUR.update(chat=2.0, botao_ouro=2.5, emblema=1.2)
 
+def p_tag(txt, **_):
+    """Etiqueta de lugar com pino, entra deslizando da esquerda."""
+    W, H = 800, 110
+    f = F("mont", 34, 700)
+    def quadro(t, D):
+        p = ease(t / 0.3); sai = min(1, (D - t) / 0.2)
+        tela = R.Tela(W, H); bw = L(txt.upper(), f) + 110
+        tela.d.rounded_rectangle([int(10 * S), int(20 * S), int((10 + bw) * S), int(90 * S)], radius=35 * S, fill=R.rgb("#0A1124", 225), outline=R.rgb(GOLD), width=2 * S)
+        cx, cy = 50, 52
+        tela.d.ellipse([int((cx - 15) * S), int((cy - 20) * S), int((cx + 15) * S), int((cy + 10) * S)], fill=R.rgb(GOLD))
+        tela.d.polygon([int(v * S) for v in (cx - 12, cy, cx + 12, cy, cx, cy + 22)], fill=R.rgb(GOLD))
+        tela.d.ellipse([int((cx - 6) * S), int((cy - 11) * S), int((cx + 6) * S), int((cy + 1) * S)], fill=R.rgb("#0A1124"))
+        texto_esp(tela.d, 82, 55, txt.upper(), f, WHITE, 4, anc="l")
+        return R.move(sombra(tela.pronto(), 10, 180), dx=-140 * (1 - p), alfa=p * sai)
+    return (W, H), quadro
+
+def p_contador(valor, rotulo, **_):
+    W, H = 800, 420
+    fn, fr = F("mont", 230, 850), F("mont", 44, 700)
+    def quadro(t, D):
+        p = ease(t / 0.9); a = ease(t / 0.25) * min(1, (D - t) / 0.25)
+        tela = R.Tela(W, H)
+        tela.d.text((W / 2 * S, 170 * S), f"{int(round(valor * p))}", font=fn, fill=R.rgb(GOLD), anchor="mm")
+        texto_esp(tela.d, W / 2, 330, rotulo.upper(), fr, WHITE, 6)
+        pl = ease((t - 0.5) / 0.4); d = tela.d; hw = 150 * pl
+        d.rectangle([int((W / 2 - hw) * S), int(280 * S), int((W / 2 + hw) * S), int(285 * S)], fill=R.rgb(GOLD))
+        return R.move(sombra(tela.pronto(), 16, 200), esc=0.9 + 0.1 * ease(t / 0.4), alfa=a)
+    return (W, H), quadro
+
+R.TIPOS.update(tag=p_tag, contador=p_contador)
+R.POS.update(tag=(140, 300), contador=(140, 700))
+R.DUR.update(tag=2.2, contador=2.4)
+
 def gera_legenda(palavras, out, estilo="exec", cor_="gold", esconde=()):
     """Legenda animada: as palavras entram uma a uma (sobem e acendem), a falada fica dourada."""
     W, H = 800, 170
