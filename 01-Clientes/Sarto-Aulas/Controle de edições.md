@@ -21,7 +21,9 @@ Regra: a cobrança é por aula (R$ 100; lote de 15 = R$ 1.500). O vídeo de perg
 | 6 | 01/12 | Intermediária | Lesson 23 | base |
 | 7 | 04/12 | Básica | Lesson 14 | base |
 | 8 | 04/12 | Intermediária | Lesson 24 | base |
+| 9 | 08/12 | Básica | Lesson 15 | base |
+| — | 08/12 | Intermediária | Lesson 25 | e-mail sem gravação: só conta quando chegar o link |
 
-**Lote 4 até 04/12: 8 de 15 aulas.**
+**Lote 4 até 08/12: 9 de 15 aulas** (+ Lesson 25 pendente de gravação).
 
 Gerador de PDF: `_gerador/pedido_pdf.py` + um JSON por solicitação.
