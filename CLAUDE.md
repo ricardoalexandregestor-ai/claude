@@ -65,7 +65,7 @@ Plano de conectores para o modo agência: `99-Setup/06-Modo-Agencia.md`.
   `estrutura-de-campanha-meta`, `estrategista-de-criativos-meta`, `copy-de-anuncio-meta`,
   `auditor-de-politicas-meta`, `relatorio-para-cliente-meta`.
 - **Edição de vídeo (padrão RA)**: `edicao-video-ra` (motor + estilos em `03-Conhecimento/Edicao-Video/`).
-- **Conteúdo / vídeo**: `carrosseis-paper`, `recriar-carrossel`, `recriar-carrossel-image-gen`,
+- **Conteúdo / vídeo**: `editar-video (Fábrica de Conteúdo)`, `carrosseis-paper`, `recriar-carrossel`, `recriar-carrossel-image-gen`,
   `reels-aula-paper`, `paper-design`, `edit-videos`, `cortes-multi-perfil`,
   `headlines-youtube`, `thumbnails-youtube`, `gerar-roteiros`, `roteiros-virais`,
   `gerar-sequencia-stories`, `tom-de-voz`.
@@ -73,6 +73,16 @@ Plano de conectores para o modo agência: `99-Setup/06-Modo-Agencia.md`.
 - **Prospecção e publicação**: `prospeccao-com-agentes`, `publicar-agendar-posts`, `automacao-direct`.
 - **Infra**: `setup-vibehub-os`, `revisar-seguranca`, `vha-vibe-marketing`.
 - **Formato Obsidian**: `obsidian-markdown`, `obsidian-bases`, `obsidian-cli`, `json-canvas`, `knap`, `defuddle`.
+
+## Edição de vídeo
+- **Fábrica de Conteúdo com IA** em `C:\Users\Usuario\fabrica-de-conteudo` (skill global `editar-video`, dispara sozinha).
+  Manual: `03-Conhecimento/Fabrica-de-Conteudo.md`.
+- Fluxo do Drive: bruto em `Meu Drive\Fabrica\Entrada\<cliente>\` → copiado para a Fábrica → editado →
+  final em `Meu Drive\Fabrica\Prontos\<cliente>\`.
+- **Nunca** pôr vídeo, áudio ou dado de cliente neste vault. Na nota do cliente vai só a linha em `## Vídeos (Fábrica)`.
+- Pelo celular, a porta de entrada é esta pasta (`Documents\claude`) via Remote Control.
+- Estilos RA (executivo, cinema, retrospectiva), Acervo RA (sons, luzes, LUTs) e regras do Ricardo: skill `edicao-video-ra`.
+  Usar junto com a Fábrica: a Fábrica é o motor no notebook; `edicao-video-ra` dá o padrão visual RA.
 
 ## Mapa do vault
 | Pasta | Conteúdo |

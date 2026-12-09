@@ -23,8 +23,10 @@
 
 ## 🟠 HD externo e Drive (2026-11-15)
 - [x] F: organizado (estrutura numerada 01–09 + 99 - Revisar Total), duplicados apagados, 216 GB livres.
-- [ ] Revisar `F:\99 - Revisar Total` com o Claude (versões repetidas de episódios 8,6 GB, legendas extras, músicas sem gênero, PDFs antigos).
-- [ ] Apagar à mão a pasta vazia `F:\BACKUP` (só tem desktop.ini; a ferramenta bloqueou a remoção).
+- [x] 2ª rodada (17–18/11): Orkut restaurado, ocultos, músicas, capas, fotos, documentos, prints — ver [[2026-11-18]].
+- [ ] Conferir a Lixeira e esvaziar (o espaço do F: só volta depois). Restaurar = log `Documents\Inventario-lixeira-2026-11-17.csv`.
+- [ ] Conferir `F:\01 - Documentos\09 - Escaneados a conferir` (23 PDFs ilegíveis no OCR) e `08 - Fotos de documentos\Imagens do WhatsApp`.
+- [ ] Pasta 10 (jurídico): baixar a pasta jurídica do Drive (BO, processo, 3 fotos) com internet boa; prints de conversa não estão no HD — estão no celular.
 - [ ] Com internet boa: instalar Google Drive para computador (login 1x), subir material de cliente para as pastas de cada cliente,
       espelhar a estrutura do F: e ligar backup das fotos no Google Fotos (conferir espaço da conta antes: fotos ≈ 17 GB).
 - [ ] Séries sem áudio PT: Arrow, Breaking Bad, House of Cards (e parte de Dexter/HTGAWM). Só com áudio que você já tenha.
