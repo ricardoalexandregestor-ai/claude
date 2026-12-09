@@ -78,3 +78,17 @@ Três identidades prontas. Todas mantêm: rosto livre, logo durante o vídeo, ca
 - Estrutura na música (98 BPM): subida 4 compassos (cortes de 2 tempos) → explosão (8 cortes de 1 tempo) → miolo de 7 compassos com formatos variados → respiro com ele em cena → logo HQ (gerada do PNG original de 5000 px) com brilho.
 - **Sincronismo**: aparar cada trecho no quadro exato da grade (somar a grade e arredondar o acumulado, não cada trecho). Depois buscar o **início da música** que maximiza o fluxo espectral nos tempos de corte reais (achou 10,88 s: mediana −4 ms, 22/29 cortes < 40 ms).
 - `compor` falha se o áudio da base for totalmente mudo (loudnorm −inf): pôr pelo menos um som discreto.
+
+## Referências e materiais estudados (consolidado em 09/12)
+- **Kit "Fábrica de Conteúdo – modo celular"** (`celular.zip` = `celular_2/3.zip`, idênticos): `receitas.py`, `ferramentas.py`,
+  10 sons, 9 peças animadas (.mov), fontes Anton/Space Grotesk/IBM Plex. Uso pessoal → fica fora do Git (`kit-edicao/`).
+- **Guia de pedidos**: ajuste sempre no formato *"no segundo <t>, <o que está errado> — refaz só o que mudou"*;
+  roteiro com gancho no 1º quadro e chamada só no fim.
+- **Fábrica de capas**: título em 2 linhas (`linha1|linha2`), destaque numa faixa; foto do peito pra cima, cabeça inteira
+  com folga, camisa escura e lisa; ícones laterais opcionais. No padrão RA a faixa é dourada (não vermelha).
+- **Biblioteca de motion e som**: quando ele falar um número, preço, lista ou passos, entra uma peça na tela no tempo da fala
+  (contador, lista, passos, print com grifo, depoimento), já com o som dela. No padrão RA: só peças sóbrias (sem rabisco/confete).
+- **Vídeos de referência** (corretor de imóveis, Armorial, Sunville, VD JEF/Lisi): legenda com caixa, etiquetas com ícone
+  abaixo do queixo, títulos acima da cabeça, zoom alternado por frase, B-roll em câmera lenta, cartão final com logo.
+- **Retrospectiva Starburster (v1–v6)**: cortes no grid de batidas por quadro exato; refrão no "drop" da montagem;
+  cronologia (evolução) + layouts dourados (split, faixa, PIP, tripla); LUT de luxo; logo exposta e cartão final HQ.

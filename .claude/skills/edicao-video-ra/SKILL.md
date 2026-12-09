@@ -4,7 +4,7 @@ description: Edita vídeos da Agência RA (Reels, retrospectiva, institucional, 
 ---
 # Edição de vídeo — padrão RA
 
-Tudo o que foi aprendido está em `03-Conhecimento/Edicao-Video/`. Leia antes de começar:
+Tudo o que foi aprendido está em `03-Conhecimento/Edicao-Video/`. Leia antes de começar (inclui tudo o que foi estudado — kit, guias, capas, motion, vídeos de referência):
 `Estilo-RA.md` (identidade), `Acervo-de-Estilos.md` (estilos + regras do Ricardo), `Acervo-RA.md` (sons, luzes, LUTs).
 
 ## 1. Preparar o ambiente
@@ -27,7 +27,17 @@ Tudo o que foi aprendido está em `03-Conhecimento/Edicao-Video/`. Leia antes de
 6. Capa sempre (`capa.py`), logo durante o vídeo e no final.
 7. Entregar no chat + versão leve HEVC 720p (< 3 MB) na pasta do Drive "Agência RA – Vídeos prontos"; registrar no diário.
 
-## 3. Regras do Ricardo (inegociáveis)
+## 3. Checklist de nível alto (conferir antes de entregar)
+- Gancho forte no 1º segundo (frase ou imagem mais forte primeiro); corte a cada 1–3 s, nunca tela parada.
+- Cortes e peças no tempo da batida/fala; refrão ou "drop" no momento de virada do vídeo.
+- Camadas de som: trilha com ducking sob a voz + whoosh nos cortes + impacto nas viradas + brilho na logo (Acervo RA).
+- Cor: LUT RA do estilo (Luxo, Navy Cinema, Dourado Quente, Matte) + grão leve; clarões dourados só nas viradas.
+- Movimento: zoom alternado por frase, B-roll em câmera lenta, transições sóbrias (sem hblur).
+- Número/preço/lista falado → peça na tela no tempo da fala (biblioteca de motion), sempre fora do rosto.
+- Legenda dentro da área segura (sem cobrir rosto nem a interface do Instagram); voz limpa; −14 LUFS.
+- Conferir uma tira de quadros e os pontos de corte antes de mandar; pedidos de ajuste no formato "no segundo t, ...".
+
+## 4. Regras do Ricardo (inegociáveis)
 - Rosto sempre livre de texto e ícones. Profissional e elegante, nunca infantil (sem confete, sem P&B).
 - Não misturar vídeos de assuntos diferentes. Não repetir cena. Sem datas e sem números de clientes.
 - Ele aparecendo em ação/falando > imagem genérica.
