@@ -18,6 +18,10 @@ $d="$HOME\.claude\skills"; New-Item -ItemType Directory -Force $d | Out-Null; Se
 ```
 O pacote `vha-vibe-marketing-completo` traz 11 skills dentro. Total instalado: **23**.
 
+## Skills do vault no app Claude
+As skills de `.claude/skills/` valem sozinhas no Claude Code. No app (claude.ai/celular) subir os zips de
+[[99-Setup/Skills-para-o-app/LEIA-ME|Skills-para-o-app]] em Configurações → Capacidades → Skills.
+
 ## Conectores do app (claude.ai → Configurações → Conectores)
 | Ferramenta | Status | Observação |
 |---|---|---|

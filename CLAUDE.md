@@ -55,15 +55,19 @@ Plano de conectores para o modo agência: `99-Setup/06-Modo-Agencia.md`.
 ## Onde ficam as skills
 | Local | O que tem |
 |---|---|
-| `.claude/skills/` (este vault) | 14 skills: 7 de Meta Ads + 6 de formato Obsidian + `edicao-video-ra`. Versionadas no Git, valem em qualquer máquina que clonar. |
+| `.claude/skills/` (este vault) | 17 skills: 10 de Meta Ads + 6 de formato Obsidian + `edicao-video-ra`. Versionadas no Git, valem em qualquer máquina que clonar. Zips para o app em `99-Setup/Skills-para-o-app/`. |
 | `~/.claude/skills` (notebook) | 26 skills do arsenal Vibehub. Só neste notebook, **não** versionadas. |
 | Plugin `anthropic-skills` | Fornece `estrutura-campanha-funil`, `matheus-zappiello`, `copy-lp-queiroz` e outras. Gerenciado pelo app, fora das duas pastas acima. |
 
 ## Skills por tarefa
 - **Tráfego pago (método)**: `gestao-trafego-ra`, `estrutura-campanha-funil`, `matheus-zappiello`.
+- **Meta Ads (rotina da conta / motor de decisão)**: `motor-de-decisao-meta` (TCPL, teto de anúncios, fair-share d7,
+  desligar/rotacionar/escalar, leitura diária com 1 proposta, auditoria mensal, script `ads.py`). Resumo: `03-Conhecimento/Meta-Ads-Motor-de-Decisao.md`.
 - **Meta Ads (operação)**: `diagnostico-de-campanha-meta`, `calculadora-de-metas-meta`,
   `estrutura-de-campanha-meta`, `estrategista-de-criativos-meta`, `copy-de-anuncio-meta`,
   `auditor-de-politicas-meta`, `relatorio-para-cliente-meta`.
+- **Criativo e concorrência**: `criativo-de-anuncio` (variações em escala, iteração por dados, IA de imagem/vídeo/voz),
+  `extrator-anuncios-concorrentes` (Biblioteca de Anúncios → ângulos).
 - **Edição de vídeo (padrão RA)**: `edicao-video-ra` (motor + estilos em `03-Conhecimento/Edicao-Video/`).
 - **Conteúdo / vídeo**: `editar-video (Fábrica de Conteúdo)`, `carrosseis-paper`, `recriar-carrossel`, `recriar-carrossel-image-gen`,
   `reels-aula-paper`, `paper-design`, `edit-videos`, `cortes-multi-perfil`,
