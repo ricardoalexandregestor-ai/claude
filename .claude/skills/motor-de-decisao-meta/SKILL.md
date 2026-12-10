@@ -138,6 +138,16 @@ Anúncio que gastou menos que isso em 7 d = a Meta descartou → desligar e subs
 Divisão de verba acima de ~R$ 100/dia: **80% escala** (anúncios provados) / **20% teste** (conceitos novos) em conjuntos separados,
 para os provados não matarem os testes de fome. Promoção teste → escala: ≥ 14 d, ≥ 3 leads qualificados, CPL qualificado ≤ TCPL.
 
+**Refinamentos (pacote Skill Ads, dez/2026)** — análises detalhadas na skill `analises-meta-ads`:
+- **Fadiga com régua justa**: comparar a **melhor janela de 7 d** do anúncio com os últimos 7 d (CPR +25%, CTR/hook −20%, CPM +30%),
+  **descontando a variação da conta inteira**. Frequência alta só reforça. Só julga com ≥ 10 dias e ≥ 20 resultados.
+- **Antes de ESCALAR ou DESLIGAR por CPL**, decompor: CPL = CPM ÷ (1000 × CTR × conversão). Se quem subiu foi o CPM da conta toda, é leilão, não o anúncio.
+- **Escalar campanha**: CPR 20%+ melhor que a média, com volume, degraus de +20% a cada 3+ dias (o motor mantém os 5 dias de folga em verba baixa).
+- **Rastreamento primeiro**: cliques estáveis e conversões caindo = Pixel/CAPI/WhatsApp, não criativo. EMQ ≥ 7; servidor ≥ 75% do navegador;
+  Meta vs planilha de leads > 110% (contagem dupla) ou < 60% (sinal perdido).
+- **Pacing**: projeção = gasto do mês + ritmo de 7 d × dias restantes; > 115% ou < 85% da verba → alerta.
+- **Regras automáticas** (no Gerenciador, se usar): começar só com **notificação**, com volume mínimo (100+ cliques, 10+ conversões) e fora do aprendizado.
+
 Regras do caso para não esquecer:
 - 3 leads "sérios" valem mais que 30 leads baratos: **qualidade decide a escala, não o CPL.**
 - Nunca desligar sem substituto pronto (exceção: hook < 15%).

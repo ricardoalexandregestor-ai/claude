@@ -55,7 +55,7 @@ Plano de conectores para o modo agência: `99-Setup/06-Modo-Agencia.md`.
 ## Onde ficam as skills
 | Local | O que tem |
 |---|---|
-| `.claude/skills/` (este vault) | 17 skills: 10 de Meta Ads + 6 de formato Obsidian + `edicao-video-ra`. Versionadas no Git, valem em qualquer máquina que clonar. Zips para o app em `99-Setup/Skills-para-o-app/`. |
+| `.claude/skills/` (este vault) | 18 skills: 11 de Meta Ads + 6 de formato Obsidian + `edicao-video-ra`. Versionadas no Git, valem em qualquer máquina que clonar. Zips para o app em `99-Setup/Skills-para-o-app/`. |
 | `~/.claude/skills` (notebook) | 26 skills do arsenal Vibehub. Só neste notebook, **não** versionadas. |
 | Plugin `anthropic-skills` | Fornece `estrutura-campanha-funil`, `matheus-zappiello`, `copy-lp-queiroz` e outras. Gerenciado pelo app, fora das duas pastas acima. |
 
@@ -63,6 +63,8 @@ Plano de conectores para o modo agência: `99-Setup/06-Modo-Agencia.md`.
 - **Tráfego pago (método)**: `gestao-trafego-ra`, `estrutura-campanha-funil`, `matheus-zappiello`.
 - **Meta Ads (rotina da conta / motor de decisão)**: `motor-de-decisao-meta` (TCPL, teto de anúncios, fair-share d7,
   desligar/rotacionar/escalar, leitura diária com 1 proposta, auditoria mensal, script `ads.py`). Resumo: `03-Conhecimento/Meta-Ads-Motor-de-Decisao.md`.
+- **Meta Ads (auditoria e análises, só leitura)**: `analises-meta-ads` (nota 0–10 + ICE, fadiga, sobreposição, diagnóstico de CPL,
+  anomalia, pacing, desperdício, frequência, resumo semanal, prompts prontos). Resumo: `03-Conhecimento/Meta-Ads-Analises-e-Auditoria.md`.
 - **Meta Ads (operação)**: `diagnostico-de-campanha-meta`, `calculadora-de-metas-meta`,
   `estrutura-de-campanha-meta`, `estrategista-de-criativos-meta`, `copy-de-anuncio-meta`,
   `auditor-de-politicas-meta`, `relatorio-para-cliente-meta`.
