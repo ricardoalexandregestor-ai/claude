@@ -1,0 +1,54 @@
+# Lançamento 01 — {{CLIENTE}} · Leads
+# Estrutura do caso de referência. É criado PAUSADO:
+#   python3 .claude/skills/motor-de-decisao-meta/scripts/ads.py --client C:/Users/Usuario/agencia-ads/{{cliente}}/06-ads launch launch-01.toml --dry-run
+# Só liga com "sim" escrito do Ricardo: ... go launch-01.toml --week 1
+
+link = ""   # link externo exigido pelo lead ad (site ou LP do cliente)
+
+[campaign]
+name = "{{CLIENTE}} | Leads | <praça> | <aaaa-mm>"
+objective = "OUTCOME_LEADS"
+special_category = []            # imóvel venda/aluguel = ["HOUSING"] (sem idade/gênero/lookalike)
+special_category_countries = []  # países do PÚBLICO quando houver categoria especial (ex.: ["BR"])
+# beneficiary = ""               # só se o público for da UE (DSA)
+# payer = ""
+
+[[adset]]
+name = "Prospecção · <praça>"    # não mudar depois do lançamento: é como o conjunto é reencontrado
+daily_budget = 0                 # R$/dia, do orçamento aprovado
+countries = ["BR"]               # ou regions = ["<key>"] / cities = ["<key>"] + radius_km = 15
+interests = []                   # vazio = Advantage+ público
+advantage_audience = true
+# age_min = 25
+# age_max = 55
+
+[form]
+name = "{{CLIENTE}} — contato (maior intenção) v1"
+locale = "pt_BR"
+higher_intent = true
+title = ""
+intro = ""
+privacy_url = ""                 # política de privacidade do CLIENTE (LGPD)
+thanks_title = "Obrigado!"
+thanks_text = "Vamos chamar você no WhatsApp em até 1 hora."
+thanks_button = "Ver o site"
+thanks_url = ""
+
+  [[form.questions]]             # pelo menos 1 pergunta de qualificação (lição do caso)
+  key = "interesse"
+  text = "O que você procura?"
+  options = []
+
+  [[form.questions]]
+  key = "contato"
+  text = "Como prefere ser contatado?"
+  options = ["WhatsApp", "Ligação", "E-mail"]
+
+# Um [[ad]] por criativo. type = "video" | "image" | "carousel". Semana 1 = no máx. 3 anúncios, pelo menos 1 Reels 9:16.
+[[ad]]
+name = "R1 · <título>"
+week = 1
+type = "video"
+file = "../07-producao/reel/R1.mp4"
+text = """"""
+cta = "LEARN_MORE"
