@@ -1,0 +1,79 @@
+{
+  "data": "10/12/2026",
+  "subtitulo": "2 e-mails da Sarto + 2 áudios - Lesson 16 (1 aula: base + melhores perguntas)",
+  "tabela_ultima_coluna": "Atenção",
+  "tabela": [
+    [
+      "1",
+      "Turma Básica - Lesson 16 (noite)",
+      "AULA BASE",
+      "09/12 20:57",
+      "cortar job/Fiuk"
+    ],
+    [
+      "2",
+      "Turma Básica - Lesson 16 (manhã)",
+      "MELHORES PERGUNTAS",
+      "09/12 08:28",
+      "só trechos curtos"
+    ]
+  ],
+  "aulas": [
+    {
+      "titulo": "Turma Básica - Lesson 16 (noite) - AULA BASE",
+      "formato": "base",
+      "fid": "1W_i5jz-aaZN9uVv-jVQXceqKSV1QJ2SH",
+      "meta": "Gravação de 09/12, segunda aula do dia. A ata desta aula não está compartilhada comigo: sem minutagem, localizar o trecho pelo conteúdo.",
+      "pedido": "Aula 16 - usar essa como aula base e cortar a parte que falamos que no Brasil tudo converte para isso e do Fiuk no conteúdo adulto que vem logo após.<br/><b>Áudios:</b> \"O aluno deu um exemplo de trabalho e, ao invés de <i>work</i>, eu usei <i>job</i>... no Brasil tudo conspira pra isso... cultura de massa... e falo do Fiuk vendendo conteúdo adulto. Dá pra cortar, não pega bem. Essa aula tá muito melhor que a primeira do dia.\"",
+      "conteudo": "<b>Conteúdo:</b> verbo <i>to be</i> no plural (<i>are we / are you / are they</i>), departamentos a bordo (<i>deck, engine, galley, hospital</i>), nacionalidades, estados físicos e emocionais, e a diferença entre possessivos (<i>our / your / their</i>) e pronomes pessoais nas perguntas com <i>what / how</i>.",
+      "itens": [
+        [
+          "cortar",
+          "o começo até a Sarto iniciar a matéria (\"plural form / forma plural do verbo to be\"): conversa sobre falta de tempo para estudar"
+        ],
+        [
+          "cortar",
+          "<b>trecho do JOB / FIUK:</b> começa quando um aluno dá um exemplo sobre trabalho e a Sarto comenta o uso de <i>job</i> em vez de <i>work</i>, entra em \"no Brasil tudo converte / conspira pra isso\", \"putaria, sacanagem\", \"cultura de massa\" e segue até o fim do comentário sobre o Fiuk vendendo conteúdo adulto. Voltar quando ela retoma a matéria. Cortar o bloco inteiro, sem deixar a frase pela metade"
+        ],
+        [
+          "cortar",
+          "o final depois do \"por hoje foi isso\": despedida e combinados da próxima aula (aula de conversação)"
+        ],
+        [
+          "manter",
+          "todo o resto, que é a aula"
+        ]
+      ],
+      "nota": "Se não achar o trecho, me avise que eu peço o minuto à Sarto."
+    },
+    {
+      "titulo": "Turma Básica - Lesson 16 (manhã) - MELHORES PERGUNTAS",
+      "formato": "perguntas",
+      "fid": "1EggAqXJKl8IjdOZDxx9bHuM1YwngcegZ",
+      "meta": "Gravação de 09/12, 08:28, cerca de 45 min, só com o aluno Haroldo. No e-mail está \"lição 15\", mas a ata e o conteúdo são da Lesson 16.",
+      "pedido": "Primeira aula do dia 08:30. (Áudio: a da noite ficou melhor e é a base.)",
+      "conteudo": "<b>Conteúdo:</b> mesma matéria. A partir de 00:29:35 a Sarto repete a aula para a Andrea: não usar.",
+      "itens": [
+        [
+          "manter",
+          "00:13:01 a 00:14:19: Haroldo pergunta sobre a contração <i>aren't</i> (\"junta as duas palavras?\") e a Sarto corrige a pronúncia"
+        ],
+        [
+          "manter",
+          "00:24:44 a 00:27:06: Haroldo pergunta sobre dar a nacionalidade de cada um e a Sarto explica que o inglês não tem gênero nos adjetivos (\"uma palavra já determina\")"
+        ],
+        [
+          "manter",
+          "00:39:53 a 00:41:10: reforço de que o <i>to be</i> só entra quando a frase em português tem \"ser\" ou \"estar\""
+        ],
+        [
+          "cortar",
+          "todo o resto, inclusive a repetição da aula a partir de 00:29:35 e a conversa sobre cansaço a bordo (00:37:20 a 00:39:53)"
+        ]
+      ],
+      "nota": ""
+    }
+  ],
+  "avisos": [],
+  "controle": "<b>CONTROLE DESTA SOLICITAÇÃO: 1 aula para editar</b> (Básica Lesson 16 = aula base da noite + melhores perguntas da manhã).<br/>Nomes sugeridos: BAS-L16 - AULA BASE.mp4 / BAS-L16 - MELHORES PERGUNTAS.mp4"
+}
