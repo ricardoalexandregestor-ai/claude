@@ -103,6 +103,10 @@ Formato que mapeia direto para o Gerenciador (ex.: 5 textos + 5 títulos por an�
 
 ## Iterando com dados
 
+Antes de iterar, confirmar **quem precisa de criativo novo**: veredito de fadiga (trocar / renovar / observar) da skill
+`analises-meta-ads` §1 — "renovar" pede nova execução do mesmo conceito (gancho/abertura), "trocar" pede conceito novo.
+Volume de referência: 4–6 variações ativas por conjunto (respeitando o teto do motor em verba baixa), formatos 4:5 e 9:16, gancho nos 3 s e legenda.
+
 1. **Vencedores** (pela métrica que importa — perguntar: CTR, CPL, ROAS, desfecho sério): temas, estruturas (pergunta? número? comando?), palavras que se repetem, comprimento.
 2. **Perdedores**: temas que não pegam, padrões comuns (genérico, longo, tom errado).
 3. **Novas variações**: dobrar a aposta nos temas vencedores com frase nova, estender ângulos vencedores, testar 1–2 ângulos novos, evitar padrões perdedores.
