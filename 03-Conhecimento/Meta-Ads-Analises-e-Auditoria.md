@@ -11,8 +11,8 @@ Ligação com o motor: [[03-Conhecimento/Meta-Ads-Motor-de-Decisao]].
 ## O que a página indicava
 | # | Pacote | O que é | Situação no vault |
 |---|---|---|---|
-| 1 | **claude-ads** (AgriciDaniel, MIT) | plugin `paid-ads`: 34 skills, `/ads audit meta`, `/ads audit google`, `/ads plan`, `/ads create`, `/ads report` | instalar no notebook (comando abaixo) |
-| 2 | **metaflow-marketing-skills** (MIT) | 29 skills (Meta/Google + muito SEO) | auditoria de 7 blocos e otimizador absorvidos na skill |
+| 1 | **claude-ads** (AgriciDaniel, MIT) | plugin `paid-ads`: 34 skills, `/ads audit meta`, `/ads audit google`, `/ads plan`, `/ads create`, `/ads report` | **ativo** no projeto |
+| 2 | **metaflow-marketing-skills** (MIT) | 29 skills (Meta/Google + muito SEO) | **ativo** no projeto + absorvido na skill |
 | 3 | google-ads-skills (itallstartedwithaidea, Apache) | 5 skills de Google Ads | substituído por agent-skills; não instalado |
 | 4 | google/skills (oficial) | 241 skills (Google Ads API, GA4, Data Manager) | só se for operar Google Ads via API |
 | 5 | marketing-skills (irinabuht12-oss, MIT) | 49 análises (fadiga, sobreposição, CPA, pacing…) | 9 análises Meta absorvidas na skill, **sem** o conector Ryze |
@@ -33,8 +33,11 @@ Ligação com o motor: [[03-Conhecimento/Meta-Ads-Motor-de-Decisao]].
 ## 4 regras de segurança da página
 Começar só leitura (colar relatório) · cuidado com conectores de terceiros · IA sugere, Ricardo aprova (rascunho/pausado) · conferir no Gerenciador.
 
-## Instalar os plugins no notebook (opcional, uma vez)
-No Claude Code (terminal em `Documents\claude`):
+## Plugins — já instalados no projeto
+Ativados em `.claude/settings.json` (valem em toda sessão do Claude Code aberta neste vault; na primeira vez o Claude Code pede para confiar no marketplace — aceitar).
+Prompts de uso: [[03-Conhecimento/Prompts-Skill-Ads]].
+
+Instalação manual, se precisar (Claude Code (terminal em `Documents\claude`):
 ```
 /plugin marketplace add AgriciDaniel/claude-ads
 /plugin install paid-ads@ai-marketing-hub-claude-ads

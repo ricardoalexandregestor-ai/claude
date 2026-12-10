@@ -22,7 +22,7 @@ O pacote `vha-vibe-marketing-completo` traz 11 skills dentro. Total instalado: *
 As skills de `.claude/skills/` valem sozinhas no Claude Code. No app (claude.ai/celular) subir os zips de
 [[99-Setup/Skills-para-o-app/LEIA-ME|Skills-para-o-app]] em Configurações → Capacidades → Skills.
 
-## Plugins de anúncios (opcionais, notebook)
+## Plugins de anúncios (ativos no projeto via `.claude/settings.json`)
 `claude-ads` (plugin `paid-ads`, comandos `/ads audit meta|google`, `/ads plan`, `/ads report`) e `metaflow-marketing-skills`.
 Comandos de instalação e avaliação em [[03-Conhecimento/Meta-Ads-Analises-e-Auditoria]]. O conteúdo útil já está na skill `analises-meta-ads`.
 
