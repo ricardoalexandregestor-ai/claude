@@ -1,0 +1,31 @@
+{
+  "data": "11/12/2026",
+  "subtitulo": "1 e-mail da Sarto - Intermediária Lesson 26 (muitos cortes)",
+  "tabela_ultima_coluna": "Atenção",
+  "tabela": [
+    ["1", "Turma Intermediária - Lesson 26", "AULA BASE", "10/12 18:58", "5 cortes"]
+  ],
+  "aulas": [
+    {
+      "titulo": "Turma Intermediária - Lesson 26",
+      "formato": "base",
+      "fid": "1WhmUFI02udZUktcHCgEzNNM19gBez_Dv",
+      "meta": "Gravação de 10/12, 18:58. A transcrição desta gravação veio sem marcação de tempo: os minutos abaixo são aproximados (±2 min), calculados pelo ritmo da fala. <b>Guie-se pela frase entre aspas</b>, que é exatamente onde cada corte começa e termina. Se o vídeo tiver bem mais de 57 min, os minutos se deslocam na mesma proporção.",
+      "pedido": "Aula 26. (Na própria aula ela fala de novo do Fiuk e diz que vai pedir à editora para cortar. O resumo do Gemini também registra: \"solicitar à editora a remoção de trechos específicos\".)",
+      "conteudo": "<b>Conteúdo que fica:</b> passado simples. Verbos regulares (-ed) e irregulares (<i>went, broke, made, gave, took</i>), verbos que não mudam (<i>put, read, let, cut</i>), <i>did</i> obrigatório para perguntar e <i>didn't</i> para negar, sem conjugar o verbo, pronúncia leve do -ed, frases com dois verbos, introdução ao passado contínuo (<i>I was resting</i>), presente perfeito × passado (\"o ex que você não supera\") e exercício de trocar entre presente e passado.",
+      "itens": [
+        ["cortar", "<b>00:00 a ~00:02:00</b>: chegada, formatura do Rafael, Salvador, esperando o Elsio. Começar em \"Vamos lá. Lição 26, lesson 26, simple and continuous\""],
+        ["cortar", "<b>~00:08:00 a ~00:10:00</b>: o Elsio entra falando do calor e da Espanha, barulho de fundo, papo sobre praticagem, comandante André Carreiro, piloto Ferreira, \"famosa sou eu, tô brincando\". Do \"Good evening for the new deck cadet\" até voltar em \"Aqui, ó. I showed the fair lead\""],
+        ["limpar", "<b>~00:16:30</b>: o Elsio solta um palavrão (\"Vive também é f***, né?\") por cima da fala da Sarto. Silenciar ou cortar só essa fala"],
+        ["limpar", "<b>~00:19:40</b> (opcional): brincadeira do café (\"bebia uma xícara de café... gosto pouco de café\"). Encurtar se quiser"],
+        ["cortar", "<b>~00:21:50 a ~00:22:40</b>: confusão com a tela (\"Eita, mudou a tela para vocês. Que que o El tá fazendo?\", \"coisa de praticante\", \"ele tomou o controle da chamada\", \"abusado\"). Voltar em \"Voltando aqui, gente, do do e does. Não vai existir does\""],
+        ["cortar", "<b>~00:38:50 a ~00:39:50</b>: <b>trecho do FIUK</b>. Começa logo depois de \"Eu não auxiliei a equipe de máquinas\", em \"Claro, porque maquinista tem que se dar mal sozinho... Tô brincando. Depois eu corto essas coisas\", passa pelo job/Fiuk/conteúdo adulto e vai até \"Não dá, não dá\". Voltar em \"How long? Ó, quanto tempo você trabalhou embarcado\""],
+        ["cortar", "<b>~00:50:20 até o fim</b>: depois do elogio (\"vocês aprenderam o que eu queria\"), cortar a partir de \"Bom, então até a gente não vai fazer aula amanhã\": horários da semana que vem, \"vendi 16 aulas, dei 26\" (confidencial), cobrança dos simulados/Instagram do Rafael, nivelamento B1/B2, currículo e despedida"],
+        ["manter", "todo o resto, que é a aula (inclusive a explicação de <i>lines</i> × <i>rope</i> e a experiência dela com gringos, que é conteúdo)"]
+      ],
+      "nota": "Aula base sem versão de perguntas (só uma gravação). Se algum trecho não bater, me mande o minuto real que eu confiro na transcrição."
+    }
+  ],
+  "avisos": [],
+  "controle": "<b>CONTROLE DESTA SOLICITAÇÃO: 1 aula para editar</b> (Intermediária Lesson 26).<br/>Nome sugerido: INT-L26 - AULA BASE.mp4"
+}
