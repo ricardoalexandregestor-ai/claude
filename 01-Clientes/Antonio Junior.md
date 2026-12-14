@@ -41,3 +41,4 @@ atualizado: 2026-11-07
   - monograma AJ dourado transparente o vídeo todo (só as iniciais) e logo completa apenas no fechamento;
   - sem moldura; legendas abaixo do rosto com animação suave;
   - elementos de João Pessoa: geotag, contador de andar, etiquetas "Orla / Vista para o mar / Frente mar".
+- **14/12 — v3** (ajustes do Ricardo por áudio): textos em negrito com contorno e fundo mais escuro; monograma AJ vira marca d'água branca translúcida no topo direito (saiu de baixo); assinatura final refeita com a logo inteira, incluindo o CRECI que estava cortado; entrega 1080p a ~19 Mbps.
