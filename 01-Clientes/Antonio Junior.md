@@ -34,3 +34,10 @@ atualizado: 2026-11-07
   LUT RA_Luxo, moldura fina com cantos dourados, logo AJ fixa no canto inferior direito e card final com a logo.
   Entregue no chat e em Drive › Agência RA – Vídeos prontos (versão leve + capa).
   Logo extraída do card final do vídeo Sunville (a pasta "ID visual AJ" no Drive está vazia — pedir o arquivo original).
+- 2026-12-14 — **v2 do vídeo** (40 s), pedidos do Ricardo:
+  - trilha exclusiva no vidIQ (luxo, mais animada, 25 créditos), com drops nos cortes-chave e efeitos sonoros mais baixos;
+  - voz limpa com DeepFilterNet + EQ de presença e ducking da trilha;
+  - imagens mais nítidas (recorte direto do 4K, sharpen no drone);
+  - monograma AJ dourado transparente o vídeo todo (só as iniciais) e logo completa apenas no fechamento;
+  - sem moldura; legendas abaixo do rosto com animação suave;
+  - elementos de João Pessoa: geotag, contador de andar, etiquetas "Orla / Vista para o mar / Frente mar".
