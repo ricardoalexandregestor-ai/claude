@@ -36,6 +36,11 @@ Tudo o que foi aprendido está em `03-Conhecimento/Edicao-Video/`. Leia antes de
 - Número/preço/lista falado → peça na tela no tempo da fala (biblioteca de motion), sempre fora do rosto.
 - Legenda dentro da área segura (sem cobrir rosto nem a interface do Instagram); voz limpa; −14 LUFS.
 - Conferir uma tira de quadros e os pontos de corte antes de mandar; pedidos de ajuste no formato "no segundo t, ...".
+- Texto sempre legível no celular: legenda em peso ExtraBold com contorno escuro fino + sombra; subtítulo nunca fino/claro sobre céu (usar véu escuro ou dourado); etiquetas com fundo escuro ≥ 70%.
+- Marca do cliente: monograma como marca d'água translúcida (~55%) no topo direito, fora da área das legendas; logo completa só no fechamento.
+- Assinatura final: conferir a logo inteira (CRECI, slogan, rodapé) — extrair do original com "color-to-alpha", nunca recortar no olho.
+- Entrega: 1080p H.264 CRF 16 (~19 Mbps) no chat é a versão final; a leve de 3 MB do Drive é só prévia.
+- Kit por cliente: script, logo, trilha e transcrição ficam numa pasta "Edição de vídeo – Kit Claude" no Drive do cliente (link na nota do cliente).
 
 ## 4. Regras do Ricardo (inegociáveis)
 - Rosto sempre livre de texto e ícones. Profissional e elegante, nunca infantil (sem confete, sem P&B).

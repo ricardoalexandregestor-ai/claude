@@ -27,6 +27,17 @@ atualizado: 2026-11-07
 | CTR | | |
 | CPM | | |
 
+## Edição de vídeo (kit)
+- Kit no Drive do AJ: pasta **Edição de vídeo – Kit Claude** (`1DhR2wTOfejxcl9eJ4_cXr2aG7nhyWqcb`), dentro de "Antonio Júnior".
+  Contém: script `aj_luxo3.py` (compositor v3), logo completa transparente, monograma AJ, trilha exclusiva (vidIQ), transcrição e prévia v3.
+- Brutos: Drive do AJ (pastas de captação) e vídeo de referência "VIDEO CASA SUNVILLE RESIDENCE- AJ.mp4" (`1Ny7ErOIMRhGTAe_qu7rUUWB-WYoAyfdC`).
+- Estilo aprovado: luxo minimalista — LUT RA_Luxo, Cormorant Bold Italic (títulos e palavras-chave douradas) + Montserrat ExtraBold (legenda),
+  dourado `#DEBA76`, marfim `#F6F0E4`, monograma AJ branco translúcido no topo direito, card final marfim com logo completa.
+- Elementos de João Pessoa: geotag, régua de andar, etiquetas "Orla / Vista para o mar / Frente mar". Só imagem real (sem banco de imagens de outro lugar).
+- Pendências: logo original em PNG (a pasta "ID visual AJ" está vazia); imagens de Cabo Branco/Tambaú/Farol;
+  aprovar frases criadas por nós ("Acabamento de alto padrão", "Viver bem, sem pressa").
+- Conversa dedicada às edições do AJ aberta em 15/12 (Claude Code: "Edições – Antônio Júnior").
+
 ## Histórico
 - 2026-11-07 — nota criada na auditoria geral. Completar o briefing na próxima conversa sobre este cliente.
 - 2026-12-14 — **Vídeo "Alto padrão não é o mais caro"** (Reels 9:16, 37 s), edição cinematográfica de luxo:
