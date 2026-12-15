@@ -52,3 +52,5 @@ atualizado: 2026-12-15
 - 2026-12-15 — **v4** (refeita com o material oficial): b-roll encaixado na fala (drone da orla, portaria, torres, living, suíte,
   varanda, piscina, pets, sport bar, aérea de JP, obra), cartelado com renders oficiais (sem IA), cor mais quente/dourada,
   selo "imagens ilustrativas" só nas perspectivas 3D.
+- 2026-12-15 — **v5**: trocado o trecho da orla (vídeo de apresentação tinha legenda gravada) pelo drone do institucional. Regra: o vídeo
+  "Vicenzo Residencial – Apresentação" tem legenda queimada — não usar; teaser e institucional são limpos (conferir texto antes).
