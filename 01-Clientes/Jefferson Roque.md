@@ -41,3 +41,6 @@ atualizado: 2026-12-15
   Takes da maquete ainda não usados (i0400–i0406: "resort no Cabo Branco", preço, "agende sua visita no stand") → dá um 2º vídeo curto (roteiro maquete).
 - 2026-12-15 — **v2**: títulos e tarjas descidos para fora das cabeças (tarja da Lisieux no 2º corte), marca d'água à esquerda
   no trecho do Jefferson com rosto à direita, **cartelado da maquete** (rooftop, área de lazer, piscina, arquitetura) no lugar das pílulas do lazer.
+- 2026-12-15 — **v3**: cartelado com 5 cartões sincronizados com a fala do Jefferson (rooftop, quadra e piscina = maquete real;
+  academia e brinquedoteca = imagem IA Magnific com selo "imagem ilustrativa"). Material extra no Drive `1K9mbFevG7Isuy5SKWA5gV1to7XtY_fYh`
+  (praia, orla, bastidores, maquete) — sem tomada real de academia/brinquedoteca.
