@@ -30,8 +30,14 @@ atualizado: 2026-12-15
   cartão de preço branco, CTA "Toque no link / Fale no WhatsApp" e fechamento com a logo em fundo navy.
 - Diferenças de edição em relação ao AJ: cortina navy diagonal (ângulo da perna do R) nas trocas de falante, palavras entrando
   com "pop", trilha tropical deep house (vidIQ), contador animado no preço.
+- **Regra de layout JR**: títulos e tarjas na faixa de baixo (y ≈ 960–1420 em 1080x1920), nunca no topo — no stand os rostos ficam
+  entre y 250–800. Marca d'água troca de lado quando o rosto estiver no canto de cima.
+- **Cartelado da maquete**: fotos da maquete em cartões que entram em pilha (inclinação, Ken Burns, brilho, pílula com o nome).
+  Animação da maquete com IA fica como opção quando houver créditos (vidIQ/Morphix).
 
 ## Histórico
 - 2026-12-15 — **Reels "Vicenzo Residencial"** (69 s, Lisieux + Jefferson no stand): roteiro 4 (conforto, plantas, lazer, preço, CTA).
   Trilha exclusiva vidIQ (25 créditos). Entregue em 1080p no chat; prévia leve e capa no kit do Drive.
   Takes da maquete ainda não usados (i0400–i0406: "resort no Cabo Branco", preço, "agende sua visita no stand") → dá um 2º vídeo curto (roteiro maquete).
+- 2026-12-15 — **v2**: títulos e tarjas descidos para fora das cabeças (tarja da Lisieux no 2º corte), marca d'água à esquerda
+  no trecho do Jefferson com rosto à direita, **cartelado da maquete** (rooftop, área de lazer, piscina, arquitetura) no lugar das pílulas do lazer.
