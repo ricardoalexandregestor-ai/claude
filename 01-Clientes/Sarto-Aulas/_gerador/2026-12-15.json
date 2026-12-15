@@ -1,0 +1,55 @@
+{
+  "data": "15/12/2026",
+  "subtitulo": "3 e-mails da Sarto - 2 aulas (Básica L17 base + perguntas, Intermediária L27)",
+  "tabela_ultima_coluna": "Atenção",
+  "tabela": [
+    ["1", "Turma Básica - Lesson 17 (noite)", "AULA BASE", "14/12 19:59", "cortar só o final"],
+    ["2", "Turma Básica - Lesson 17 (manhã)", "MELHORES PERGUNTAS", "14/12 08:28", "3 trechos curtos"],
+    ["3", "Turma Intermediária - Lesson 27", "AULA BASE", "14/12 18:56", "4 cortes"]
+  ],
+  "aulas": [
+    {
+      "titulo": "Turma Básica - Lesson 17 (noite) - AULA BASE",
+      "formato": "base",
+      "fid": "1SRe9guHKJO3HqPerTn0O31uunSceq0fC",
+      "meta": "Gravação de 14/12, 19:59, cerca de 53 min. A Sarto não disse qual usar como base. Escolhi a da noite porque é a aula inteira, sem conversa paralela; a da manhã tem muito papo de emprego e empresa.",
+      "pedido": "(sem instrução no e-mail)",
+      "conteudo": "<b>Conteúdo:</b> aula de conversação (speaking class). Artigos obrigatórios com funções a bordo (<i>a / an / the</i>), <i>is he / is she</i> e <i>what is his rank</i>, plural (<i>are we, what are our ranks</i>), localização (<i>are you in the hospital, what is your location, upper deck, forecastle</i>), <i>cargo hold</i> × <i>cargo tanks</i>, <i>what</i> com possessivo × <i>how</i> com pronome pessoal, e estados (<i>hungry, exhausted, injured, upset, relaxed, available, standby</i>).",
+      "itens": [
+        ["manter", "do início (\"Bom, vamos começar a aula de hoje\") até ~00:50:50"],
+        ["cortar", "~00:50:50 até o fim: a partir de \"Queridos alunos e alunas\": recado sobre simulados, faculdade de uma aluna, despedida"]
+      ]
+    },
+    {
+      "titulo": "Turma Básica - Lesson 17 (manhã) - MELHORES PERGUNTAS",
+      "formato": "perguntas",
+      "fid": "1-18785exVJMvS613gEKa--F9q0fnQoW9",
+      "meta": "Gravação de 14/12, 08:28, cerca de 54 min. A Sarto chama de \"lição 16\" na fala, mas é a Lesson 17 (mesma matéria da noite).",
+      "pedido": "Aula 17 turma básica.",
+      "conteudo": "<b>Atenção:</b> esta gravação tem muita conversa que <b>não pode entrar</b>: proposta de emprego do Marcelo (salário, Atlas, SBM, \"a Locar é uma tristeza\") de 00:00 a 00:03:31, entrevista na Brasan de 00:13:30 a 00:16:27, e recesso, prova e despedida a partir de 00:50:46. Aproveitar só os trechos abaixo.",
+      "itens": [
+        ["manter", "00:29:48 a 00:30:40: nativos mais jovens às vezes não fazem a inversão na pergunta (<i>you are on the bridge?</i>) e a Sarto explica o certo"],
+        ["manter", "00:42:15 a 00:43:35: função e trabalho sempre levam artigo (<i>a / the</i>); estados vão direto, sem artigo nem preposição"],
+        ["manter", "00:48:07 a ~00:48:30: <i>my first contract</i> = meu primeiro embarque"],
+        ["cortar", "todo o resto"]
+      ]
+    },
+    {
+      "titulo": "Turma Intermediária - Lesson 27",
+      "formato": "base",
+      "fid": "184MrQUHCdbFYzVeBzHZfMLgvXlxv5kt1",
+      "meta": "Gravação de 14/12, 18:56, cerca de 60 min",
+      "pedido": "Aula 27 - Intermediário",
+      "conteudo": "<b>Conteúdo:</b> passado contínuo (<i>was / were + -ing</i>, negativas <i>wasn't / weren't</i>, perguntas invertendo o <i>to be</i>, sem <i>did</i>), exercício do contramestre procurando os marinheiros (<i>Where were you? Was anyone with you?</i>), perguntas a partir de respostas na inspeção de convés, horário no SMCP (0 a 2400, <i>local time</i>), a simplicidade da gramática inglesa e o exercício de emergência (fumaça na oficina elétrica) com <i>did</i>.",
+      "itens": [
+        ["cortar", "00:00 a ~00:01:30: conversa sobre o Natal, a loja da esposa do Michel, Santos e Campos. Começar em \"Vamos lá. 27, past continuous\""],
+        ["cortar", "~00:13:30 a ~00:15:10: o Elsio chega com a internet ruim, conversa sobre o preço do Starlink e dos pacotes de dados a bordo. Voltar em \"Agora a gente vai fazer um exercício... The bosun está procurando\""],
+        ["cortar", "~00:18:40 a ~00:20:10: a ligação cai (\"Ih, caiu, já era\"), estágio do Rafaell, pedido de vagas de moço de convés (\"me envia que eu envio pro Rafaell\") e \"tá ruim a tua internet\". Voltar quando o exercício continua"],
+        ["cortar", "00:58:22 até o fim: dever de casa para quarta, material na plataforma e despedida"],
+        ["manter", "todo o resto, que é a aula"]
+      ]
+    }
+  ],
+  "avisos": [],
+  "controle": "<b>CONTROLE DESTA SOLICITAÇÃO: 2 aulas para editar</b>: Básica Lesson 17 (base da noite + melhores perguntas da manhã = 1 aula) e Intermediária Lesson 27.<br/>Nomes sugeridos: BAS-L17 - AULA BASE.mp4 / BAS-L17 - MELHORES PERGUNTAS.mp4 / INT-L27 - AULA BASE.mp4"
+}
