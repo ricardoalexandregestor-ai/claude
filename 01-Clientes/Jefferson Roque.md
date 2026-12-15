@@ -23,6 +23,11 @@ atualizado: 2026-12-15
 - Kit no Drive: pasta **Edição de vídeo – Kit Claude (JR)** (`16NCnLckw5M437ej1la6FGfLtHBJaiqfE`), dentro da pasta dos brutos:
   script `jr_vicenzo.py`, logo completa transparente, monograma, trilha exclusiva, transcrição dos takes, prévia leve e capa.
 - Brutos do Vicenzo: Drive, pasta `1nN-lampuJUPhlvM_ZrkVfa8gBn-0j-xR` (stand de vendas + maquete, iPhone 4K e DJI 4K/60).
+- **Material oficial do empreendimento** (Drive `1OU6fc_81Kg0SNpKpVzH_tkzNDmBKaYdB` → VICENZO RESIDENCIAL): book e tabela, renders 3D
+  (aptos, áreas comuns, rooftop, fachada, piscina, plantas humanizadas), memorial, projeto legal, 12 vídeos de drone da implantação
+  (D-Log, 5K), teaser, institucional Mediterranné, apresentação e vídeo do evento de lançamento. Pasta AVULSOS = outros imóveis.
+- Site: vicenzoresidencial.com.br — "Endereço nobre, vida completa", a 500 m do mar de Cabo Branco, 48 a 123 m², 2 e 3 quartos,
+  1 e 2 vagas, arquiteto Ricardo Nogueira; Mediterranné: 23 anos, +300 unidades entregues.
 - Roteiros: PDF "Roteiros Grav Vicenzo" (6 roteiros: calçadinha, preço, plantas, maquete).
 - **ID visual JR** (diferente do AJ): navy `#0E1E2E` + azul gelo `#C3DCE8`; títulos em Marcellus (parecida com a letra da logo),
   legenda Montserrat ExtraBold em caixa alta com a palavra-chave em caixa navy e texto azul gelo; LUT RA_Navy_Cinema.
@@ -44,3 +49,6 @@ atualizado: 2026-12-15
 - 2026-12-15 — **v3**: cartelado com 5 cartões sincronizados com a fala do Jefferson (rooftop, quadra e piscina = maquete real;
   academia e brinquedoteca = imagem IA Magnific com selo "imagem ilustrativa"). Material extra no Drive `1K9mbFevG7Isuy5SKWA5gV1to7XtY_fYh`
   (praia, orla, bastidores, maquete) — sem tomada real de academia/brinquedoteca.
+- 2026-12-15 — **v4** (refeita com o material oficial): b-roll encaixado na fala (drone da orla, portaria, torres, living, suíte,
+  varanda, piscina, pets, sport bar, aérea de JP, obra), cartelado com renders oficiais (sem IA), cor mais quente/dourada,
+  selo "imagens ilustrativas" só nas perspectivas 3D.
