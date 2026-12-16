@@ -54,3 +54,4 @@ atualizado: 2026-12-15
   selo "imagens ilustrativas" só nas perspectivas 3D.
 - 2026-12-15 — **v5**: trocado o trecho da orla (vídeo de apresentação tinha legenda gravada) pelo drone do institucional. Regra: o vídeo
   "Vicenzo Residencial – Apresentação" tem legenda queimada — não usar; teaser e institucional são limpos (conferir texto antes).
+- 2026-12-16 — **v2 final** (base escolhida): cor quente nova no vídeo todo (sem LUT Navy, + nitidez e redução de ruído) e cartelado com renders oficiais na hora da fala (rooftop, quadra, academia, piscina, brinquedoteca). Resto igual à v2.
