@@ -77,3 +77,4 @@ atualizado: 2026-11-07
   - Legenda em ExtraBold, com cada palavra entrando suave (sobe e acende) e palavras-chave em dourado champanhe. Títulos em Cinzel com fio dourado.
   - Transições com zoom e desfoque entre AJ e imagens; entre takes do AJ, corte seco com leve punch. O fundo do final é o mar desfocado.
   - Volume de -14,4 LUFS. Prévia leve, capa e `aj_final.py` no kit.
+- **17/12 — versão escolhida para o cliente: v3.** Na tela final foi acrescentado o WhatsApp do AJ, abaixo de "João Pessoa · PB", em uma pílula azul-marinho com o rótulo dourado "WHATSAPP". O número não fica registrado aqui porque o repositório é público. Entregue em alta (1080p, ~21 Mbps) como `AJ_alto_padrao_v3_contato_1080p.mp4`.
