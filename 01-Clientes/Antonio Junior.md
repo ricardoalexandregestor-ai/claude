@@ -53,3 +53,13 @@ atualizado: 2026-11-07
   - sem moldura; legendas abaixo do rosto com animação suave;
   - elementos de João Pessoa: geotag, contador de andar, etiquetas "Orla / Vista para o mar / Frente mar".
 - **14/12 — v3** (ajustes do Ricardo por áudio): textos em negrito com contorno e fundo mais escuro; monograma AJ vira marca d'água branca translúcida no topo direito (saiu de baixo); assinatura final refeita com a logo inteira, incluindo o CRECI que estava cortado; entrega 1080p a ~19 Mbps.
+- **17/12 — v3 em alta** enviada no chat para o Ricardo mandar ao cliente.
+- **17/12 — v4 "Mar Aberto"** (40 s, 9:16), uma versão totalmente diferente para alto padrão:
+  - mesma fala da v3, mas metade do vídeo é drone de mar e orla de João Pessoa: Cabo Branco em curva, orla com prédios frente-mar, mar azul, mãe e filha na praia (material do Vicenzo/Mediterranné + DJI 5K);
+  - cor "Riviera": sombras azul-petróleo, altas quentes, curva em S e grão leve. O D-Log das DJI foi corrigido antes;
+  - títulos centrais em Cinzel espaçado com linha água-marinha ("ALTO PADRÃO", "10 A 20 ANOS", "LOCALIZAÇÃO", "A VISTA", "TODOS OS DIAS", "JOÃO PESSOA");
+  - legenda branca em negrito com palavras-chave em água-marinha;
+  - sombreado no topo com o monograma AJ branco;
+  - card final azul-oceano com o monograma, o @ e "Consultor imobiliário · João Pessoa";
+  - trilha piano + cordas (vidIQ, já paga) com ducking; -14 LUFS.
+  - No kit do Drive: prévia leve, capa e `aj_mar.py`.
