@@ -70,3 +70,10 @@ atualizado: 2026-11-07
   - trilha nova: cinematográfica com cordas e metais (vidIQ), drop no primeiro corte, cortes na batida.
   - Prévia leve e `aj_mar2.py` no kit.
 - Preferências do AJ (Ricardo, 17/12): logo só com as iniciais, sem os prédios; foco no AJ; poucas imagens de apoio (2–3), concentradas no final; nada de imagem de apartamento em "acabamento".
+- **17/12 — v6 FINAL** (39 s): o melhor da v3, v4 e v5, a pedido do Ricardo.
+  - Da v5: AJ em foco com enquadramento que segue o rosto, iniciais oficiais como marca d'água e logo oficial completa no final.
+  - Da v4: imagens de mar com reforço de azul-turquesa. Abre na baía de João Pessoa, usa a orla frente-mar em "localização" e fecha com praia, coqueiros e a curva do Cabo Branco.
+  - Da v3: trilha exclusiva do AJ (deep house elegante com piano, 115 BPM). O groove entra no primeiro corte para o AJ e os cortes caem na batida.
+  - Legenda em ExtraBold, com cada palavra entrando suave (sobe e acende) e palavras-chave em dourado champanhe. Títulos em Cinzel com fio dourado.
+  - Transições com zoom e desfoque entre AJ e imagens; entre takes do AJ, corte seco com leve punch. O fundo do final é o mar desfocado.
+  - Volume de -14,4 LUFS. Prévia leve, capa e `aj_final.py` no kit.
