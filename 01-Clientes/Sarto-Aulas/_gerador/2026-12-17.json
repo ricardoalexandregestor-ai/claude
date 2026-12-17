@@ -1,0 +1,42 @@
+{
+  "data": "17/12/2026",
+  "subtitulo": "2 e-mails da Sarto - 2 aulas (Básica L18, Intermediária L28)",
+  "tabela_ultima_coluna": "Atenção",
+  "tabela": [
+    ["1", "Turma Básica - Lesson 18 (manhã)", "AULA BASE", "16/12 09:42", "3 cortes"],
+    ["2", "Turma Intermediária - Lesson 28", "AULA BASE", "16/12 18:56", "4 cortes"]
+  ],
+  "aulas": [
+    {
+      "titulo": "Turma Básica - Lesson 18 - AULA BASE",
+      "formato": "base",
+      "fid": "1ez0_rqhlM66Hbn8X5tOCrNqDYdG1CTbU",
+      "meta": "Gravação de 16/12, manhã, cerca de 63 min. Aula de revisão. Só chegou a gravação da manhã.",
+      "pedido": "Aula 18 - básico",
+      "conteudo": "<b>Conteúdo:</b> revisão. Vocabulário das funções a bordo (<i>master, chief officer, bosun, chief engineer, ETO, motorman, wiper, chief cook, steward, mess boy</i>) com pronúncia, <i>What is your rank?</i>, artigo obrigatório com função (<i>I am a / the second officer</i>), preposições de lugar <i>in / on / at</i> no navio, <i>to be</i> afirmativo, negativo (contrações) e perguntas, quando usar <i>do / did</i> × <i>to be</i>, adjetivos possessivos e <i>what</i> × <i>how</i>.",
+      "itens": [
+        ["cortar", "00:00 a ~00:06:20: resultado do Renato no teste Marlin, ranking, Transpetro e nota de corte. Começar em \"Bom dia, gente. Vamos começar uma aula de revisão\""],
+        ["cortar", "~00:12:20 a ~00:18:58: conversa sobre oficial eletricista não existir no Brasil, política, armadores, Petrobras, falta de vagas de contramestre, acidente a bordo. Manter até \"Electrotechnical officer. Isso é o IT.\" e voltar em \"Vamos. Engine ratings\""],
+        ["cortar", "~01:00:50 até o fim: a partir de \"Ah, então gente, ficou alguma dúvida?\": entrevistas de emprego, recesso, vaga do Renato e mudança no formato do curso"],
+        ["manter", "todo o resto, que é a aula"]
+      ]
+    },
+    {
+      "titulo": "Turma Intermediária - Lesson 28",
+      "formato": "base",
+      "fid": "1kgAGc3Cd2k-eGSVBnVdxKLxGZvhzBTgw",
+      "meta": "Gravação de 16/12, 18:56, cerca de 59 min. Tem dois longos períodos em silêncio enquanto os alunos fazem exercício.",
+      "pedido": "(sem instrução no e-mail)",
+      "conteudo": "<b>Conteúdo:</b> passado simples com <i>did</i> (perguntas, afirmativas e <i>didn't</i> obrigatório na negativa), verbos regulares e irregulares (<i>notice, rise, see/saw, enter, contact, leave/left, wait/waited, find/found, get injured</i>) no exercício do incêndio na oficina elétrica, <i>flame detector</i>, inglês falado × gramática, e o exercício de montar diálogo com passado contínuo + passado simples. Dica do livro <i>Grammar Words</i>.",
+      "itens": [
+        ["cortar", "00:00 a ~00:06:25: Natal, consultoria do Michel, problemas da plataforma, aulas 25/26/27 e vazamento de material (assunto interno, não pode sair). Começar em \"Bom, vamos lá. Vamos fazer esse exercício\""],
+        ["cortar", "~00:08:05 a ~00:14:35: a partir de \"Enquanto isso, vou mandar mensagem... Elso\": conversa sobre Mounjaro/gravidez e tempo em silêncio. Voltar em \"Vamos, vamos, Rafa\" / \"A primeira, como você fez?\""],
+        ["cortar", "~00:29:00 a ~00:34:00: tempo em silêncio fazendo o exercício + história do mecânico da fábrica de gelo do pai. Manter até \"Se tiverem muita dificuldade, me falem\" e voltar em \"Qual é que tá sobrando para te ajudar, Michel?\""],
+        ["cortar", "~00:38:40 até o fim: a partir de \"Vocês estão na qual número?\": silêncio, combinação da próxima aula e despedida. Manter antes a parte do livro <i>Grammar Words</i>"],
+        ["manter", "todo o resto, que é a aula"]
+      ]
+    }
+  ],
+  "avisos": ["Básica L18: só chegou a gravação da manhã. Se a Sarto mandar a da noite, entra como MELHORES PERGUNTAS da mesma aula (não conta aula nova).", "Intermediária L25: a Sarto disse na aula que a gravação falhou e ela vai regravar sozinha. Segue pendente."],
+  "controle": "<b>CONTROLE DESTA SOLICITAÇÃO: 2 aulas para editar</b>: Básica Lesson 18 e Intermediária Lesson 28.<br/>Nomes sugeridos: BAS-L18 - AULA BASE.mp4 / INT-L28 - AULA BASE.mp4"
+}

@@ -26,8 +26,14 @@ Regra: a cobrança é por aula (R$ 100; lote de 15 = R$ 1.500). O vídeo de perg
 | 11 | 11/12 | Intermediária | Lesson 26 | base, 5 cortes (Fiuk, Elsio, tela, final confidencial) |
 | 12 | 14-15/12 | Básica | Lesson 17 | base (noite) + perguntas (manhã); sem instrução da Sarto, escolhida a da noite |
 | 13 | 15/12 | Intermediária | Lesson 27 | base, 4 cortes (Starlink, vagas, internet) |
-| — | 08/12 | Intermediária | Lesson 25 | e-mail sem gravação: só conta quando chegar o link |
+| 14 | 16/12 | Básica | Lesson 18 | base (manhã), 3 cortes (Marlin/Transpetro, política/vagas, final) |
+| 15 | 17/12 | Intermediária | Lesson 28 | base, 4 cortes (plataforma/vazamento, Mounjaro, silêncio, final) |
+| — | 08/12 | Intermediária | Lesson 25 | gravação falhou; Sarto vai regravar sozinha. Entra no Lote 5 quando chegar |
 
-**Lote 4 até 15/12: 13 de 15 aulas** (+ Lesson 25 pendente de gravação).
+**Lote 4 FECHADO em 17/12: 15 de 15 aulas** (R$ 1.500). Lesson 25 pendente de regravação, vai para o Lote 5.
+
+## Lote 5: a partir da próxima aula
+| # | E-mail | Turma | Aula | Observação |
+|---|---|---|---|---|
 
 Gerador de PDF: `_gerador/pedido_pdf.py` + um JSON por solicitação.
