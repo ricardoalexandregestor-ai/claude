@@ -63,3 +63,10 @@ atualizado: 2026-11-07
   - card final azul-oceano com o monograma, o @ e "Consultor imobiliário · João Pessoa";
   - trilha piano + cordas (vidIQ, já paga) com ducking; -14 LUFS.
   - No kit do Drive: prévia leve, capa e `aj_mar.py`.
+- **17/12 — v5 "Mar Aberto"** (ajustes do Ricardo sobre a v4):
+  - logo oficial (Drive › Antonio Júnior › ID visual AJ, zip "Logo Antonio Junior"): marca d'água = só as iniciais AJ brancas, sem os prédios atrás (`aj_iniciais_branca.png` no kit); final com a logo completa branca com CRECI;
+  - AJ em quadro quase o vídeo todo, com enquadramento que acompanha o rosto (os brutos são verticais 2160x3840) e corte seco aberto/fechado;
+  - imagens só em 3 momentos: mãe e filha na praia em "sua família", orla do Cabo Branco em "localização" e o mar de João Pessoa no final. Saiu a sala do apartamento em "acabamento de luxo";
+  - trilha nova: cinematográfica com cordas e metais (vidIQ), drop no primeiro corte, cortes na batida.
+  - Prévia leve e `aj_mar2.py` no kit.
+- Preferências do AJ (Ricardo, 17/12): logo só com as iniciais, sem os prédios; foco no AJ; poucas imagens de apoio (2–3), concentradas no final; nada de imagem de apartamento em "acabamento".
