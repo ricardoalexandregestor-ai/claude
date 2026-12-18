@@ -51,7 +51,13 @@ atualizado: 2026-12-18
   → "E o melhor: o retorno é garantido, valorização patrimonial e tranquilidade total…" → [lazer e estrutura]
   → "Como você pode ver, acabamos de preparar essa unidade…" → [detalhes do flat] → "E se você é proprietário de flats… gerir da melhor forma possível."
   Mesmo padrão visual da v4. Atenção: "retorno garantido" pode ser barrado se virar anúncio na Meta (promessa financeira).
+- 2026-12-18 — **Cartelado "Seu imóvel está assim?" (33,7 s)** convertido de TakeHome para LM, nas cores da logo (bege-creme + dourado):
+  cartelas azuis refeitas em bege com arco dourado, texto antigo coberto na abertura, logo TakeHome trocada pela LM completa
+  ("Seu imóvel pronto para render mais · Projeto · Móveis · Execução"), monograma LM dourado nas cenas.
+  Narração original mantida, sem os trechos "A Take Home" e "Take Home." (preenchidos com a trilha do próprio vídeo);
+  o "A LM" entra escrito na legenda. Pendência possível: regravar a narração inteira com "LM" falado (voz do Magnific volta à 00h UTC, plano grátis ≤500 caracteres).
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
 - 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
+- 2026-12-18 — LM – Seu imóvel está assim (cartelado, 33,7 s) — chat + Drive (pasta LM).
