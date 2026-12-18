@@ -45,6 +45,8 @@ atualizado: 2026-12-18
   Base do M da logo corrigida (recorte com folga). Prévia e capa v3 no Drive (pasta LM).
   Takes sem "Take" ainda livres para outros vídeos: "Como você pode ver, acabamos de preparar essa unidade para receber mais um hóspede…
   estamos com condições imperdíveis…" (DJI 170253) e "Se você busca um investimento seguro e rentável…" (DJI 165044).
+- 2026-12-18 — **v4 (44 s)**: a fala de abertura vai até o fim, "…gerir a sua unidade, você acabou de encontrar!" (corte antes de "a Take Home"); resto igual à v3.
+  Logo reextraída do original com fundo estimado em escala larga: o topo do M (serifa clara) não some mais.
 
 ## Vídeos (Fábrica)
-- 2026-12-18 — LM – Gestão de Flats JP v3 (42 s) — chat + Drive (pasta LM).
+- 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — chat + Drive (pasta LM).
