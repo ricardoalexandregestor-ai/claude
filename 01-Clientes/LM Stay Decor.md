@@ -39,6 +39,12 @@ atualizado: 2026-12-18
   passagens entre falas com cenas de lazer (rooftop, lounge, piscina, mar) e detalhes do flat (sala, cama com toalhas, mesa posta, cozinha);
   monograma LM em dourado-champanhe com brilho (sem halo escuro). Prévia e capa no Drive, pasta "LM".
   Preferências: na fala, mostrar a Lisie; cenas bonitas só nas transições; marca d'água clara e dourada.
+- 2026-12-18 — **v3 (42 s)**: a emenda da v2 soava estranha; roteiro refeito só com frases inteiras que se ligam:
+  "Para você que tem um flat aqui em João Pessoa… gerir a sua unidade," → [lazer] → "aqui você encontra o serviço completo… da locação à manutenção."
+  → [detalhes do flat] → "Deixando com a gente… rendimentos entrando na conta. Então não deixe essa oportunidade passar, fala com a gente…".
+  Base do M da logo corrigida (recorte com folga). Prévia e capa v3 no Drive (pasta LM).
+  Takes sem "Take" ainda livres para outros vídeos: "Como você pode ver, acabamos de preparar essa unidade para receber mais um hóspede…
+  estamos com condições imperdíveis…" (DJI 170253) e "Se você busca um investimento seguro e rentável…" (DJI 165044).
 
 ## Vídeos (Fábrica)
-- 2026-12-18 — LM – Gestão de Flats JP v2 (47 s) — chat + Drive (pasta LM).
+- 2026-12-18 — LM – Gestão de Flats JP v3 (42 s) — chat + Drive (pasta LM).
