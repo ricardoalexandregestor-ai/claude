@@ -1,0 +1,24 @@
+{
+  "data": "18/12/2026",
+  "subtitulo": "1 e-mail da Sarto - 1 aula (Intermediária L25, regravada)",
+  "tabela_ultima_coluna": "Atenção",
+  "tabela": [
+    ["1", "Turma Intermediária - Lesson 25", "AULA BASE", "17/12 15:49", "só aparar o final"]
+  ],
+  "aulas": [
+    {
+      "titulo": "Turma Intermediária - Lesson 25 (regravada)",
+      "formato": "base",
+      "fid": "18DDZf5bQUPPkdO_o-D8gP8aIcsrfqfu4",
+      "meta": "Gravação de 17/12, 15:49, cerca de 10 min. A Sarto regravou sozinha porque a gravação original falhou. Sem alunos, sem conversa paralela.",
+      "pedido": "aula 25",
+      "conteudo": "<b>Conteúdo:</b> verbo <i>to be</i> no passado (<i>was / were</i>), negativa com <i>not</i>, perguntas invertendo o verbo (<i>Were you...?</i>), <i>If I were</i> para situações hipotéticas, localização (<i>Where were you? What was your location?</i>), função no passado com artigo obrigatório (<i>What was your rank last year?</i>, promoções, <i>last contract</i>) e estados (<i>were you fine / sick / sleepy / worried?</i>).",
+      "itens": [
+        ["manter", "do início (\"Bom, boa noite. Começar a lição 25\") até \"E ficamos aqui por hoje com o verbo no passado. Muito obrigada\""],
+        ["cortar", "o que vier depois do \"Muito obrigada\" (fim da gravação, até 00:09:51)"]
+      ]
+    }
+  ],
+  "avisos": [],
+  "controle": "<b>CONTROLE DESTA SOLICITAÇÃO: 1 aula para editar</b>: Intermediária Lesson 25.<br/>Nome sugerido: INT-L25 - AULA BASE.mp4"
+}
