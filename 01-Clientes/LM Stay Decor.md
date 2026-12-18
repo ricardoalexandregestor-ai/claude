@@ -6,12 +6,12 @@ cidade:
 conta_meta: act_2204115130468584
 gasto_acumulado: R$ 404,90
 verba_mensal:
-atualizado: 2026-11-07
+atualizado: 2026-12-18
 ---
 # LM Stay Decor
 
 ## Briefing
-- Produto/serviço:
+- Produto/serviço: gestão de flats por temporada em João Pessoa e região metropolitana (antes a marca era Take Home; agora é LM).
 - Público:
 - Oferta:
 - Objetivo (leads / WhatsApp / vendas):
@@ -28,3 +28,12 @@ atualizado: 2026-11-07
 
 ## Histórico
 - 2026-11-07 — nota criada na auditoria geral. Completar o briefing na próxima conversa sobre este cliente.
+- 2026-12-18 — **Reels "Gestão de Flats JP"** (40 s, 1080x1920, −14 LUFS). Material da pasta de gravação de 25/11 (DJI, HLG convertido para SDR).
+  Falas da Lisie sem nenhum "Take": abertura "Para você que tem um flat…", "serviço completo… da locação à manutenção",
+  "rendimentos entrando na conta", CTA "não deixe essa oportunidade passar". O vídeo antigo com a logo TakeHome gravada foi descartado (usado o bruto).
+  Monograma LM como marca d'água, logo completa dourada no final ("Gestão de flats · João Pessoa / Seu flat em boas mãos"),
+  legenda negrito palavra a palavra em dourado, cortes na batida, trilha original feita em código (120 BPM, sem direitos autorais;
+  vidIQ e Magnific sem crédito). Entregue no chat com capa e prévia leve. Pendente: subir prévia e capa no Drive (pelo notebook).
+
+## Vídeos (Fábrica)
+- 2026-12-18 — LM – Gestão de Flats JP (40 s) — entregue no chat.
