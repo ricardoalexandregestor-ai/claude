@@ -46,7 +46,12 @@ atualizado: 2026-12-18
   Takes sem "Take" ainda livres para outros vídeos: "Como você pode ver, acabamos de preparar essa unidade para receber mais um hóspede…
   estamos com condições imperdíveis…" (DJI 170253) e "Se você busca um investimento seguro e rentável…" (DJI 165044).
 - 2026-12-18 — **v4 (44 s)**: a fala de abertura vai até o fim, "…gerir a sua unidade, você acabou de encontrar!" (corte antes de "a Take Home"); resto igual à v3.
-  Logo reextraída do original com fundo estimado em escala larga: o topo do M (serifa clara) não some mais.
+  Logo reextraída do original com fundo estimado em escala larga: o topo do M (serifa clara) não some mais. **Aprovada.**
+- 2026-12-18 — **Versão 2 "Investimento em Flats JP" (45 s)**, outras falas e cenas: "Se você busca um investimento seguro e rentável…"
+  → "E o melhor: o retorno é garantido, valorização patrimonial e tranquilidade total…" → [lazer e estrutura]
+  → "Como você pode ver, acabamos de preparar essa unidade…" → [detalhes do flat] → "E se você é proprietário de flats… gerir da melhor forma possível."
+  Mesmo padrão visual da v4. Atenção: "retorno garantido" pode ser barrado se virar anúncio na Meta (promessa financeira).
 
 ## Vídeos (Fábrica)
-- 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — chat + Drive (pasta LM).
+- 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
+- 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
