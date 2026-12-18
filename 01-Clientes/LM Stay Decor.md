@@ -33,7 +33,12 @@ atualizado: 2026-12-18
   "rendimentos entrando na conta", CTA "não deixe essa oportunidade passar". O vídeo antigo com a logo TakeHome gravada foi descartado (usado o bruto).
   Monograma LM como marca d'água, logo completa dourada no final ("Gestão de flats · João Pessoa / Seu flat em boas mãos"),
   legenda negrito palavra a palavra em dourado, cortes na batida, trilha original feita em código (120 BPM, sem direitos autorais;
-  vidIQ e Magnific sem crédito). Entregue no chat com capa e prévia leve. Pendente: subir prévia e capa no Drive (pelo notebook).
+  vidIQ e Magnific sem crédito). Entregue no chat com capa e prévia leve.
+- 2026-12-18 — **v2 (47 s)** a pedido do Ricardo: no segundo 8 entra "você acabou de encontrar a especialista em gestão por temporada de flats"
+  (emenda que tira o "Take Home" do meio da fala, conferida por transcrição); Lisie na tela durante todas as falas;
+  passagens entre falas com cenas de lazer (rooftop, lounge, piscina, mar) e detalhes do flat (sala, cama com toalhas, mesa posta, cozinha);
+  monograma LM em dourado-champanhe com brilho (sem halo escuro). Prévia e capa no Drive, pasta "LM".
+  Preferências: na fala, mostrar a Lisie; cenas bonitas só nas transições; marca d'água clara e dourada.
 
 ## Vídeos (Fábrica)
-- 2026-12-18 — LM – Gestão de Flats JP (40 s) — entregue no chat.
+- 2026-12-18 — LM – Gestão de Flats JP v2 (47 s) — chat + Drive (pasta LM).
