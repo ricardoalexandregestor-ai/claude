@@ -59,8 +59,14 @@ atualizado: 2026-12-18
 - 2026-12-19 — **Cartelado com locução nova falando "LM"** (pedido do Ricardo: trocar só Take/TakeHome por "LM", sem "Stay Decor").
   Voz vidIQ "Diego – Confident Announcer" (14 créditos do bônus diário; Magnific grátis não gera voz), trilha original LM com ducking,
   cartelas e legendas sincronizadas com a voz nova. 33,7 s, 1080x1920, -14 LUFS. Chat (alta) + Drive pasta LM (leve e capa).
+- 2026-12-19 — Enviadas a v4 e a versão 2 em **qualidade máxima para postar** (1080x1920, H.264 High CRF 12 ~21 Mbps, AAC 320 kbps).
+- 2026-12-19 — **Tour do Flat (36 s)** a partir do vídeo do cliente (576x1024, sem áudio): 10 trechos acelerados na batida
+  (sala, varanda com rede, sala de estar, banheiro, quarto, mesa de jantar, cozinha equipada, sala com TV), transições suaves
+  (fusão/deslize) com brilho dourado, rótulos em negrito com sublinhado dourado, abertura "Conheça o FLAT – pronto para receber hóspedes",
+  fecho "Seu flat pronto para render mais." e cartela LM ("Gestão de flats"). Trilha LM, -14 LUFS, subido para 1080x1920 com nitidez e cor.
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
 - 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
 - 2026-12-19 — LM – Seu imóvel está assim (cartelado com locução LM, 33,7 s) — chat + Drive (pasta LM).
+- 2026-12-19 — LM – Tour do Flat (36 s) — chat (máxima) + Drive (pasta LM).
