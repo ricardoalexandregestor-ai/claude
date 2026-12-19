@@ -55,9 +55,12 @@ atualizado: 2026-12-18
   cartelas azuis refeitas em bege com arco dourado, texto antigo coberto na abertura, logo TakeHome trocada pela LM completa
   ("Seu imóvel pronto para render mais · Projeto · Móveis · Execução"), monograma LM dourado nas cenas.
   Narração original mantida, sem os trechos "A Take Home" e "Take Home." (preenchidos com a trilha do próprio vídeo);
-  o "A LM" entra escrito na legenda. Pendência possível: regravar a narração inteira com "LM" falado (voz do Magnific volta à 00h UTC, plano grátis ≤500 caracteres).
+  o "A LM" entra escrito na legenda.
+- 2026-12-19 — **Cartelado com locução nova falando "LM"** (pedido do Ricardo: trocar só Take/TakeHome por "LM", sem "Stay Decor").
+  Voz vidIQ "Diego – Confident Announcer" (14 créditos do bônus diário; Magnific grátis não gera voz), trilha original LM com ducking,
+  cartelas e legendas sincronizadas com a voz nova. 33,7 s, 1080x1920, -14 LUFS. Chat (alta) + Drive pasta LM (leve e capa).
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
 - 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
-- 2026-12-18 — LM – Seu imóvel está assim (cartelado, 33,7 s) — chat + Drive (pasta LM).
+- 2026-12-19 — LM – Seu imóvel está assim (cartelado com locução LM, 33,7 s) — chat + Drive (pasta LM).
