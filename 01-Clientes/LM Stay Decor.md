@@ -92,6 +92,9 @@ atualizado: 2026-12-18
 - 2026-12-20 — **v4**: "conforto" com o quarto aberto (cama de casal, cortinas, armários; câmera se afastando); "aproveitando cada espaço"
   com detalhes da bancada suspensa integrada ao painel e do micro-ondas embutido na marcenaria; assinatura minimalista
   (sem partículas/flash/giro: dissolve para fundo café, logo surge devagar, um brilho discreto e filete de ouro).
+- 2026-12-20 — **v5**: "conforto" com o quarto do tour (cama com cabeceira, cortinas) e "aproveitando cada espaço" com a mesa posta
+  decorada do tour; final minimalista mantido. Corrigido: a música era cortada ~5 s antes do fim (sidechain sem preenchimento).
+  Entregas no chat agora em ~14 Mbps (antes 28 Mbps), mais leves para o player da conversa, que estava perdendo o som no meio.
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
@@ -104,3 +107,4 @@ atualizado: 2026-12-18
 - 2026-12-20 — LM – Seu flat pronto v2 (46,8 s, trilha animada) — chat (máxima) + Drive (prévia 720p, pasta LM).
 - 2026-12-20 — LM – Seu flat pronto v3 (46,8 s) — chat (alta) + Drive (prévia 720p, pasta LM).
 - 2026-12-20 — LM – Seu flat pronto v4 (46,8 s) — chat (alta) + Drive (prévia 720p, pasta LM).
+- 2026-12-20 — LM – Seu flat pronto v5 (46,8 s) — chat (alta, 14 Mbps) + Drive (prévia 720p, pasta LM).
