@@ -64,9 +64,17 @@ atualizado: 2026-12-18
   (sala, varanda com rede, sala de estar, banheiro, quarto, mesa de jantar, cozinha equipada, sala com TV), transições suaves
   (fusão/deslize) com brilho dourado, rótulos em negrito com sublinhado dourado, abertura "Conheça o FLAT – pronto para receber hóspedes",
   fecho "Seu flat pronto para render mais." e cartela LM ("Gestão de flats"). Trilha LM, -14 LUFS, subido para 1080x1920 com nitidez e cor.
+- 2026-12-20 — Cartelado refeito com a **narração original (voz real)** a pedido do Ricardo (queria voz suave, próxima da original):
+  as vozes do catálogo vidIQ eram agudas (≈200 Hz) contra 110 Hz da original; mantida a voz original e inseridos "A LM" e "LM"
+  (gerados no vidIQ e afinados para o tom da voz original, conferidos no Whisper). Entregue em máxima qualidade + Drive.
+- 2026-12-20 — **Tour do Flat v2 (40 s)**, totalmente diferente da v1: abertura relâmpago (8 cenas na batida com clarão),
+  título em câmera lenta "Conheça cada DETALHE", capítulos numerados 01–06 (plano aberto → close de detalhe na batida),
+  tela dividida com 3 cômodos ("Tudo pensado para o seu hóspede"), transições variadas (clarão, zoom, deslize, círculo),
+  faixa de luz dourada nas trocas (a luz do acervo leak1 é rosa, descartada), trilha nova 124 BPM. Máxima qualidade + Drive.
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
 - 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
 - 2026-12-19 — LM – Seu imóvel está assim (cartelado com locução LM, 33,7 s) — chat + Drive (pasta LM).
 - 2026-12-19 — LM – Tour do Flat (36 s) — chat (máxima) + Drive (pasta LM).
+- 2026-12-20 — LM – Seu imóvel está assim (voz original + LM) e Tour do Flat v2 (40 s) — chat (máxima) + Drive (pasta LM).
