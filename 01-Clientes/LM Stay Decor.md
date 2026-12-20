@@ -89,6 +89,9 @@ atualizado: 2026-12-18
   - "Conforto, charme" agora mostra a cama; trilha nova pop-house 122 BPM (original), com o ritmo entrando junto com a fala.
 - 2026-12-20 — **v3**: closes fechados trocados por tomadas abertas — quarto (cama/espelho, câmera lenta) no "conforto, charme" e sala com mesa
   de jantar no "aproveitando cada espaço"; entrada da assinatura suavizada (dissolve, pó dourado contido, flash e sons mais baixos).
+- 2026-12-20 — **v4**: "conforto" com o quarto aberto (cama de casal, cortinas, armários; câmera se afastando); "aproveitando cada espaço"
+  com detalhes da bancada suspensa integrada ao painel e do micro-ondas embutido na marcenaria; assinatura minimalista
+  (sem partículas/flash/giro: dissolve para fundo café, logo surge devagar, um brilho discreto e filete de ouro).
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
@@ -100,3 +103,4 @@ atualizado: 2026-12-18
 - 2026-12-20 — LM – Seu flat pronto (cinematográfico, 40,5 s) — chat (máxima) + Drive (prévia 720p e capa, pasta LM).
 - 2026-12-20 — LM – Seu flat pronto v2 (46,8 s, trilha animada) — chat (máxima) + Drive (prévia 720p, pasta LM).
 - 2026-12-20 — LM – Seu flat pronto v3 (46,8 s) — chat (alta) + Drive (prévia 720p, pasta LM).
+- 2026-12-20 — LM – Seu flat pronto v4 (46,8 s) — chat (alta) + Drive (prévia 720p, pasta LM).
