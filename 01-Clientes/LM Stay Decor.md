@@ -76,7 +76,13 @@ atualizado: 2026-12-18
   - **Tour do Flat v3 "Editorial em Arco" (33 s)**: vídeo dentro da janela em arco da logo sobre fundo creme, arco que abre em tela cheia
     (câmera lenta) na varanda e na vista, número + cômodo no topo, frases letra a letra embaixo, piano cinematográfico 96 BPM (original),
     final com arco dourado se desenhando, logo girando em 3D, partículas douradas e brilho.
-  - Próximo: editar a pasta do Drive 1aExXZoNl8AKl4Le2-Pwdp-DNqSA6O0eu (18 vídeos do iPhone) — pasta restrita, aguardando liberação do link.
+  - Pasta do Drive 1aExXZoNl8AKl4Le2-Pwdp-DNqSA6O0eu liberada (18 tomadas 4K da sócia apresentando o flat mobiliado).
+- 2026-12-20 — **"Seu flat pronto" (cinematográfico, 40,5 s)**: vende o modelo LM (projeto, mobília, decoração e gestão).
+  - Falas escolhidas sem nenhuma menção à marca antiga (conferido com Whisper no vídeo final): gancho "Já imaginou…", "Projeto, mobília, decoração…",
+    "Aqui pensamos em cada detalhe…", "Nossa equipe se preocupa com tudo", CTA "Entre em contato com nossa equipe e solicite orçamento".
+  - Abertura com a logo girando em perspectiva 3D; monograma em ângulo (perspectiva) como marca d'água; inserts de detalhe recortados do 4K
+    com push-in; palavras grandes douradas (Projeto/Mobília/Decoração); luz dourada nos cortes; grão de cinema; piano cinematográfico original.
+  - Final novo: pó dourado em espiral formando a logo, flash, faixa de brilho e leve giro 3D; "Projeto · Mobília · Decoração · Gestão".
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
@@ -85,3 +91,4 @@ atualizado: 2026-12-18
 - 2026-12-19 — LM – Tour do Flat (36 s) — chat (máxima) + Drive (pasta LM).
 - 2026-12-20 — LM – Seu imóvel está assim (voz original + LM) e Tour do Flat v2 (40 s) — chat (máxima) + Drive (pasta LM).
 - 2026-12-20 — LM – Seu imóvel está assim (locução completa) e Tour do Flat v3 (Editorial em Arco, 33 s) — chat (máxima) + Drive (pasta LM).
+- 2026-12-20 — LM – Seu flat pronto (cinematográfico, 40,5 s) — chat (máxima) + Drive (prévia 720p e capa, pasta LM).
