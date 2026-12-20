@@ -71,6 +71,12 @@ atualizado: 2026-12-18
   título em câmera lenta "Conheça cada DETALHE", capítulos numerados 01–06 (plano aberto → close de detalhe na batida),
   tela dividida com 3 cômodos ("Tudo pensado para o seu hóspede"), transições variadas (clarão, zoom, deslize, círculo),
   faixa de luz dourada nas trocas (a luz do acervo leak1 é rosa, descartada), trilha nova 124 BPM. Máxima qualidade + Drive.
+- 2026-12-20 — Ricardo reprovou a emenda do "LM" (voz diferente) e o Tour v2. Refeito:
+  - **Cartelado com locução completa numa voz só** (vidIQ "Will", masculina, grave e suave), sem emendas; textos e legendas na voz nova.
+  - **Tour do Flat v3 "Editorial em Arco" (33 s)**: vídeo dentro da janela em arco da logo sobre fundo creme, arco que abre em tela cheia
+    (câmera lenta) na varanda e na vista, número + cômodo no topo, frases letra a letra embaixo, piano cinematográfico 96 BPM (original),
+    final com arco dourado se desenhando, logo girando em 3D, partículas douradas e brilho.
+  - Próximo: editar a pasta do Drive 1aExXZoNl8AKl4Le2-Pwdp-DNqSA6O0eu (18 vídeos do iPhone) — pasta restrita, aguardando liberação do link.
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
@@ -78,3 +84,4 @@ atualizado: 2026-12-18
 - 2026-12-19 — LM – Seu imóvel está assim (cartelado com locução LM, 33,7 s) — chat + Drive (pasta LM).
 - 2026-12-19 — LM – Tour do Flat (36 s) — chat (máxima) + Drive (pasta LM).
 - 2026-12-20 — LM – Seu imóvel está assim (voz original + LM) e Tour do Flat v2 (40 s) — chat (máxima) + Drive (pasta LM).
+- 2026-12-20 — LM – Seu imóvel está assim (locução completa) e Tour do Flat v3 (Editorial em Arco, 33 s) — chat (máxima) + Drive (pasta LM).
