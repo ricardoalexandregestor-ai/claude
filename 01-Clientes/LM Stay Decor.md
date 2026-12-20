@@ -95,6 +95,7 @@ atualizado: 2026-12-18
 - 2026-12-20 — **v5**: "conforto" com o quarto do tour (cama com cabeceira, cortinas) e "aproveitando cada espaço" com a mesa posta
   decorada do tour; final minimalista mantido. Corrigido: a música era cortada ~5 s antes do fim (sidechain sem preenchimento).
   Entregas no chat agora em ~14 Mbps (antes 28 Mbps), mais leves para o player da conversa, que estava perdendo o som no meio.
+- 2026-12-20 — **"Seu flat pronto" v5 APROVADO** pelo Ricardo (áudio ok). Versão máxima (30 Mbps) entregue no chat para postagem.
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
@@ -108,3 +109,4 @@ atualizado: 2026-12-18
 - 2026-12-20 — LM – Seu flat pronto v3 (46,8 s) — chat (alta) + Drive (prévia 720p, pasta LM).
 - 2026-12-20 — LM – Seu flat pronto v4 (46,8 s) — chat (alta) + Drive (prévia 720p, pasta LM).
 - 2026-12-20 — LM – Seu flat pronto v5 (46,8 s) — chat (alta, 14 Mbps) + Drive (prévia 720p, pasta LM).
+- 2026-12-20 — LM – Seu flat pronto (v5) — **aprovado** — chat (máxima, 30 Mbps) + Drive (prévia 720p, pasta LM).
