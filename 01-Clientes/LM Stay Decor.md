@@ -87,6 +87,8 @@ atualizado: 2026-12-18
   - Nova passagem: texto "Você já conhece a LM pela gestão de flats?" + fala "Você sabia que também a gente faz toda essa parte de mobília,
     projeto e decoração?" (palavras grandes nos inserts) e "E a gente deixa seu flat assim. Todo lindo, maravilhoso e pronto."
   - "Conforto, charme" agora mostra a cama; trilha nova pop-house 122 BPM (original), com o ritmo entrando junto com a fala.
+- 2026-12-20 — **v3**: closes fechados trocados por tomadas abertas — quarto (cama/espelho, câmera lenta) no "conforto, charme" e sala com mesa
+  de jantar no "aproveitando cada espaço"; entrada da assinatura suavizada (dissolve, pó dourado contido, flash e sons mais baixos).
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
@@ -97,3 +99,4 @@ atualizado: 2026-12-18
 - 2026-12-20 — LM – Seu imóvel está assim (locução completa) e Tour do Flat v3 (Editorial em Arco, 33 s) — chat (máxima) + Drive (pasta LM).
 - 2026-12-20 — LM – Seu flat pronto (cinematográfico, 40,5 s) — chat (máxima) + Drive (prévia 720p e capa, pasta LM).
 - 2026-12-20 — LM – Seu flat pronto v2 (46,8 s, trilha animada) — chat (máxima) + Drive (prévia 720p, pasta LM).
+- 2026-12-20 — LM – Seu flat pronto v3 (46,8 s) — chat (alta) + Drive (prévia 720p, pasta LM).
