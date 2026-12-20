@@ -83,6 +83,10 @@ atualizado: 2026-12-18
   - Abertura com a logo girando em perspectiva 3D; monograma em ângulo (perspectiva) como marca d'água; inserts de detalhe recortados do 4K
     com push-in; palavras grandes douradas (Projeto/Mobília/Decoração); luz dourada nos cortes; grão de cinema; piano cinematográfico original.
   - Final novo: pó dourado em espiral formando a logo, flash, faixa de brilho e leve giro 3D; "Projeto · Mobília · Decoração · Gestão".
+- 2026-12-20 — Ricardo gostou do "Seu flat pronto"; pediu mais mensagem, cama no "conforto" e música mais animada. **v2 (46,8 s)**:
+  - Nova passagem: texto "Você já conhece a LM pela gestão de flats?" + fala "Você sabia que também a gente faz toda essa parte de mobília,
+    projeto e decoração?" (palavras grandes nos inserts) e "E a gente deixa seu flat assim. Todo lindo, maravilhoso e pronto."
+  - "Conforto, charme" agora mostra a cama; trilha nova pop-house 122 BPM (original), com o ritmo entrando junto com a fala.
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
@@ -92,3 +96,4 @@ atualizado: 2026-12-18
 - 2026-12-20 — LM – Seu imóvel está assim (voz original + LM) e Tour do Flat v2 (40 s) — chat (máxima) + Drive (pasta LM).
 - 2026-12-20 — LM – Seu imóvel está assim (locução completa) e Tour do Flat v3 (Editorial em Arco, 33 s) — chat (máxima) + Drive (pasta LM).
 - 2026-12-20 — LM – Seu flat pronto (cinematográfico, 40,5 s) — chat (máxima) + Drive (prévia 720p e capa, pasta LM).
+- 2026-12-20 — LM – Seu flat pronto v2 (46,8 s, trilha animada) — chat (máxima) + Drive (prévia 720p, pasta LM).
