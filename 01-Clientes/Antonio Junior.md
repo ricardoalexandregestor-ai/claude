@@ -86,3 +86,11 @@ atualizado: 2026-11-07
   - monograma no topo direito; card final marfim com a logo completa + "Morar ou investir em João Pessoa · Fale comigo";
   - trilha exclusiva com drop no 1º aéreo, voz limpa, −14 LUFS. Entregue 1080p no chat + leve HEVC 720p (2,7 MB) + capa.
   - Obs.: os "DJI_..." das pastas de captação são de gimbal (ele falando), não de drone. Originais aéreos 5K D-Log são privados (só os trechos prontos baixam).
+  - Versão leve e capa na pasta do kit no Drive (21/12).
+- **21/12 — Reels "One Haus – nasce aqui"** (37,7 s, para tráfego pago, diferente dos 2 já postados):
+  - gancho: foto do One Haus no skyline real começa à noite e linhas de luz dourada desenham as ondas da fachada andar por andar até o prédio acender ("O novo ícone do Altiplano") — animação aprendida do vídeo vertical da Galvão Amorim (IMG_0455);
+  - AJ (One Haus › FRASE_06): construtora consolidada → bairro mais desejado → "nasce aqui o One Haus" (logo com brilho + drop da trilha);
+  - vitrine com renders verticais da incorporadora e cards: 110 a 180 m² · BioHouse · +30 itens de lazer · vista privilegiada · ventilação cruzada (dados da locução oficial);
+  - oferta (FRASE_11): "apenas 20% de entrada" + "fala comigo", câmera virtual seguindo o AJ (reenquadramento automático), legenda atrás dele;
+  - fachada noturna com as luzes + card final preto/dourado: ONE HAUS + logo AJ + "Agende sua visita · Fale comigo".
+  - Entregue 1080p no chat; versão leve e capa na pasta do kit no Drive.
