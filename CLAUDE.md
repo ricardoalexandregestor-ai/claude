@@ -86,6 +86,8 @@ Plano de conectores para o modo agência: `99-Setup/06-Modo-Agencia.md`.
 - Fluxo do Drive: bruto em `Meu Drive\Fabrica\Entrada\<cliente>\` → copiado para a Fábrica → editado →
   final em `Meu Drive\Fabrica\Prontos\<cliente>\`.
 - **Nunca** pôr vídeo, áudio ou dado de cliente neste vault. Na nota do cliente vai só a linha em `## Vídeos (Fábrica)`.
+- **Drive (21/12)**: entregas do Claude só na pasta privada **"Claude – Privado (só Ricardo)"** no Meu Drive (acesso só do Ricardo),
+  e **só vídeos aprovados**. Nunca subir em pastas de cliente/compartilhadas (LM, Vd3 etc.) nem prévias de versões em teste.
 - Pelo celular, a porta de entrada é esta pasta (`Documents\claude`) via Remote Control.
 - Estilos RA (executivo, cinema, retrospectiva), Acervo RA (sons, luzes, LUTs) e regras do Ricardo: skill `edicao-video-ra`.
   Usar junto com a Fábrica: a Fábrica é o motor no notebook; `edicao-video-ra` dá o padrão visual RA.

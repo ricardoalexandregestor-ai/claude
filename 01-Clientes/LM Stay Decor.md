@@ -96,6 +96,8 @@ atualizado: 2026-12-18
   decorada do tour; final minimalista mantido. Corrigido: a música era cortada ~5 s antes do fim (sidechain sem preenchimento).
   Entregas no chat agora em ~14 Mbps (antes 28 Mbps), mais leves para o player da conversa, que estava perdendo o som no meio.
 - 2026-12-20 — **"Seu flat pronto" v5 APROVADO** pelo Ricardo (áudio ok). Versão máxima (30 Mbps) entregue no chat para postagem.
+- 2026-12-21 — Limpeza do Drive a pedido do Ricardo: pasta LM (compartilhada, link com edição) ficou só com os 4 MOVs originais;
+  aprovados (Gestão de Flats JP v4 e Seu flat pronto) movidos para a pasta privada "Claude – Privado (só Ricardo)"; versões não aprovadas na lixeira.
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
