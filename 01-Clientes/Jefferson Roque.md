@@ -69,3 +69,5 @@ atualizado: 2026-12-21
   Nos 12 erros: replays em câmera lenta com voz grave e rebobinar VHS (lava, Ficenso, patrão), grilos no "deu branco", apito, "ba-dum-tss".
   Entregue no chat (12 Mbps, −14 LUFS); aguardando retorno. `erros_v2.py`, `sons_comedia_v2.py` e `falas_novas.json` no kit privado.
 - **Regra**: a pasta compartilhada `1K9mbFevG7Isuy5SKWA5gV1to7XtY_fYh` é do Jefferson/compartilhada com o Ricardo — **não subir vídeo pronto lá**, só se o Ricardo pedir.
+- 2026-12-21 — **Erros de gravação APROVADO** pelo Ricardo ("ficou ótimo"), com a frase final trocada para
+  "Por trás de um vídeo perfeito… …tem muito trabalho." Versão leve (HEVC 720p, 5,7 MB) no kit privado do Drive (`1BWr-leL3QxpPrPnxDTvomGjnlY7vAIZc`); alta (1080p) entregue no chat.
