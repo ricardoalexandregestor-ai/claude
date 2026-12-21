@@ -98,6 +98,8 @@ atualizado: 2026-12-18
 - 2026-12-20 — **"Seu flat pronto" v5 APROVADO** pelo Ricardo (áudio ok). Versão máxima (30 Mbps) entregue no chat para postagem.
 - 2026-12-21 — Limpeza do Drive a pedido do Ricardo: pasta LM (compartilhada, link com edição) ficou só com os 4 MOVs originais;
   aprovados (Gestão de Flats JP v4 e Seu flat pronto) movidos para a pasta privada "Claude – Privado (só Ricardo)"; versões não aprovadas na lixeira.
+- 2026-12-21 — **Tour do Flat v3 com a música da v4**: imagem intacta (vídeo copiado sem recompressão), trocada só a trilha de piano
+  pela pop-house do "Seu flat pronto" v4, a 120 BPM para os cortes de 2,5 s caírem na batida; −14 LUFS. Entregue no chat em alta.
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
@@ -112,3 +114,4 @@ atualizado: 2026-12-18
 - 2026-12-20 — LM – Seu flat pronto v4 (46,8 s) — chat (alta) + Drive (prévia 720p, pasta LM).
 - 2026-12-20 — LM – Seu flat pronto v5 (46,8 s) — chat (alta, 14 Mbps) + Drive (prévia 720p, pasta LM).
 - 2026-12-20 — LM – Seu flat pronto (v5) — **aprovado** — chat (máxima, 30 Mbps) + Drive (prévia 720p, pasta LM).
+- 2026-12-21 — LM – Tour do Flat v3 (música v4) — chat (alta).
