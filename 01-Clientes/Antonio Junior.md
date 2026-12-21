@@ -94,3 +94,4 @@ atualizado: 2026-11-07
   - oferta (FRASE_11): "apenas 20% de entrada" + "fala comigo", câmera virtual seguindo o AJ (reenquadramento automático), legenda atrás dele;
   - fachada noturna com as luzes + card final preto/dourado: ONE HAUS + logo AJ + "Agende sua visita · Fale comigo".
   - Entregue 1080p no chat; versão leve e capa na pasta do kit no Drive.
+- **21/12 — One Haus v2** (ajustes do Ricardo): construtora entra com o logo Galvão Amorim "nascendo" das partículas e a legenda cobre o "apresenta"; volta para o AJ antes dos aéreos; logo ONE HAUS menor e mais aceso; plano da calçada com menos zoom e filtro de nitidez; letterings menores (não passam no rosto) com contorno escuro e dourado mais claro; final só com a assinatura do AJ (sem construtora no fim).
