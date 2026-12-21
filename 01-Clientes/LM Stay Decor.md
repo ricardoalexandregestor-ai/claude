@@ -100,6 +100,9 @@ atualizado: 2026-12-18
   aprovados (Gestão de Flats JP v4 e Seu flat pronto) movidos para a pasta privada "Claude – Privado (só Ricardo)"; versões não aprovadas na lixeira.
 - 2026-12-21 — **Tour do Flat v3 com a música da v4**: imagem intacta (vídeo copiado sem recompressão), trocada só a trilha de piano
   pela pop-house do "Seu flat pronto" v4, a 120 BPM para os cortes de 2,5 s caírem na batida; −14 LUFS. Entregue no chat em alta.
+- 2026-12-21 — **Capas de destaque do Instagram**: os 6 destaques usavam a mesma foto do perfil. Propostas 3 opções:
+  A numeral editorial (creme + número do flat em serifa), B foto do ambiente com aro dourado, C ícones café & ouro por tema
+  (Flats, Mobília, Reservas, Avaliações, Bastidores). Aguardando escolha.
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
