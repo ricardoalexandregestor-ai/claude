@@ -78,3 +78,11 @@ atualizado: 2026-11-07
   - Transições com zoom e desfoque entre AJ e imagens; entre takes do AJ, corte seco com leve punch. O fundo do final é o mar desfocado.
   - Volume de -14,4 LUFS. Prévia leve, capa e `aj_final.py` no kit.
 - **17/12 — versão escolhida para o cliente: v3.** Na tela final foi acrescentado o WhatsApp do AJ, abaixo de "João Pessoa · PB", em uma pílula azul-marinho com o rótulo dourado "WHATSAPP". O número não fica registrado aqui porque o repositório é público. Entregue em alta (1080p, ~21 Mbps) como `AJ_alto_padrao_v3_contato_1080p.mp4`.
+- **21/12 — Vídeo "João Pessoa em evolução"** (Reels 9:16, 38 s), estilo cinema/Hollywood:
+  - falas do VD1 (Captação › VD1): mercado de JP em alta → jornada como corretor → objetivo → CTA "morar ou investir em João Pessoa";
+  - aéreos do acervo "Trechos aéreos prontos" (cidade e mar, orla Cabo Branco, rio e mata com prédios) + gimbal do VD alto padrão;
+  - **legenda atrás do AJ** (recorte da silhueta quadro a quadro), palavra a palavra crescendo; letreiro gigante "JOÃO PESSOA" correndo nas costas;
+  - título de abertura com barras de cinema, etiquetas de local, linha dourada de valorização (sem números), light leaks nas viradas;
+  - monograma no topo direito; card final marfim com a logo completa + "Morar ou investir em João Pessoa · Fale comigo";
+  - trilha exclusiva com drop no 1º aéreo, voz limpa, −14 LUFS. Entregue 1080p no chat + leve HEVC 720p (2,7 MB) + capa.
+  - Obs.: os "DJI_..." das pastas de captação são de gimbal (ele falando), não de drone. Originais aéreos 5K D-Log são privados (só os trechos prontos baixam).
