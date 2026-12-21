@@ -6,12 +6,12 @@ cidade:
 conta_meta: act_2204115130468584
 gasto_acumulado: R$ 404,90
 verba_mensal:
-atualizado: 2026-11-07
+atualizado: 2026-12-18
 ---
 # LM Stay Decor
 
 ## Briefing
-- Produto/serviço:
+- Produto/serviço: gestão de flats por temporada em João Pessoa e região metropolitana (antes a marca era Take Home; agora é LM).
 - Público:
 - Oferta:
 - Objetivo (leads / WhatsApp / vendas):
@@ -28,3 +28,87 @@ atualizado: 2026-11-07
 
 ## Histórico
 - 2026-11-07 — nota criada na auditoria geral. Completar o briefing na próxima conversa sobre este cliente.
+- 2026-12-18 — **Reels "Gestão de Flats JP"** (40 s, 1080x1920, −14 LUFS). Material da pasta de gravação de 25/11 (DJI, HLG convertido para SDR).
+  Falas da Lisie sem nenhum "Take": abertura "Para você que tem um flat…", "serviço completo… da locação à manutenção",
+  "rendimentos entrando na conta", CTA "não deixe essa oportunidade passar". O vídeo antigo com a logo TakeHome gravada foi descartado (usado o bruto).
+  Monograma LM como marca d'água, logo completa dourada no final ("Gestão de flats · João Pessoa / Seu flat em boas mãos"),
+  legenda negrito palavra a palavra em dourado, cortes na batida, trilha original feita em código (120 BPM, sem direitos autorais;
+  vidIQ e Magnific sem crédito). Entregue no chat com capa e prévia leve.
+- 2026-12-18 — **v2 (47 s)** a pedido do Ricardo: no segundo 8 entra "você acabou de encontrar a especialista em gestão por temporada de flats"
+  (emenda que tira o "Take Home" do meio da fala, conferida por transcrição); Lisie na tela durante todas as falas;
+  passagens entre falas com cenas de lazer (rooftop, lounge, piscina, mar) e detalhes do flat (sala, cama com toalhas, mesa posta, cozinha);
+  monograma LM em dourado-champanhe com brilho (sem halo escuro). Prévia e capa no Drive, pasta "LM".
+  Preferências: na fala, mostrar a Lisie; cenas bonitas só nas transições; marca d'água clara e dourada.
+- 2026-12-18 — **v3 (42 s)**: a emenda da v2 soava estranha; roteiro refeito só com frases inteiras que se ligam:
+  "Para você que tem um flat aqui em João Pessoa… gerir a sua unidade," → [lazer] → "aqui você encontra o serviço completo… da locação à manutenção."
+  → [detalhes do flat] → "Deixando com a gente… rendimentos entrando na conta. Então não deixe essa oportunidade passar, fala com a gente…".
+  Base do M da logo corrigida (recorte com folga). Prévia e capa v3 no Drive (pasta LM).
+  Takes sem "Take" ainda livres para outros vídeos: "Como você pode ver, acabamos de preparar essa unidade para receber mais um hóspede…
+  estamos com condições imperdíveis…" (DJI 170253) e "Se você busca um investimento seguro e rentável…" (DJI 165044).
+- 2026-12-18 — **v4 (44 s)**: a fala de abertura vai até o fim, "…gerir a sua unidade, você acabou de encontrar!" (corte antes de "a Take Home"); resto igual à v3.
+  Logo reextraída do original com fundo estimado em escala larga: o topo do M (serifa clara) não some mais. **Aprovada.**
+- 2026-12-18 — **Versão 2 "Investimento em Flats JP" (45 s)**, outras falas e cenas: "Se você busca um investimento seguro e rentável…"
+  → "E o melhor: o retorno é garantido, valorização patrimonial e tranquilidade total…" → [lazer e estrutura]
+  → "Como você pode ver, acabamos de preparar essa unidade…" → [detalhes do flat] → "E se você é proprietário de flats… gerir da melhor forma possível."
+  Mesmo padrão visual da v4. Atenção: "retorno garantido" pode ser barrado se virar anúncio na Meta (promessa financeira).
+- 2026-12-18 — **Cartelado "Seu imóvel está assim?" (33,7 s)** convertido de TakeHome para LM, nas cores da logo (bege-creme + dourado):
+  cartelas azuis refeitas em bege com arco dourado, texto antigo coberto na abertura, logo TakeHome trocada pela LM completa
+  ("Seu imóvel pronto para render mais · Projeto · Móveis · Execução"), monograma LM dourado nas cenas.
+  Narração original mantida, sem os trechos "A Take Home" e "Take Home." (preenchidos com a trilha do próprio vídeo);
+  o "A LM" entra escrito na legenda.
+- 2026-12-19 — **Cartelado com locução nova falando "LM"** (pedido do Ricardo: trocar só Take/TakeHome por "LM", sem "Stay Decor").
+  Voz vidIQ "Diego – Confident Announcer" (14 créditos do bônus diário; Magnific grátis não gera voz), trilha original LM com ducking,
+  cartelas e legendas sincronizadas com a voz nova. 33,7 s, 1080x1920, -14 LUFS. Chat (alta) + Drive pasta LM (leve e capa).
+- 2026-12-19 — Enviadas a v4 e a versão 2 em **qualidade máxima para postar** (1080x1920, H.264 High CRF 12 ~21 Mbps, AAC 320 kbps).
+- 2026-12-19 — **Tour do Flat (36 s)** a partir do vídeo do cliente (576x1024, sem áudio): 10 trechos acelerados na batida
+  (sala, varanda com rede, sala de estar, banheiro, quarto, mesa de jantar, cozinha equipada, sala com TV), transições suaves
+  (fusão/deslize) com brilho dourado, rótulos em negrito com sublinhado dourado, abertura "Conheça o FLAT – pronto para receber hóspedes",
+  fecho "Seu flat pronto para render mais." e cartela LM ("Gestão de flats"). Trilha LM, -14 LUFS, subido para 1080x1920 com nitidez e cor.
+- 2026-12-20 — Cartelado refeito com a **narração original (voz real)** a pedido do Ricardo (queria voz suave, próxima da original):
+  as vozes do catálogo vidIQ eram agudas (≈200 Hz) contra 110 Hz da original; mantida a voz original e inseridos "A LM" e "LM"
+  (gerados no vidIQ e afinados para o tom da voz original, conferidos no Whisper). Entregue em máxima qualidade + Drive.
+- 2026-12-20 — **Tour do Flat v2 (40 s)**, totalmente diferente da v1: abertura relâmpago (8 cenas na batida com clarão),
+  título em câmera lenta "Conheça cada DETALHE", capítulos numerados 01–06 (plano aberto → close de detalhe na batida),
+  tela dividida com 3 cômodos ("Tudo pensado para o seu hóspede"), transições variadas (clarão, zoom, deslize, círculo),
+  faixa de luz dourada nas trocas (a luz do acervo leak1 é rosa, descartada), trilha nova 124 BPM. Máxima qualidade + Drive.
+- 2026-12-20 — Ricardo reprovou a emenda do "LM" (voz diferente) e o Tour v2. Refeito:
+  - **Cartelado com locução completa numa voz só** (vidIQ "Will", masculina, grave e suave), sem emendas; textos e legendas na voz nova.
+  - **Tour do Flat v3 "Editorial em Arco" (33 s)**: vídeo dentro da janela em arco da logo sobre fundo creme, arco que abre em tela cheia
+    (câmera lenta) na varanda e na vista, número + cômodo no topo, frases letra a letra embaixo, piano cinematográfico 96 BPM (original),
+    final com arco dourado se desenhando, logo girando em 3D, partículas douradas e brilho.
+  - Pasta do Drive 1aExXZoNl8AKl4Le2-Pwdp-DNqSA6O0eu liberada (18 tomadas 4K da sócia apresentando o flat mobiliado).
+- 2026-12-20 — **"Seu flat pronto" (cinematográfico, 40,5 s)**: vende o modelo LM (projeto, mobília, decoração e gestão).
+  - Falas escolhidas sem nenhuma menção à marca antiga (conferido com Whisper no vídeo final): gancho "Já imaginou…", "Projeto, mobília, decoração…",
+    "Aqui pensamos em cada detalhe…", "Nossa equipe se preocupa com tudo", CTA "Entre em contato com nossa equipe e solicite orçamento".
+  - Abertura com a logo girando em perspectiva 3D; monograma em ângulo (perspectiva) como marca d'água; inserts de detalhe recortados do 4K
+    com push-in; palavras grandes douradas (Projeto/Mobília/Decoração); luz dourada nos cortes; grão de cinema; piano cinematográfico original.
+  - Final novo: pó dourado em espiral formando a logo, flash, faixa de brilho e leve giro 3D; "Projeto · Mobília · Decoração · Gestão".
+- 2026-12-20 — Ricardo gostou do "Seu flat pronto"; pediu mais mensagem, cama no "conforto" e música mais animada. **v2 (46,8 s)**:
+  - Nova passagem: texto "Você já conhece a LM pela gestão de flats?" + fala "Você sabia que também a gente faz toda essa parte de mobília,
+    projeto e decoração?" (palavras grandes nos inserts) e "E a gente deixa seu flat assim. Todo lindo, maravilhoso e pronto."
+  - "Conforto, charme" agora mostra a cama; trilha nova pop-house 122 BPM (original), com o ritmo entrando junto com a fala.
+- 2026-12-20 — **v3**: closes fechados trocados por tomadas abertas — quarto (cama/espelho, câmera lenta) no "conforto, charme" e sala com mesa
+  de jantar no "aproveitando cada espaço"; entrada da assinatura suavizada (dissolve, pó dourado contido, flash e sons mais baixos).
+- 2026-12-20 — **v4**: "conforto" com o quarto aberto (cama de casal, cortinas, armários; câmera se afastando); "aproveitando cada espaço"
+  com detalhes da bancada suspensa integrada ao painel e do micro-ondas embutido na marcenaria; assinatura minimalista
+  (sem partículas/flash/giro: dissolve para fundo café, logo surge devagar, um brilho discreto e filete de ouro).
+- 2026-12-20 — **v5**: "conforto" com o quarto do tour (cama com cabeceira, cortinas) e "aproveitando cada espaço" com a mesa posta
+  decorada do tour; final minimalista mantido. Corrigido: a música era cortada ~5 s antes do fim (sidechain sem preenchimento).
+  Entregas no chat agora em ~14 Mbps (antes 28 Mbps), mais leves para o player da conversa, que estava perdendo o som no meio.
+- 2026-12-20 — **"Seu flat pronto" v5 APROVADO** pelo Ricardo (áudio ok). Versão máxima (30 Mbps) entregue no chat para postagem.
+- 2026-12-21 — Limpeza do Drive a pedido do Ricardo: pasta LM (compartilhada, link com edição) ficou só com os 4 MOVs originais;
+  aprovados (Gestão de Flats JP v4 e Seu flat pronto) movidos para a pasta privada "Claude – Privado (só Ricardo)"; versões não aprovadas na lixeira.
+
+## Vídeos (Fábrica)
+- 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
+- 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
+- 2026-12-19 — LM – Seu imóvel está assim (cartelado com locução LM, 33,7 s) — chat + Drive (pasta LM).
+- 2026-12-19 — LM – Tour do Flat (36 s) — chat (máxima) + Drive (pasta LM).
+- 2026-12-20 — LM – Seu imóvel está assim (voz original + LM) e Tour do Flat v2 (40 s) — chat (máxima) + Drive (pasta LM).
+- 2026-12-20 — LM – Seu imóvel está assim (locução completa) e Tour do Flat v3 (Editorial em Arco, 33 s) — chat (máxima) + Drive (pasta LM).
+- 2026-12-20 — LM – Seu flat pronto (cinematográfico, 40,5 s) — chat (máxima) + Drive (prévia 720p e capa, pasta LM).
+- 2026-12-20 — LM – Seu flat pronto v2 (46,8 s, trilha animada) — chat (máxima) + Drive (prévia 720p, pasta LM).
+- 2026-12-20 — LM – Seu flat pronto v3 (46,8 s) — chat (alta) + Drive (prévia 720p, pasta LM).
+- 2026-12-20 — LM – Seu flat pronto v4 (46,8 s) — chat (alta) + Drive (prévia 720p, pasta LM).
+- 2026-12-20 — LM – Seu flat pronto v5 (46,8 s) — chat (alta, 14 Mbps) + Drive (prévia 720p, pasta LM).
+- 2026-12-20 — LM – Seu flat pronto (v5) — **aprovado** — chat (máxima, 30 Mbps) + Drive (prévia 720p, pasta LM).

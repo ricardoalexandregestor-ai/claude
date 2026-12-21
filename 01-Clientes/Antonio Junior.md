@@ -78,3 +78,19 @@ atualizado: 2026-11-07
   - Transições com zoom e desfoque entre AJ e imagens; entre takes do AJ, corte seco com leve punch. O fundo do final é o mar desfocado.
   - Volume de -14,4 LUFS. Prévia leve, capa e `aj_final.py` no kit.
 - **17/12 — versão escolhida para o cliente: v3.** Na tela final foi acrescentado o WhatsApp do AJ, abaixo de "João Pessoa · PB", em uma pílula azul-marinho com o rótulo dourado "WHATSAPP". O número não fica registrado aqui porque o repositório é público. Entregue em alta (1080p, ~21 Mbps) como `AJ_alto_padrao_v3_contato_1080p.mp4`.
+- **21/12 — Vídeo "João Pessoa em evolução"** (Reels 9:16, 38 s), estilo cinema/Hollywood:
+  - falas do VD1 (Captação › VD1): mercado de JP em alta → jornada como corretor → objetivo → CTA "morar ou investir em João Pessoa";
+  - aéreos do acervo "Trechos aéreos prontos" (cidade e mar, orla Cabo Branco, rio e mata com prédios) + gimbal do VD alto padrão;
+  - **legenda atrás do AJ** (recorte da silhueta quadro a quadro), palavra a palavra crescendo; letreiro gigante "JOÃO PESSOA" correndo nas costas;
+  - título de abertura com barras de cinema, etiquetas de local, linha dourada de valorização (sem números), light leaks nas viradas;
+  - monograma no topo direito; card final marfim com a logo completa + "Morar ou investir em João Pessoa · Fale comigo";
+  - trilha exclusiva com drop no 1º aéreo, voz limpa, −14 LUFS. Entregue 1080p no chat + leve HEVC 720p (2,7 MB) + capa.
+  - Obs.: os "DJI_..." das pastas de captação são de gimbal (ele falando), não de drone. Originais aéreos 5K D-Log são privados (só os trechos prontos baixam).
+  - Versão leve e capa na pasta do kit no Drive (21/12).
+- **21/12 — Reels "One Haus – nasce aqui"** (37,7 s, para tráfego pago, diferente dos 2 já postados):
+  - gancho: foto do One Haus no skyline real começa à noite e linhas de luz dourada desenham as ondas da fachada andar por andar até o prédio acender ("O novo ícone do Altiplano") — animação aprendida do vídeo vertical da Galvão Amorim (IMG_0455);
+  - AJ (One Haus › FRASE_06): construtora consolidada → bairro mais desejado → "nasce aqui o One Haus" (logo com brilho + drop da trilha);
+  - vitrine com renders verticais da incorporadora e cards: 110 a 180 m² · BioHouse · +30 itens de lazer · vista privilegiada · ventilação cruzada (dados da locução oficial);
+  - oferta (FRASE_11): "apenas 20% de entrada" + "fala comigo", câmera virtual seguindo o AJ (reenquadramento automático), legenda atrás dele;
+  - fachada noturna com as luzes + card final preto/dourado: ONE HAUS + logo AJ + "Agende sua visita · Fale comigo".
+  - Entregue 1080p no chat; versão leve e capa na pasta do kit no Drive.

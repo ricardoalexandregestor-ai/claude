@@ -6,7 +6,7 @@ cidade: João Pessoa
 conta_meta:
 gasto_acumulado:
 verba_mensal:
-atualizado: 2026-12-15
+atualizado: 2026-12-21
 ---
 # Jefferson Roque
 
@@ -57,3 +57,15 @@ atualizado: 2026-12-15
 - 2026-12-16 — **v2 final** (base escolhida): cor quente nova no vídeo todo (sem LUT Navy, + nitidez e redução de ruído) e cartelado com renders oficiais na hora da fala (rooftop, quadra, academia, piscina, brinquedoteca). Resto igual à v2.
 - 2026-12-16 — **v6 "Minimal Luxe"** (2ª opção para o cliente escolher): janela 4:5 com barras grafite, serifa fina (Cormorant) e legenda itálica discreta, cor neutra. Mais cidade real (drone 5K corrigido do D-Log, stand, obra), sem renders. Prédio "nascendo" da maquete (traço → andares acendendo, feito em código; IA de vídeo sem crédito/acesso). Pausas cortadas sem perder palavra, voz tratada (EQ, redução de ruído, compressor), trilha nova de piano (vidIQ, 25 créditos). 66 s.
 - 2026-12-16 — **v7** (evolução da v6, aprovada no estilo): tela cheia sem barras, só sombreado no topo destacando a logo **só com as iniciais (R)**; legenda Montserrat Bold com sombra; trilha cinematográfica pulsada (132 BPM, estendida no compasso, virada no "Empreendimento 100%") com cortes de imagem na batida; o prédio animado saiu e entrou fachada VICENZO + living com vista. Preferências: barras pretas não; logo = iniciais; legenda em negrito.
+- 2026-12-21 — **Erros de gravação (bastidores Vicenzo, 58 s)**: 12 gafes da pasta "Erros" (Drive `1QZw-nS_0BhwBS_U547HLdjT-jhHRbpVS`) — "E aí… quem fala?",
+  "Deu branco", "GPS recalculando", "Areia nível lava", trava-língua, "Interrompida ao vivo", "Completa x2", "Ficenso?!", "Idioma desconhecido",
+  "Patrão?! (era padrão)", "A paciência acabou", "Merece!" (aplausos). Visor de câmera com REC e contador de erros, congelamento com zoom e adesivo
+  navy/azul-gelo, sons de comédia e trilha de marimba originais (numpy), legenda JR, final "Por trás de todo vídeo perfeito… tem muito erro." + logo JR.
+  Entregue no chat em alta (14 Mbps); não subiu no Drive (só sobe aprovado).
+- 2026-12-21 — Edições do Jefferson passam para a conversa própria **"Edição Jefferson Roque"**; scripts do vídeo de erros (`erros_vicenzo.py`, `sons_comedia.py`, transcrição) salvos no kit JR da pasta privada do Drive.
+- 2026-12-21 — **Erros de gravação v2 ("mais engraçado", 84 s)**: entrou o vídeo que o Ricardo mandou no chat (DJI 12:45:41, "ataque aéreo" na camisa) como **erro final**,
+  com isca na abertura ("Segura essa… o pior erro tá no final"), cartão "E o erro campeão…", revelação com "dun dun DUN", replay em câmera lenta e adesivo
+  "ATAQUE AÉREO! (dizem que dá sorte…)", "Missão: lavar a camisa" e "Tchau!" na praia (adicionais `1SlvBOor9pXsnwJnwOoeVoxNlpcj07v_i`).
+  Nos 12 erros: replays em câmera lenta com voz grave e rebobinar VHS (lava, Ficenso, patrão), grilos no "deu branco", apito, "ba-dum-tss".
+  Entregue no chat (12 Mbps, −14 LUFS); aguardando retorno. `erros_v2.py`, `sons_comedia_v2.py` e `falas_novas.json` no kit privado.
+- **Regra**: a pasta compartilhada `1K9mbFevG7Isuy5SKWA5gV1to7XtY_fYh` é do Jefferson/compartilhada com o Ricardo — **não subir vídeo pronto lá**, só se o Ricardo pedir.
