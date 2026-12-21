@@ -62,3 +62,4 @@ atualizado: 2026-12-15
   "Patrão?! (era padrão)", "A paciência acabou", "Merece!" (aplausos). Visor de câmera com REC e contador de erros, congelamento com zoom e adesivo
   navy/azul-gelo, sons de comédia e trilha de marimba originais (numpy), legenda JR, final "Por trás de todo vídeo perfeito… tem muito erro." + logo JR.
   Entregue no chat em alta (14 Mbps); não subiu no Drive (só sobe aprovado).
+- 2026-12-21 — Edições do Jefferson passam para a conversa própria **"Edição Jefferson Roque"**; scripts do vídeo de erros (`erros_vicenzo.py`, `sons_comedia.py`, transcrição) salvos no kit JR da pasta privada do Drive.
