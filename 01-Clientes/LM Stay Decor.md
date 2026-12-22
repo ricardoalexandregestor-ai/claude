@@ -110,6 +110,10 @@ atualizado: 2026-12-18
     espelho, corredor), cortes rápidos com piscadas, serifa pequena "Seu flat em outro nível" / "JOÃO PESSOA", trilha escura original, assinatura LM.
   - **Filme de lançamento (44 s, estrutura do JSON "Pearl")**: título LM STAY DECOR, boas-vindas da Lisie com tarja, orla e vista do alto,
     rooftop passando de dia para noite com título, cozinha/quarto/banheiro/textura, fala dos rendimentos e CTA, piano clássico original, assinatura LM.
+- 2026-12-22 — **Reels "Antes × Depois" (33 s)**, pasta Gravação Junho › Vd2 (roteiro "vídeo 2 mobília"): flat vazio em tom frio com etiqueta ANTES,
+  Lisie fecha a porta → porta abre no flat mobiliado (flash + drop da trilha), etiqueta DEPOIS, apoio de cozinha/espelho/quarto no
+  "decorado, projetado, pronto para rentabilizar", tela dividida "Do vazio ao pronto para render." e assinatura "Fale com a LM".
+  Falas com a marca antiga cortadas (Whisper ok). Legenda nova: frase inteira com marca-texto dourado que corre com a fala.
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
@@ -126,3 +130,4 @@ atualizado: 2026-12-18
 - 2026-12-20 — LM – Seu flat pronto (v5) — **aprovado** — chat (máxima, 30 Mbps) + Drive (prévia 720p, pasta LM).
 - 2026-12-21 — LM – Tour do Flat v3 (música v4) — chat (alta).
 - 2026-12-22 — LM – Teaser (estilo referência) e Filme de lançamento (estilo JSON) — chat (alta).
+- 2026-12-22 — LM – Antes × Depois (Vd2) — chat (alta).
