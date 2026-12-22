@@ -94,3 +94,4 @@ atualizado: 2026-11-07
   - oferta (FRASE_11): "apenas 20% de entrada" + "fala comigo", câmera virtual seguindo o AJ (reenquadramento automático), legenda atrás dele;
   - fachada noturna com as luzes + card final preto/dourado: ONE HAUS + logo AJ + "Agende sua visita · Fale comigo".
   - Entregue 1080p no chat; versão leve e capa na pasta do kit no Drive.
+- **22/12** – Gravação de dezembro organizada (76 arquivos da pasta "Organizar"). Drive: `Antonio Júnior/Gravação Dezembro 2026/` com Roteiro 1 (Importância do corretor), Roteiro 2 (Tai Park), Roteiro 3 (ORA, só locução no carro) e Roteiro 4 (erros, para a lixeira) + arquivo LEIA com o mapa de takes. Os arquivos ainda precisam ser movidos à mão (o conector não move arquivo enviado pelo app). Pendências: ORA sem imagem do empreendimento; na locução ele fala "250 mil", e o roteiro diz 240 mil.
