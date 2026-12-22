@@ -118,6 +118,10 @@ atualizado: 2026-12-18
   gerada no Magnific (grátis) e alinhada à foto real (OpenCV) → móveis surgindo um a um no mesmo ângulo, cor esquentando, texto "Mas a LM transforma."
   → emenda no vídeo real da mesma cozinha. Final: cortina deslizante antes/depois no mesmo ângulo ("imagem ilustrativa" no antes).
   Ambiente: liberado ak-data.magnific.com para enviar imagens ao Magnific.
+- 2026-12-22 — **Antes × Depois v3 (31 s)**: removido o trecho do vídeo real da cozinha onde aparecia a placa azul da marca antiga na porta;
+  pausas das falas cortadas (cortes com punch-in alternado, conferido no Whisper que nenhuma palavra foi comida); efeitos novos da lista de
+  referência: corte de lâmina (antes → transformação), quadro de impacto (cozinha pronta + drop), pilha de palavras (DECORADO / PROJETADO /
+  PRONTO PARA / RENTABILIZAR) sobre apoios com rack focus, papel rasgado antes → depois no mesmo ângulo.
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
@@ -136,3 +140,4 @@ atualizado: 2026-12-18
 - 2026-12-22 — LM – Teaser (estilo referência) e Filme de lançamento (estilo JSON) — chat (alta).
 - 2026-12-22 — LM – Antes × Depois (Vd2) — chat (alta).
 - 2026-12-22 — LM – Antes × Depois v2 (transição IA) — chat (alta).
+- 2026-12-22 — LM – Antes × Depois v3 (efeitos e sem placa) — chat (alta).
