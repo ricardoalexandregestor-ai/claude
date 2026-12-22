@@ -114,6 +114,10 @@ atualizado: 2026-12-18
   Lisie fecha a porta → porta abre no flat mobiliado (flash + drop da trilha), etiqueta DEPOIS, apoio de cozinha/espelho/quarto no
   "decorado, projetado, pronto para rentabilizar", tela dividida "Do vazio ao pronto para render." e assinatura "Fale com a LM".
   Falas com a marca antiga cortadas (Whisper ok). Legenda nova: frase inteira com marca-texto dourado que corre com a fala.
+- 2026-12-22 — **Antes × Depois v2**: trecho da porta (10–12 s) trocado por transição com IA — cozinha real do flat mobiliado → versão vazia
+  gerada no Magnific (grátis) e alinhada à foto real (OpenCV) → móveis surgindo um a um no mesmo ângulo, cor esquentando, texto "Mas a LM transforma."
+  → emenda no vídeo real da mesma cozinha. Final: cortina deslizante antes/depois no mesmo ângulo ("imagem ilustrativa" no antes).
+  Ambiente: liberado ak-data.magnific.com para enviar imagens ao Magnific.
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
@@ -131,3 +135,4 @@ atualizado: 2026-12-18
 - 2026-12-21 — LM – Tour do Flat v3 (música v4) — chat (alta).
 - 2026-12-22 — LM – Teaser (estilo referência) e Filme de lançamento (estilo JSON) — chat (alta).
 - 2026-12-22 — LM – Antes × Depois (Vd2) — chat (alta).
+- 2026-12-22 — LM – Antes × Depois v2 (transição IA) — chat (alta).
