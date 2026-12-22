@@ -130,6 +130,13 @@ atualizado: 2026-12-18
   - `02 – Erros` (14 takes para o vídeo de erros) · `03 – Lixeira` (10).
 - Originais continuam na pasta de origem (o conector não move arquivos que não criou).
 
+### 2026-12-22 — Reels "Mobília" (corretora) v1 — 43,9 s
+- Roteiro Mobília completo: abertura (2374), "imóvel bem mobiliado" (2376), "a LM cuida de tudo" (2391), fechamento (2390); pausas cortadas.
+- Filtro **RA Luxo**; apoios em câmera lenta (60→30 fps): flash do "antes" frio no "ainda não mobiliou", sala, sofá, rede, mesa posta,
+  capítulos CONFORTO / PRATICIDADE / BOM GOSTO em serifa, legenda palavra a palavra com destaque dourado, flash dourado nas viradas,
+  monograma LM e assinatura LM ("Projeto · Mobília · Decoração / Fale com a LM"). Trilha própria 112 BPM, −14 LUFS. Whisper: sem Take.
+- Aguardando aprovação (só então sobe para a pasta privada).
+
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
 - 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
@@ -149,3 +156,4 @@ atualizado: 2026-12-18
 - 2026-12-22 — LM – Antes × Depois v2 (transição IA) — chat (alta).
 - 2026-12-22 — LM – Antes × Depois v3 (efeitos e sem placa) — chat (alta).
 - 2026-12-22 — Gravação Mobília organizada (67 vídeos em pastas no Drive privado) — sem edição ainda.
+- 2026-12-22 — LM – Mobília (corretora) v1 — chat (alta).
