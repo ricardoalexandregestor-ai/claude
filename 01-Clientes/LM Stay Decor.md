@@ -103,6 +103,8 @@ atualizado: 2026-12-18
 - 2026-12-21 — **Capas de destaque do Instagram**: os 6 destaques usavam a mesma foto do perfil. Propostas 3 opções:
   A numeral editorial (creme + número do flat em serifa), B foto do ambiente com aro dourado, C ícones café & ouro por tema
   (Flats, Mobília, Reservas, Avaliações, Bastidores). Aguardando escolha.
+- 2026-12-22 — Ricardo (áudio): estilo 3 (ícones) no bege claro da opção A. Feita a mostra no print do perfil: 6 capas creme com aro e ícone
+  dourados de traço fino, sem texto dentro (Flats, Mobília, Reservas, Avaliações, Bastidores, Contato). Aguardando aprovação.
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
