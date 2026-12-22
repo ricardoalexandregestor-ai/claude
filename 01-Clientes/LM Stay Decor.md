@@ -123,6 +123,13 @@ atualizado: 2026-12-18
   referência: corte de lâmina (antes → transformação), quadro de impacto (cozinha pronta + drop), pilha de palavras (DECORADO / PROJETADO /
   PRONTO PARA / RENTABILIZAR) sobre apoios com rack focus, papel rasgado antes → depois no mesmo ângulo.
 
+### 2026-12-22 — Gravação "Mobília" organizada no Drive
+- 67 vídeos da pasta "LM Vds completos" revisados (transcrição + folha de contato). Só o roteiro **Mobília (corretora)** foi gravado; os outros 7 roteiros de dez/jan (New Wave, Beach House, Alta Garden, Apresentação, Serviços, Porque escolher a LM) ainda não têm material.
+- Cópias organizadas na pasta privada: `Claude – Privado (só Ricardo)/LM – Gravação 22-12 (organizada)`:
+  - `01 – Roteiro Mobília` → `1 – Falas` (11, melhores marcadas: abertura 2374, cena 2 2376, cena 3 2392, fechamento 2390), `2 – Antes` (17: obra, vazio, planejamento, fachada New Wave), `3 – Depois` (15: flat mobiliado).
+  - `02 – Erros` (14 takes para o vídeo de erros) · `03 – Lixeira` (10).
+- Originais continuam na pasta de origem (o conector não move arquivos que não criou).
+
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
 - 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
@@ -141,3 +148,4 @@ atualizado: 2026-12-18
 - 2026-12-22 — LM – Antes × Depois (Vd2) — chat (alta).
 - 2026-12-22 — LM – Antes × Depois v2 (transição IA) — chat (alta).
 - 2026-12-22 — LM – Antes × Depois v3 (efeitos e sem placa) — chat (alta).
+- 2026-12-22 — Gravação Mobília organizada (67 vídeos em pastas no Drive privado) — sem edição ainda.
