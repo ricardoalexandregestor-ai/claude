@@ -98,6 +98,30 @@ atualizado: 2026-12-18
 - 2026-12-20 — **"Seu flat pronto" v5 APROVADO** pelo Ricardo (áudio ok). Versão máxima (30 Mbps) entregue no chat para postagem.
 - 2026-12-21 — Limpeza do Drive a pedido do Ricardo: pasta LM (compartilhada, link com edição) ficou só com os 4 MOVs originais;
   aprovados (Gestão de Flats JP v4 e Seu flat pronto) movidos para a pasta privada "Claude – Privado (só Ricardo)"; versões não aprovadas na lixeira.
+- 2026-12-21 — **Tour do Flat v3 com a música da v4**: imagem intacta (vídeo copiado sem recompressão), trocada só a trilha de piano
+  pela pop-house do "Seu flat pronto" v4, a 120 BPM para os cortes de 2,5 s caírem na batida; −14 LUFS. Entregue no chat em alta.
+- 2026-12-21 — **Capas de destaque do Instagram**: os 6 destaques usavam a mesma foto do perfil. Propostas 3 opções:
+  A numeral editorial (creme + número do flat em serifa), B foto do ambiente com aro dourado, C ícones café & ouro por tema
+  (Flats, Mobília, Reservas, Avaliações, Bastidores). Aguardando escolha.
+- 2026-12-22 — Ricardo (áudio): estilo 3 (ícones) no bege claro da opção A. Feita a mostra no print do perfil: 6 capas creme com aro e ícone
+  dourados de traço fino, sem texto dentro (Flats, Mobília, Reservas, Avaliações, Bastidores, Contato). Aguardando aprovação.
+- 2026-12-22 — Dois Reels da pasta 13n-qZMF (rooftop + flat + Lisie), sem nenhuma menção à marca antiga (clipe com logo antiga gravada fora; Whisper ok):
+  - **Teaser (18,5 s, estilo da referência AC Media)**: closes escuros de luz/sombra/textura (aço do elevador, pérgola, pedra, cáusticas da piscina,
+    espelho, corredor), cortes rápidos com piscadas, serifa pequena "Seu flat em outro nível" / "JOÃO PESSOA", trilha escura original, assinatura LM.
+  - **Filme de lançamento (44 s, estrutura do JSON "Pearl")**: título LM STAY DECOR, boas-vindas da Lisie com tarja, orla e vista do alto,
+    rooftop passando de dia para noite com título, cozinha/quarto/banheiro/textura, fala dos rendimentos e CTA, piano clássico original, assinatura LM.
+- 2026-12-22 — **Reels "Antes × Depois" (33 s)**, pasta Gravação Junho › Vd2 (roteiro "vídeo 2 mobília"): flat vazio em tom frio com etiqueta ANTES,
+  Lisie fecha a porta → porta abre no flat mobiliado (flash + drop da trilha), etiqueta DEPOIS, apoio de cozinha/espelho/quarto no
+  "decorado, projetado, pronto para rentabilizar", tela dividida "Do vazio ao pronto para render." e assinatura "Fale com a LM".
+  Falas com a marca antiga cortadas (Whisper ok). Legenda nova: frase inteira com marca-texto dourado que corre com a fala.
+- 2026-12-22 — **Antes × Depois v2**: trecho da porta (10–12 s) trocado por transição com IA — cozinha real do flat mobiliado → versão vazia
+  gerada no Magnific (grátis) e alinhada à foto real (OpenCV) → móveis surgindo um a um no mesmo ângulo, cor esquentando, texto "Mas a LM transforma."
+  → emenda no vídeo real da mesma cozinha. Final: cortina deslizante antes/depois no mesmo ângulo ("imagem ilustrativa" no antes).
+  Ambiente: liberado ak-data.magnific.com para enviar imagens ao Magnific.
+- 2026-12-22 — **Antes × Depois v3 (31 s)**: removido o trecho do vídeo real da cozinha onde aparecia a placa azul da marca antiga na porta;
+  pausas das falas cortadas (cortes com punch-in alternado, conferido no Whisper que nenhuma palavra foi comida); efeitos novos da lista de
+  referência: corte de lâmina (antes → transformação), quadro de impacto (cozinha pronta + drop), pilha de palavras (DECORADO / PROJETADO /
+  PRONTO PARA / RENTABILIZAR) sobre apoios com rack focus, papel rasgado antes → depois no mesmo ângulo.
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
@@ -112,3 +136,8 @@ atualizado: 2026-12-18
 - 2026-12-20 — LM – Seu flat pronto v4 (46,8 s) — chat (alta) + Drive (prévia 720p, pasta LM).
 - 2026-12-20 — LM – Seu flat pronto v5 (46,8 s) — chat (alta, 14 Mbps) + Drive (prévia 720p, pasta LM).
 - 2026-12-20 — LM – Seu flat pronto (v5) — **aprovado** — chat (máxima, 30 Mbps) + Drive (prévia 720p, pasta LM).
+- 2026-12-21 — LM – Tour do Flat v3 (música v4) — chat (alta).
+- 2026-12-22 — LM – Teaser (estilo referência) e Filme de lançamento (estilo JSON) — chat (alta).
+- 2026-12-22 — LM – Antes × Depois (Vd2) — chat (alta).
+- 2026-12-22 — LM – Antes × Depois v2 (transição IA) — chat (alta).
+- 2026-12-22 — LM – Antes × Depois v3 (efeitos e sem placa) — chat (alta).
