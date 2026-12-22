@@ -105,6 +105,11 @@ atualizado: 2026-12-18
   (Flats, Mobília, Reservas, Avaliações, Bastidores). Aguardando escolha.
 - 2026-12-22 — Ricardo (áudio): estilo 3 (ícones) no bege claro da opção A. Feita a mostra no print do perfil: 6 capas creme com aro e ícone
   dourados de traço fino, sem texto dentro (Flats, Mobília, Reservas, Avaliações, Bastidores, Contato). Aguardando aprovação.
+- 2026-12-22 — Dois Reels da pasta 13n-qZMF (rooftop + flat + Lisie), sem nenhuma menção à marca antiga (clipe com logo antiga gravada fora; Whisper ok):
+  - **Teaser (18,5 s, estilo da referência AC Media)**: closes escuros de luz/sombra/textura (aço do elevador, pérgola, pedra, cáusticas da piscina,
+    espelho, corredor), cortes rápidos com piscadas, serifa pequena "Seu flat em outro nível" / "JOÃO PESSOA", trilha escura original, assinatura LM.
+  - **Filme de lançamento (44 s, estrutura do JSON "Pearl")**: título LM STAY DECOR, boas-vindas da Lisie com tarja, orla e vista do alto,
+    rooftop passando de dia para noite com título, cozinha/quarto/banheiro/textura, fala dos rendimentos e CTA, piano clássico original, assinatura LM.
 
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
@@ -120,3 +125,4 @@ atualizado: 2026-12-18
 - 2026-12-20 — LM – Seu flat pronto v5 (46,8 s) — chat (alta, 14 Mbps) + Drive (prévia 720p, pasta LM).
 - 2026-12-20 — LM – Seu flat pronto (v5) — **aprovado** — chat (máxima, 30 Mbps) + Drive (prévia 720p, pasta LM).
 - 2026-12-21 — LM – Tour do Flat v3 (música v4) — chat (alta).
+- 2026-12-22 — LM – Teaser (estilo referência) e Filme de lançamento (estilo JSON) — chat (alta).
