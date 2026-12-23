@@ -173,6 +173,13 @@ atualizado: 2026-12-18
 - **04 – Alta Garden**: +15 de cobertura do Jefferson (melhor 6527). Ainda faltam falas da sócia, flat 014 e piscina.
 - Ricardo em ação +2 · Erros +19 · Lixeira +2 (inclui Story com texto do Jefferson). Roteiros e LEIA PRIMEIRO atualizados no Drive.
 
+### 2026-12-23 — Auditoria completa do Drive (212 vídeos, 1 a 1)
+- Checksum: 212 vídeos únicos, nenhum repetido; todo bruto tem exatamente um destino. Única cópia de conteúdo (Story do Jefferson = IMG_6527) na Lixeira. As 3 cópias repetidas na raiz do Drive "LM" não puderam ser apagadas pelo conector.
+- Pasta 97 resolvida e removida: 2342 e 5120 → nova `00 – Equipe em ação`; 2349/2350 → Mobília › Antes (planejamento); 5121/5122 → New Wave › Apoio.
+- Correção: IMG_0978 é bastidor do New Wave (rede/mesa posta), não Beach House.
+- Bastidores do Ricardo por roteiro (New Wave 6 · Beach House 11 · Nossos Serviços 4); Erros por roteiro (Mobília 13 · New Wave 1 · Beach House 7 · Nossos Serviços 7); 5 "erros" sem conteúdo → Lixeira (16).
+- Nomes padronizados (pessoa, MELHOR/alt, quem filmou). Totais: 21+2+2+45+10+44+21+23+28+16 = 212. LEIA PRIMEIRO reescrito.
+
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
 - 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
