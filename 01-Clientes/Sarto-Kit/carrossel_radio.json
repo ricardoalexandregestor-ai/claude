@@ -1,0 +1,8 @@
+{"formato":"carrossel","foto":"fotos/macacao_5371.jpg","handle":"@sarto.oficial","slides":[
+{"tipo":"capa","kicker":"Rádio VHF · SMCP","titulo":"Você entende o rádio.","destaque":"O problema é responder."},
+{"tipo":"texto","kicker":"O silêncio no rádio","titulo":"Entender é passivo.<br><em>Responder</em> é treino.","corpo":"A instrução chega, você entende o protocolo… e na hora de <b>confirmar, corrigir ou pedir para repetir</b>, o silêncio aparece.<br><br>Não é falta de capacidade. É falta da frase certa, treinada."},
+{"tipo":"termo","n":"01","en":"Say again","pt":"pode repetir?","nao":"Não use “repeat” para isso","quando":"Não entendeu a mensagem? Pelo <b>SMCP</b>, você pede a repetição com <b>Say again</b>.","exemplo":"Sorry, say again, please."},
+{"tipo":"termo","n":"02","en":"Repeat","pt":"repito (para dar ênfase)","quando":"Serve para <b>reforçar uma informação crítica</b> dentro da sua própria mensagem.","exemplo":"My maximum draft is five meters. Repeat, five meters."},
+{"tipo":"termo","n":"03","en":"Stand by","pt":"aguarde","quando":"Precisa checar antes de responder? Peça para <b>aguardar</b> em vez de deixar o canal em silêncio.","exemplo":"Stand by, please. Let me check."},
+{"tipo":"termo","n":"04","en":"Mistake… Correction","pt":"erro… correção","quando":"Passou um dado errado? Avise o erro e <b>corrija na mesma transmissão</b>.","exemplo":"My speed is 14 knots. Mistake. Correction: 12 knots."},
+{"tipo":"cta","titulo":"Transforme o inglês que você entende no inglês que você usa.","corpo":"Salve este post e mande para o colega de embarque que trava no rádio. Novas turmas em 2027.","botao":"QUERO ME PREPARAR"}]}

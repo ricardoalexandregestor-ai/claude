@@ -4,8 +4,15 @@ status: ativo
 ---
 # Maria Sarto
 
-Inventário completo em produção (ver branch `claude/sarto-client-inventory-35osqu`).
-Ao receber o `INVENTARIO_SARTO.md`, mover o conteúdo pra esta nota.
+Inventário do Drive (503 arquivos em 33 pastas): [[Inventario-Drive]] · mapa dos brutos: [[Mapa-de-brutos]].
+
+## Kit de edição e posts (23/12/2026)
+- **Identidade "Carta Náutica"**: azul `#164194` + laranja `#EC6608` + areia `#EBE1BF`, Lora + Montserrat, rosa dos ventos e cortes diagonais. É diferente do AJ (dourado/navy) e do JR (navy/gelo). Guia completo: [[Estilo-Sarto]].
+- **Vídeo**: `03-Conhecimento/Edicao-Video/estilo_sarto.py` com título de série, cartão de termo EN→PT, lower-third, legenda com a palavra falada em destaque e legenda dupla EN/PT, marca d'água, capa e cartão final "Turmas 2027". Plano de exemplo: `plano-exemplo-sarto.json`.
+- **Amostra de 10 s** (enviada no chat, ainda não aprovada): quadro novo "Rádio real · Canal 77", feito com o áudio VHF real de dezembro.
+- **Posts**: `posts_sarto.py` faz carrossel 4:5, estático e story 9:16. Exemplos em `Sarto-Kit/*.json`: carrossel "Rádio" (7 slides), story de Natal e estático "Turmas 2027", todos enviados no chat.
+- **Estratégia de dezembro**: 9 posts de feed, Reels "Fim de Ano", 4 posts de LinkedIn. As turmas reabrem em 2027, então o CTA não diz "matrículas abertas".
+- **Pendentes para editar**: Repeat (ênfase), Captain × Master, Restart × Resume, Carry out, SET Roteiro 02 e Chamadas por função.
 
 ## Aulas para edição (Sarto Oficial)
 Fluxo: a Sarto manda as anotações do Gemini por e-mail → o Claude resume e monta o pedido de edição → o Ricardo repassa para o editor → a aula sobe na plataforma.

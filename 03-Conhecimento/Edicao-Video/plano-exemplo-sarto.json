@@ -1,0 +1,153 @@
+{
+ "_fonte": "Drive Sarto: Reels/Dezembro/WhatsApp Video 2026-11-21 at 14.17.52.mp4 (rádio VHF real, 464x832)",
+ "src": "bruto/dez2.mp4",
+ "ini": 6.9,
+ "fim": 14.9,
+ "zoom": 1.0,
+ "titulo": {
+  "kicker": "Rádio real · Canal 77",
+  "titulo": "Você entenderia?",
+  "s": 0.0,
+  "e": 2.4
+ },
+ "nome": {
+  "nome": "Áudio real de bordo",
+  "cargo": "Operação com helicóptero · VHF",
+  "s": 0.2,
+  "e": 2.3,
+  "y": 1150
+ },
+ "termo": [
+  {
+   "en": "Awaiting a flight",
+   "pt": "aguardando o voo (helicóptero chegando)",
+   "s": 2.5,
+   "e": 4.4
+  },
+  {
+   "en": "500 m zone",
+   "pt": "zona de segurança de 500 m da unidade",
+   "s": 4.6,
+   "e": 8.0
+  }
+ ],
+ "palavras": [
+  {
+   "w": "We",
+   "s": 0.46,
+   "e": 0.589,
+   "en": true
+  },
+  {
+   "w": "are",
+   "s": 0.619,
+   "e": 0.802,
+   "en": true
+  },
+  {
+   "w": "awaiting",
+   "s": 0.832,
+   "e": 1.28,
+   "en": true
+  },
+  {
+   "w": "a",
+   "s": 1.58,
+   "e": 1.676,
+   "en": true
+  },
+  {
+   "w": "flight",
+   "s": 1.706,
+   "e": 2.119,
+   "en": true,
+   "quebra": true
+  },
+  {
+   "w": "and",
+   "s": 2.149,
+   "e": 2.372,
+   "en": true
+  },
+  {
+   "w": "I",
+   "s": 2.402,
+   "e": 2.498,
+   "en": true
+  },
+  {
+   "w": "instruct",
+   "s": 2.528,
+   "e": 3.067,
+   "en": true
+  },
+  {
+   "w": "you",
+   "s": 3.097,
+   "e": 3.32,
+   "en": true,
+   "quebra": true
+  },
+  {
+   "w": "to",
+   "s": 3.61,
+   "e": 3.945,
+   "en": true
+  },
+  {
+   "w": "leave",
+   "s": 3.975,
+   "e": 4.674,
+   "en": true
+  },
+  {
+   "w": "our",
+   "s": 4.704,
+   "e": 5.16,
+   "en": true
+  },
+  {
+   "w": "500 m",
+   "s": 5.19,
+   "e": 5.768,
+   "en": true
+  },
+  {
+   "w": "zone,",
+   "s": 5.798,
+   "e": 6.497,
+   "en": true
+  },
+  {
+   "w": "please.",
+   "s": 6.527,
+   "e": 7.47,
+   "en": true
+  }
+ ],
+ "traducao": [
+  {
+   "s": 0.4,
+   "e": 3.0,
+   "txt": "Estamos aguardando um voo"
+  },
+  {
+   "s": 3.0,
+   "e": 4.2,
+   "txt": "e instruo você a sair"
+  },
+  {
+   "s": 4.2,
+   "e": 8.0,
+   "txt": "da nossa zona de 500 m, por favor."
+  }
+ ],
+ "marca": true,
+ "final": {
+  "dur": 2.6,
+  "kicker": "Inglês marítimo",
+  "cta": "Turmas 2027",
+  "sub": "Garanta sua vaga pelo WhatsApp da bio"
+ },
+ "max_palavras": 5
+}
