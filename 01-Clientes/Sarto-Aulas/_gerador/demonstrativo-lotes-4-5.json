@@ -1,80 +1,392 @@
 {
-  "subtitulo": "Aulas enviadas para edição · Lote 4 (completo) + Lote 5 (em andamento) · Edição das gravações do Google Meet · posição em 23/12/2026",
-  "lotes": [
+ "subtitulo": "Aulas enviadas e editadas · Lote 4 (completo) + Lote 5 (em andamento) · Edição das gravações do Google Meet · posição em 23/12/2026",
+ "lotes": [
+  {
+   "titulo": "Lote 4 · Entregue",
+   "faixa": "Fechado · e-mails de 24/11 a 17/12 · entregas de 25/11 a 17/12",
+   "kpis": [
+    [
+     15,
+     "aulas"
+    ],
+    [
+     18,
+     "gravações recebidas"
+    ],
+    [
+     23,
+     "vídeos entregues"
+    ]
+   ],
+   "turmas": [
     {
-      "titulo": "Lote 4 · Completo",
-      "faixa": "Fechado · e-mails de 24/11 a 17/12",
-      "kpis": [[15, "aulas"], [18, "gravações recebidas"], [3, "vídeos de perguntas"]],
-      "turmas": [
-        {"nome": "Turma Intermediária · Unit 01", "aulas": [
-          {"aula": "Lesson 21", "tema": "Conversação com do / does / does it e futuro com presente simples; amarração e proa (snapback zone, bitts)", "formato": "Aula base", "det": "gravada em 23/11 · 1 gravação · pedido de 24/11"},
-          {"aula": "Lesson 22", "tema": "Ferramentas e toolboard (wrenches, pliers, screwdrivers, Allen keys, socket sets, spirit level)", "formato": "Aula base", "det": "gravada em 25/11 · 1 gravação · pedido de 26/11"},
-          {"aula": "Lesson 23", "tema": "Presente contínuo: ação agora, situação temporária e plano futuro; state verbs; exemplos por departamento", "formato": "Aula base", "det": "gravada em 30/11 · 1 gravação · pedido de 01/12"},
-          {"aula": "Lesson 24", "tema": "Speaking com presente contínuo: manobra de fundeio e respostas de rádio", "formato": "Aula base", "det": "gravada em 02/12 · 1 gravação · pedido de 04/12"},
-          {"aula": "Lesson 26", "tema": "Passado simples: verbos regulares e irregulares, did e didn't", "formato": "Aula base", "det": "gravada em 10/12 · 1 gravação · pedido de 11/12"},
-          {"aula": "Lesson 27", "tema": "Passado contínuo (was / were + -ing), perguntas e negativas; horário no SMCP", "formato": "Aula base", "det": "gravada em 14/12 · 1 gravação · pedido de 15/12"},
-          {"aula": "Lesson 28", "tema": "Passado simples com did no exercício do incêndio na oficina elétrica; passado contínuo + simples", "formato": "Aula base", "det": "gravada em 16/12 · 1 gravação · pedido de 17/12"}
-        ]},
-        {"nome": "Turma Básica · Unit 01", "aulas": [
-          {"aula": "Lesson 11", "tema": "Objetos no singular e no plural (is it / is this / is that / are these)", "formato": "Aula base", "perguntas": true, "det": "gravada em 23/11 · 2 gravações → 2 vídeos · pedido de 24/11"},
-          {"aula": "Lesson 12", "tema": "Verbo to be para perguntar sobre outras pessoas a bordo (is he / is she / are you)", "formato": "Aula base", "det": "gravada em 25/11 · 1 gravação (turma da noite não foi gravada) · pedido de 26/11"},
-          {"aula": "Lesson 13", "tema": "To be: nome, função, localização, estado e nacionalidade; negativas e contrações", "formato": "Aula base", "det": "gravada em 30/11 · 1 gravação · pedido de 01/12"},
-          {"aula": "Lesson 14", "tema": "Perguntas sobre terceiros com his / her: função, localização, estado e nacionalidade", "formato": "Aula base", "det": "gravada em 02/12 · 1 gravação · pedido de 04/12"},
-          {"aula": "Lesson 15", "tema": "Conversação: função, localização (on / in / at) e estados com how", "formato": "Aula base", "det": "gravada em 07/12 · 1 gravação · pedido de 08/12"},
-          {"aula": "Lesson 16", "tema": "To be no plural, departamentos, nacionalidades e possessivos (our / your / their)", "formato": "Aula base", "perguntas": true, "det": "gravada em 09/12 · 2 gravações → 2 vídeos · pedido de 10/12"},
-          {"aula": "Lesson 17", "tema": "Speaking class: artigos com funções, plural, localização e estados", "formato": "Aula base", "perguntas": true, "det": "gravada em 14/12 · 2 gravações → 2 vídeos · pedido de 15/12"},
-          {"aula": "Lesson 18", "tema": "Revisão: funções a bordo, artigos, in / on / at, to be e possessivos", "formato": "Aula base", "det": "gravada em 16/12 · 1 gravação · pedido de 17/12"}
-        ]}
-      ]
+     "nome": "Turma Intermediária · Unit 01",
+     "aulas": [
+      {
+       "aula": "Lesson 21",
+       "tema": "Conversação com do / does / does it e futuro com presente simples; amarração e proa (snapback zone, bitts)",
+       "formato": "Aula base",
+       "det": "1 gravação → 1 vídeo · 37:25 · entregue em 25/11",
+       "perguntas": false
+      },
+      {
+       "aula": "Lesson 22",
+       "tema": "Ferramentas e toolboard (wrenches, pliers, screwdrivers, Allen keys, socket sets, spirit level)",
+       "formato": "Aula base",
+       "det": "1 gravação → 2 vídeos · 44:25 + 7:15 · entregue em 27/11",
+       "perguntas": true
+      },
+      {
+       "aula": "Lesson 23",
+       "tema": "Presente contínuo: ação agora, situação temporária e plano futuro; state verbs; exemplos por departamento",
+       "formato": "Aula base",
+       "det": "1 gravação → 1 vídeo · 25:54 · entregue em 02/12",
+       "perguntas": false
+      },
+      {
+       "aula": "Lesson 24",
+       "tema": "Speaking com presente contínuo: manobra de fundeio e respostas de rádio",
+       "formato": "Aula base",
+       "det": "1 gravação → 1 vídeo · 36:19 · entregue em 04/12",
+       "perguntas": false
+      },
+      {
+       "aula": "Lesson 26",
+       "tema": "Passado simples: verbos regulares e irregulares, did e didn't",
+       "formato": "Aula base",
+       "det": "1 gravação → 2 vídeos · 44:03 + 7:41 · entregue em 11/12 (perguntas em 18/12)",
+       "perguntas": true
+      },
+      {
+       "aula": "Lesson 27",
+       "tema": "Passado contínuo (was / were + -ing), perguntas e negativas; horário no SMCP",
+       "formato": "Aula base",
+       "det": "1 gravação → 1 vídeo · 34:34 · entregue em 15/12",
+       "perguntas": false
+      },
+      {
+       "aula": "Lesson 28",
+       "tema": "Passado simples com did no exercício do incêndio na oficina elétrica; passado contínuo + simples",
+       "formato": "Aula base",
+       "det": "1 gravação → 2 vídeos · 14:51 + 3:03 · entregue em 17/12",
+       "perguntas": true
+      }
+     ]
     },
     {
-      "titulo": "Lote 5 · Em andamento",
-      "faixa": "Em aberto · desde 17/12 · até 23/12",
-      "kpis": [[3, "aulas"], [3, "gravações recebidas"], [12, "aulas restantes no lote"]],
-      "turmas": [
-        {"nome": "Turma Intermediária · Unit 01", "aulas": [
-          {"aula": "Lesson 25", "tema": "Verbo to be no passado (was / were), negativas, perguntas, If I were, função e estados no passado", "formato": "Aula base", "det": "regravada pela Sarto em 17/12 (a gravação de 07/12 falhou) · 1 gravação · pedido de 18/12"},
-          {"aula": "Lesson 29", "tema": "Correção dos exercícios de passado contínuo + passado simples (incêndio no painel elétrico, AB na popa)", "formato": "Aula base", "det": "gravada em 21/12 · 1 gravação · pedido de 23/12 · só a parte do passado; a parte do futuro será regravada pela Sarto"},
-          {"aula": "Lesson 30", "tema": "Última aula: revisão do futuro (will / going to / presente simples) e conversação geral do curso", "formato": "Aula base", "det": "gravada em 22/12 · 1 gravação · pedido de 23/12"}
-        ]}
-      ],
-      "notas": ["A Turma Básica está em recesso até 19/01. A Turma Intermediária encerrou o curso na Lesson 30."]
+     "nome": "Turma Básica · Unit 01",
+     "aulas": [
+      {
+       "aula": "Lesson 11",
+       "tema": "Objetos no singular e no plural (is it / is this / is that / are these)",
+       "formato": "Aula base",
+       "perguntas": true,
+       "det": "2 gravações → 2 vídeos · 39:46 + 7:00 · entregue em 25/11"
+      },
+      {
+       "aula": "Lesson 12",
+       "tema": "Verbo to be para perguntar sobre outras pessoas a bordo (is he / is she / are you)",
+       "formato": "Aula base",
+       "det": "1 gravação (a turma da noite não foi gravada) → 2 vídeos · 42:56 + 7:57 · entregue em 27/11",
+       "perguntas": true
+      },
+      {
+       "aula": "Lesson 13",
+       "tema": "To be: nome, função, localização, estado e nacionalidade; negativas e contrações",
+       "formato": "Aula base",
+       "det": "1 gravação → 1 vídeo · 36:45 · entregue em 02/12",
+       "perguntas": false
+      },
+      {
+       "aula": "Lesson 14",
+       "tema": "Perguntas sobre terceiros com his / her: função, localização, estado e nacionalidade",
+       "formato": "Aula base",
+       "det": "1 gravação → 1 vídeo · 18:15 · entregue em 04/12",
+       "perguntas": false
+      },
+      {
+       "aula": "Lesson 15",
+       "tema": "Conversação: função, localização (on / in / at) e estados com how",
+       "formato": "Aula base",
+       "det": "1 gravação → 1 vídeo · 40:08 · entregue em 08/12",
+       "perguntas": false
+      },
+      {
+       "aula": "Lesson 16",
+       "tema": "To be no plural, departamentos, nacionalidades e possessivos (our / your / their)",
+       "formato": "Aula base",
+       "perguntas": true,
+       "det": "2 gravações → 2 vídeos · 41:13 + 2:58 · entregue em 10/12"
+      },
+      {
+       "aula": "Lesson 17",
+       "tema": "Speaking class: artigos com funções, plural, localização e estados",
+       "formato": "Aula base",
+       "perguntas": true,
+       "det": "2 gravações → 2 vídeos · 37:51 + 2:38 · entregue em 15/12"
+      },
+      {
+       "aula": "Lesson 18",
+       "tema": "Revisão: funções a bordo, artigos, in / on / at, to be e possessivos",
+       "formato": "Aula base",
+       "det": "1 gravação → 2 vídeos · 41:04 + 4:10 · entregue em 17/12",
+       "perguntas": true
+      }
+     ]
     }
-  ],
-  "resumo": {
-    "cab": ["", "LOTE 4", "LOTE 5", "TOTAL"],
-    "linhas": [
-      ["Aulas", "15", "3", "18"],
-      ["Gravações recebidas", "18", "3", "21"],
-      ["Vídeos de perguntas", "3", "—", "3"],
-      ["Situação", "Completo (15 de 15)", "Em andamento (3 de 15)", "—"]
-    ],
-    "notas": ["Contagem por aula: a segunda gravação da mesma aula vira o vídeo de \"Perguntas dos alunos\" e não conta como aula separada.",
-              "Padrão de edição: cortes de conversas fora do conteúdo (emprego, empresas, assuntos internos), de falhas técnicas e de silêncios longos; palavrões silenciados; e, quando há duas gravações, vídeo separado com as melhores perguntas."]
+   ]
   },
-  "conferencia": {
-    "faixa": "Um e-mail de anotações do Google Meet por gravação · contagem por aula",
-    "linhas": [
-      ["4","1","24/11","Intermediária","Lesson 21","1"],
-      ["4","2","24/11","Básica","Lesson 11","2"],
-      ["4","3","26/11","Intermediária","Lesson 22","1"],
-      ["4","4","26/11","Básica","Lesson 12","1"],
-      ["4","5","01/12","Básica","Lesson 13","1"],
-      ["4","6","01/12","Intermediária","Lesson 23","1"],
-      ["4","7","04/12","Básica","Lesson 14","1"],
-      ["4","8","04/12","Intermediária","Lesson 24","1"],
-      ["4","9","08/12","Básica","Lesson 15","1"],
-      ["4","10","09 e 10/12","Básica","Lesson 16","2"],
-      ["4","11","11/12","Intermediária","Lesson 26","1"],
-      ["4","12","15/12","Básica","Lesson 17","2"],
-      ["4","13","15/12","Intermediária","Lesson 27","1"],
-      ["4","14","16/12","Básica","Lesson 18","1"],
-      ["4","15","17/12","Intermediária","Lesson 28","1"],
-      ["5","1","17/12","Intermediária","Lesson 25 · regravada (e-mail de 08/12 veio sem gravação)","1"],
-      ["5","2","22/12","Intermediária","Lesson 29 · + áudio da Sarto (só a parte do passado)","1"],
-      ["5","3","23/12","Intermediária","Lesson 30 · última aula","1"],
-      ["","","","","Total: 18 aulas","21"]
+  {
+   "titulo": "Lote 5 · Em andamento",
+   "faixa": "Em aberto · e-mails de 17/12 a 23/12 · entregas de 18/12 a 23/12",
+   "kpis": [
+    [
+     3,
+     "aulas"
     ],
-    "notas": ["Aulas com mais de uma gravação contam como uma aula só. Busca usada: e-mails de sartooficial@gmail.com de 24/11 a 23/12/2026."]
+    [
+     3,
+     "gravações recebidas"
+    ],
+    [
+     5,
+     "vídeos entregues"
+    ],
+    [
+     12,
+     "aulas restantes no lote"
+    ]
+   ],
+   "turmas": [
+    {
+     "nome": "Turma Intermediária · Unit 01",
+     "aulas": [
+      {
+       "aula": "Lesson 25",
+       "tema": "Verbo to be no passado (was / were), negativas, perguntas, If I were, função e estados no passado",
+       "formato": "Aula base",
+       "det": "regravada pela Sarto em 17/12 (a gravação de 07/12 falhou) · 1 gravação → 1 vídeo · 8:25 · entregue em 18/12",
+       "perguntas": false
+      },
+      {
+       "aula": "Lesson 29",
+       "tema": "Correção dos exercícios de passado contínuo + passado simples (incêndio no painel elétrico, AB na popa)",
+       "formato": "Aula base",
+       "det": "1 gravação → 2 vídeos · 33:10 + 3:00 · entregue em 23/12 · só a parte do passado; a parte do futuro será regravada pela Sarto",
+       "perguntas": true
+      },
+      {
+       "aula": "Lesson 30",
+       "tema": "Última aula: revisão do futuro (will / going to / presente simples) e conversação geral do curso",
+       "formato": "Aula base",
+       "det": "1 gravação → 2 vídeos · 1:26:01 + 7:15 · entregue em 23/12",
+       "perguntas": true
+      }
+     ]
+    }
+   ],
+   "notas": [
+    "A Turma Básica está em recesso até 19/01. A Turma Intermediária encerrou o curso na Lesson 30."
+   ]
   }
+ ],
+ "resumo": {
+  "cab": [
+   "",
+   "LOTE 4",
+   "LOTE 5",
+   "TOTAL"
+  ],
+  "linhas": [
+   [
+    "Aulas",
+    "15",
+    "3",
+    "18"
+   ],
+   [
+    "Gravações recebidas",
+    "18",
+    "3",
+    "21"
+   ],
+   [
+    "Vídeos entregues",
+    "23",
+    "5",
+    "28"
+   ],
+   [
+    "Situação",
+    "Entregue (15 de 15)",
+    "Entregue até 23/12 (3 de 15)",
+    "—"
+   ]
+  ],
+  "notas": [
+   "Contagem por aula: o vídeo de \"Perguntas dos alunos\" sai da mesma aula e não conta como aula separada. Vídeos entregues = 18 aulas base + 10 vídeos de perguntas.",
+   "Padrão de edição: cortes de conversas fora do conteúdo (emprego, empresas, assuntos internos), de falhas técnicas e de silêncios longos; palavrões silenciados; e, quando há duas gravações, vídeo separado com as melhores perguntas."
+  ]
+ },
+ "conferencia": {
+  "faixa": "Um e-mail de anotações do Google Meet por gravação · contagem por aula",
+  "linhas": [
+   [
+    "4",
+    "1",
+    "24/11",
+    "Intermediária",
+    "Lesson 21",
+    "1"
+   ],
+   [
+    "4",
+    "2",
+    "24/11",
+    "Básica",
+    "Lesson 11",
+    "2"
+   ],
+   [
+    "4",
+    "3",
+    "26/11",
+    "Intermediária",
+    "Lesson 22",
+    "1"
+   ],
+   [
+    "4",
+    "4",
+    "25 e 26/11",
+    "Básica",
+    "Lesson 12",
+    "1"
+   ],
+   [
+    "4",
+    "5",
+    "30/11",
+    "Básica",
+    "Lesson 13",
+    "1"
+   ],
+   [
+    "4",
+    "6",
+    "01/12",
+    "Intermediária",
+    "Lesson 23",
+    "1"
+   ],
+   [
+    "4",
+    "7",
+    "03/12",
+    "Básica",
+    "Lesson 14",
+    "1"
+   ],
+   [
+    "4",
+    "8",
+    "03/12",
+    "Intermediária",
+    "Lesson 24",
+    "1"
+   ],
+   [
+    "4",
+    "9",
+    "08/12",
+    "Básica",
+    "Lesson 15",
+    "1"
+   ],
+   [
+    "4",
+    "10",
+    "09 e 10/12",
+    "Básica",
+    "Lesson 16",
+    "2"
+   ],
+   [
+    "4",
+    "11",
+    "11/12",
+    "Intermediária",
+    "Lesson 26",
+    "1"
+   ],
+   [
+    "4",
+    "12",
+    "14 e 15/12",
+    "Básica",
+    "Lesson 17",
+    "2"
+   ],
+   [
+    "4",
+    "13",
+    "15/12",
+    "Intermediária",
+    "Lesson 27",
+    "1"
+   ],
+   [
+    "4",
+    "14",
+    "16/12",
+    "Básica",
+    "Lesson 18",
+    "1"
+   ],
+   [
+    "4",
+    "15",
+    "17/12",
+    "Intermediária",
+    "Lesson 28",
+    "1"
+   ],
+   [
+    "5",
+    "1",
+    "17/12",
+    "Intermediária",
+    "Lesson 25 · regravada (e-mail de 08/12 veio sem gravação)",
+    "1"
+   ],
+   [
+    "5",
+    "2",
+    "22/12",
+    "Intermediária",
+    "Lesson 29 · + áudio da Sarto (só a parte do passado)",
+    "1"
+   ],
+   [
+    "5",
+    "3",
+    "23/12",
+    "Intermediária",
+    "Lesson 30 · última aula",
+    "1"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "Total: 18 aulas",
+    "21"
+   ]
+  ],
+  "notas": [
+   "Aulas com mais de uma gravação contam como uma aula só. Básica L12: a Sarto mandou o e-mail da turma da noite, mas avisou que não foi gravada (1 gravação). Intermediária L25: o e-mail de 07/12 veio sem gravação; conta a regravação de 17/12.",
+   "Busca usada: e-mails de sartooficial@gmail.com de 20/11 a 23/12/2026 (23 e-mails). Não houve e-mail entre 20/11 e 23/11."
+  ]
+ }
 }
