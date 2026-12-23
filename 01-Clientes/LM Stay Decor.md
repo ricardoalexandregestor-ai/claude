@@ -146,6 +146,14 @@ atualizado: 2026-12-18
   - `03 – Alta Garden`: cobertura, letreiro e mar ao entardecer (6). Falas, flat 014 e piscina não vieram.
   - `04 – Erros` (1) · `05 – Lixeira` (8).
 
+### 2026-12-23 — Drive da LM unificado por roteiro (120 vídeos)
+- Pasta central: `Claude – Privado (só Ricardo)/LM – Gravações organizadas (por roteiro)` com o doc "LEIA PRIMEIRO" (o que temos e o que falta).
+  `00 – Ricardo em ação` (2) · `01 – Mobília (corretora)` completo · `02 – New Wave` completo · `03 – Beach House` incompleto ·
+  `04 – Alta Garden` incompleto · `05 Apresentação`, `06 Mobília vazio→mobiliado`, `07 Nossos Serviços`, `08 Porque escolher a LM` não gravados ·
+  `98 – Erros` (15) · `99 – Lixeira` (16). Roteiro (Google Doc com checklist) dentro de cada pasta.
+- Brutos originais: `LM – Brutos recebidos (originais, não editar)` (contém a pasta "Lucas", que tem link aberto + editor marketing.trindg3).
+- Faltam: falas principais do Beach House (no gimbal do cinegrafista), falas/flat 014/piscina do Alta Garden, e os 4 roteiros não gravados.
+
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
 - 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
