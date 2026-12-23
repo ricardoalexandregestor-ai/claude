@@ -137,6 +137,15 @@ atualizado: 2026-12-18
   monograma LM e assinatura LM ("Projeto · Mobília · Decoração / Fale com a LM"). Trilha própria 112 BPM, −14 LUFS. Whisper: sem Take.
 - Aguardando aprovação (só então sobe para a pasta privada).
 
+### 2026-12-23 — Gravação do Lucas organizada no Drive (53 vídeos)
+- Pasta de origem "Lucas" (vídeos do cinegrafista) revisada com transcrição + folha de contato.
+- Cópias renomeadas em `Claude – Privado (só Ricardo)/LM – Gravação Lucas 22-12 (organizada)`, com o **roteiro (Google Doc) dentro de cada pasta**:
+  - `01 – New Wave (Jefferson)`: roteiro completo (5 cenas). Falas (7, melhores marcadas), apoio (1), bastidores (3).
+  - `02 – Beach House`: imagens do flat (6), áreas comuns – hall, Café & Bistrô, biblioteca (7), bastidores das falas (14).
+    Os takes principais das falas estão no celular/gimbal do cinegrafista e **não vieram** nesta pasta.
+  - `03 – Alta Garden`: cobertura, letreiro e mar ao entardecer (6). Falas, flat 014 e piscina não vieram.
+  - `04 – Erros` (1) · `05 – Lixeira` (8).
+
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
 - 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
@@ -157,3 +166,4 @@ atualizado: 2026-12-18
 - 2026-12-22 — LM – Antes × Depois v3 (efeitos e sem placa) — chat (alta).
 - 2026-12-22 — Gravação Mobília organizada (67 vídeos em pastas no Drive privado) — sem edição ainda.
 - 2026-12-22 — LM – Mobília (corretora) v1 — chat (alta).
+- 2026-12-23 — Gravação do Lucas organizada (New Wave / Beach House / Alta Garden) — sem edição ainda.
