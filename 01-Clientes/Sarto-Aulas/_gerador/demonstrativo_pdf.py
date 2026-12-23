@@ -66,7 +66,7 @@ def main(dados, capa, saida):
     for n in r.get("notas", []): s += [Spacer(1, 3), Paragraph(n, PEQ)]
     c = d["conferencia"]
     rows = [[Paragraph(x, TXT) for x in l] for l in c["linhas"]]
-    s += [Spacer(1, 10), Paragraph("Conferência com os e-mails da Sarto", H2), Paragraph(c["faixa"].upper(), CAP), Spacer(1, 4),
+    s += [Spacer(1, 10), Paragraph(c.get("titulo", "Conferência com os e-mails da Sarto"), H2), Paragraph(c["faixa"].upper(), CAP), Spacer(1, 4),
           tabela(rows, ["LOTE", "#", "E-MAIL", "TURMA", "AULA", "GRAVAÇÕES"], [W * .08, W * .06, W * .14, W * .17, W * .43, W * .12],
                  [("FONTNAME", (0, -1), (-1, -1), "Helvetica-Bold")])]
     for n in c.get("notas", []): s += [Spacer(1, 3), Paragraph(n, PEQ)]

@@ -49,3 +49,4 @@ Gerador de PDF: `_gerador/pedido_pdf.py` + um JSON por solicitação.
 - Relatório do editor: 18 aulas, 21 gravações, 28 vídeos (18 base + 10 perguntas). Bate. Ajuste: ele pôs as 18 no "Lote 4"; o certo é Lote 4 = 15 (entregas 25/11 a 17/12) e Lote 5 = 3 (18/12 a 23/12).
 - Demonstrativo Lotes 4-5 corrigido com as datas reais dos e-mails e os vídeos entregues pelo editor.
 - Continuidade com o demonstrativo anterior (Lotes 1-3, 23 aulas, pago): último e-mail 19/11, próximo 24/11. Sem buraco. Básica L08 e L09 nunca vieram por e-mail.
+- **Decisão 23/12 (Ricardo):** sem divisão em Lote 5. Lote 4 = 18 aulas (Interm L21–L30 + Básica L11–L18), 21 gravações, 28 vídeos. PDF para a Sarto: `Demonstrativo-aulas-Lote-4.pdf`.
