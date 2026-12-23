@@ -154,6 +154,18 @@ atualizado: 2026-12-18
 - Brutos originais: `LM – Brutos recebidos (originais, não editar)` (contém a pasta "Lucas", que tem link aberto + editor marketing.trindg3).
 - Faltam: falas principais do Beach House (no gimbal do cinegrafista), falas/flat 014/piscina do Alta Garden, e os 4 roteiros não gravados.
 
+### 2026-12-23 — Equipe identificada, Drive redistribuído e 6 vídeos editados
+- **Quem é quem nas gravações**: Marcelle (loira, corretora da Mobília), Lisie (óculos), Jefferson (New Wave/Beach House),
+  Ricardo (careca, camisa creme, calça preta, dirigindo/filmando), Lucas (camisa verde, primo do Ricardo, cinegrafista).
+- Conferência: pasta do Ricardo (iPhone 16 Pro Max, manhã de 22/12) × pasta do Lucas (iPhone 14, tarde) = **nenhum vídeo repetido**.
+  Os takes principais do Beach House/Alta Garden foram gravados no gimbal do Ricardo e ainda vão subir.
+- Drive (`LM – Gravações organizadas (por roteiro)`): `00 – Ricardo em ação` (19), `00 – Lucas em ação` (2), `06 – Mobília vazio→mobiliado`
+  marcado PRONTO (Antes × Depois), `97 – Para revisar` (6 vídeos + dúvida do prédio do Beach House), nomes das pessoas nos arquivos.
+- **Vídeos editados (entregues só no chat)**: Erros de gravação (LM, 61,6 s), Bastidores Ricardo em ação (logo RA, 37,4 s),
+  New Wave com Jefferson (LM, 69 s), Bastidores Lucas (logo RA, 38,4 s), Beach House teaser (LM, 32 s), Alta Garden teaser (LM, 22,8 s),
+  Mobília v2 (legenda com espaçamento corrigido). Motor de edição único (`motor.py`) com filtro RA Luxo, HDR→SDR, assinatura LM ou RA.
+- Logo RA usada nos bastidores: "LOGO RA.jpeg" do Drive (Ricardo Alexandre · Estrategista Digital), recortada em dourado.
+
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
 - 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
@@ -175,3 +187,4 @@ atualizado: 2026-12-18
 - 2026-12-22 — Gravação Mobília organizada (67 vídeos em pastas no Drive privado) — sem edição ainda.
 - 2026-12-22 — LM – Mobília (corretora) v1 — chat (alta).
 - 2026-12-23 — Gravação do Lucas organizada (New Wave / Beach House / Alta Garden) — sem edição ainda.
+- 2026-12-23 — Erros de gravação · Bastidores Ricardo (RA) · New Wave · Bastidores Lucas (RA) · Beach House teaser · Alta Garden teaser · Mobília v2 — chat (alta).
