@@ -1,0 +1,43 @@
+{
+  "data": "23/12/2026",
+  "subtitulo": "2 e-mails + 1 áudio da Sarto - 2 aulas (Intermediária L29 e L30, última aula do curso)",
+  "tabela_ultima_coluna": "Atenção",
+  "tabela": [
+    ["1", "Turma Intermediária - Lesson 29", "AULA BASE", "21/12 18:57", "só até ~01:01:30"],
+    ["2", "Turma Intermediária - Lesson 30", "AULA BASE", "22/12", "sem minutagem"]
+  ],
+  "aulas": [
+    {
+      "titulo": "Turma Intermediária - Lesson 29",
+      "formato": "base",
+      "fid": "1_YzYQwN_rXD9pk6EAe1toUs78Jwdnbcg",
+      "meta": "Gravação de 21/12, cerca de 84 min. <b>Editar só a primeira parte (correção dos exercícios de passado).</b> A parte do futuro NÃO entra.",
+      "pedido": "Áudio de 22/12: \"Não faz ela não, porque o slide tem um erro muito grotesco [...] o conceito do uso do futuro tá errado. Edita só a parte de correção do exercício do passado. Pode editar até aí, porque quase 50 minutos é só eu continuando uma correção. A parte do futuro não [...] essa parte do futuro eu vou regravar hoje, vou fazer uma revisão rápida, e aí eu te mando.\"",
+      "conteudo": "<b>Conteúdo da parte que fica:</b> correção dos exercícios de passado contínuo + passado simples (incêndio no painel elétrico da oficina), perguntas com auxiliar e pronome interrogativo, negativa <i>nobody was working</i>, sujeito obrigatório em inglês (<i>it</i>), <i>thicker smoke</i>, exercício de localização quando o alarme tocou, AB que escorregou na popa e <i>I reported the accident by radio and they were securing the area</i>.",
+      "itens": [
+        ["cortar", "00:00 a ~00:01:20: espera dos alunos. Começar em \"Vamos começar então corrigindo o exercício da aula anterior\""],
+        ["cortar", "~00:12:20 a ~00:16:30: falha de áudio da Sarto (\"Vixe, eu não tô escutando vocês\", sai e volta). Voltar em \"Agora sim, eu tô com uma internet boa\""],
+        ["cortar", "~00:16:50 a ~00:17:35: Elsio pergunta do rapaz que estagia na Internacional (assunto pessoal/carreira)"],
+        ["cortar", "~00:23:00 a ~00:24:40: mensagem de golpe no WhatsApp (voo da Latam). Voltar quando o exercício continua"],
+        ["cortar", "~01:01:30 até o fim (01:24): a partir de \"Ai, anotem aí. Quando vocês terminarem, a gente vai pra segunda parte\": combinação da última aula e TODA a parte do futuro (slide com erro, a Sarto vai regravar)"],
+        ["manter", "todo o resto até ~01:01:30"]
+      ]
+    },
+    {
+      "titulo": "Turma Intermediária - Lesson 30 (última aula)",
+      "formato": "base",
+      "fid": "1oMQvILV_gB0vRjyxFS_2P4Ul233arhT4",
+      "meta": "Gravação de 22/12. Aula final de revisão e conversação. <b>As anotações e a transcrição do Gemini não estão compartilhadas comigo</b>, então não tenho minutagem: os cortes abaixo são pelo assunto.",
+      "pedido": "(sem instrução no e-mail)",
+      "conteudo": "<b>Conteúdo:</b> revisão do futuro (<i>will</i> = decisão na hora, <i>going to</i> = planejado, presente simples = horários), exercícios de conversação com cabos de amarração, <i>to be</i> no passado, presente simples e contínuo, passado contínuo, vocabulário de segurança (<i>absorbent pad, drip tray, scupper plugs, boom, don</i> × <i>wear</i>), portas estanques, peação de carga e checagens antes da partida.",
+      "itens": [
+        ["cortar", "início: conversa do Rafaell sobre documentos para a MS Crew / embarque. Começar quando a Sarto entra na revisão do futuro"],
+        ["cortar", "final: prova online em 4 de janeiro, prazo de 15 dias, certificados, acesso à plataforma por 6 meses, vídeo do filipino no Instagram, troca de contatos e despedida"],
+        ["cortar", "qualquer conversa sobre emprego, empresa ou vaga no meio da aula"],
+        ["manter", "toda a revisão e os exercícios"]
+      ]
+    }
+  ],
+  "avisos": ["L29: a Sarto vai regravar sozinha a parte do futuro e mandar depois. Quando chegar, entra no lugar da parte cortada (não é aula nova)."],
+  "controle": "<b>CONTROLE DESTA SOLICITAÇÃO: 2 aulas para editar</b>: Intermediária Lesson 29 (só a parte do passado) e Intermediária Lesson 30.<br/>Nomes sugeridos: INT-L29 - AULA BASE.mp4 / INT-L30 - AULA BASE.mp4"
+}

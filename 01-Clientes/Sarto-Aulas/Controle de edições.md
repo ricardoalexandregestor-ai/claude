@@ -35,7 +35,11 @@ Regra: a cobrança é por aula (R$ 100; lote de 15 = R$ 1.500). O vídeo de perg
 | # | E-mail | Turma | Aula | Observação |
 |---|---|---|---|---|
 | 1 | 17/12 | Intermediária | Lesson 25 | regravada pela Sarto sozinha, ~10 min, só aparar o final |
+| 2 | 22/12 | Intermediária | Lesson 29 | só a parte do passado (áudio da Sarto); a parte do futuro ela vai regravar e entra na mesma aula |
+| 3 | 23/12 | Intermediária | Lesson 30 | última aula do curso; ata não compartilhada, cortes por assunto |
 
-**Lote 5 até 18/12: 1 de 15 aulas.**
+**Lote 5 até 23/12: 3 de 15 aulas.** Básica em recesso até 19/01; Intermediária encerrou na L30.
+
+Demonstrativo dos Lotes 4 e 5 (sem valores): `Demonstrativo-aulas-Lotes-4-5.pdf` (gerador `_gerador/demonstrativo_pdf.py`).
 
 Gerador de PDF: `_gerador/pedido_pdf.py` + um JSON por solicitação.
