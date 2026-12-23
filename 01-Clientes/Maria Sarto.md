@@ -62,3 +62,6 @@ Seis perguntas viram um **score de 0 a 100**, calculado sozinho pelo banco:
    "LeadQualificado" (score ≥ 60) e "Purchase" (matrícula) pela Conversions API com o `ctwa_clid`.
    Aí a campanha passa a buscar quem matricula.
 6. Teste de 14 dias quando voltar a anunciar: comparar % de leads quentes e matrículas por campanha.
+
+## Vídeos (edição Claude)
+- **23/12 — Reels "Uma ordem de leme" (Costa Concordia + ciclo SMCP) v1**: 1m18s, 1080p, no estilo Carta Náutica. Versão autoexplicativa, sem depender do trecho da Netflix nem de gravação da Maria. 15 cenas geradas com IA (Magnific, plano grátis) e 1 foto real do casco (Wikimedia Commons, CC BY-SA, com crédito). Narração e falas em inglês com voz neural (Kokoro). Trilha sintetizada, sem direitos autorais. Fatos: 13/01/2012, Giglio, 4.229 a bordo, 32 mortos. Reconstrução de Pisa: leme para boreste em vez de bombordo, ~20 s antes do impacto. Lição: ordem → repetição → confirmação, e Port/Starboard/Midships/Steady. Aguardando aprovação.
