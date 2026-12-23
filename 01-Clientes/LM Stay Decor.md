@@ -166,6 +166,13 @@ atualizado: 2026-12-18
   Mobília v2 (legenda com espaçamento corrigido). Motor de edição único (`motor.py`) com filtro RA Luxo, HDR→SDR, assinatura LM ou RA.
 - Logo RA usada nos bastidores: "LOGO RA.jpeg" do Drive (Ricardo Alexandre · Estrategista Digital), recortada em dourado.
 
+### 2026-12-23 — Drive "LM" (Lisie + Jefferson) organizado — 92 vídeos
+- Fontes: subpasta da Lisie (76 vídeos, iPhone 17 Pro Max, 22/12 14h14–16h48) e do Jefferson (16, cobertura Alta Garden 17h). A raiz do Drive "LM" tinha 3 cópias repetidas de 49 vídeos da Lisie (ignoradas). Checksum: 0 repetidos contra os 120 anteriores (total 212 únicos).
+- **03 – Beach House**: falas completas (Marcelle gancho 0984 · Lisie "Estamos no Beach House" 1008/1012 · Lisie flat até 4 pessoas 0995 · Jefferson gestão LM 0985 + CTA 0991/0993) + 6 imagens do flat + 5 de áreas comuns. Falta só a piscina.
+- **07 – Nossos Serviços**: gravado. Lisie abertura 1023 · GERIMOS 1030 · ADMINISTRAMOS 1025/1050 · MOBILIAMOS 1036 · DECORAMOS 1032 · Marcelle "Somos a LM" 1039 · Jefferson fechamento 1052. **Falta LOCAMOS.**
+- **04 – Alta Garden**: +15 de cobertura do Jefferson (melhor 6527). Ainda faltam falas da sócia, flat 014 e piscina.
+- Ricardo em ação +2 · Erros +19 · Lixeira +2 (inclui Story com texto do Jefferson). Roteiros e LEIA PRIMEIRO atualizados no Drive.
+
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
 - 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
@@ -189,3 +196,4 @@ atualizado: 2026-12-18
 - 2026-12-23 — Gravação do Lucas organizada (New Wave / Beach House / Alta Garden) — sem edição ainda.
 - 2026-12-23 — Erros de gravação · Bastidores Ricardo (RA) · New Wave · Bastidores Lucas (RA) · Beach House teaser · Alta Garden teaser · Mobília v2 — chat (alta).
 - 2026-12-23 — Capas de Reels "Projeto em obra" V1 editorial creme / V2 obra × entrega / V3 arco dourado (2160×3840, fotos reais dos flats) — chat.
+- 2026-12-23 — Drive "LM" (Lisie + Jefferson, 92 vídeos) organizado: Beach House e Nossos Serviços com falas — sem edição ainda.
