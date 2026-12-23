@@ -12,6 +12,7 @@ Inventário do Drive (503 arquivos em 33 pastas): [[Inventario-Drive]] · mapa d
 - **Amostra de 10 s** (enviada no chat, ainda não aprovada): quadro novo "Rádio real · Canal 77", feito com o áudio VHF real de dezembro.
 - **Posts**: `posts_sarto.py` faz carrossel 4:5, estático e story 9:16. Exemplos em `Sarto-Kit/*.json`: carrossel "Rádio" (7 slides), story de Natal e estático "Turmas 2027", todos enviados no chat.
 - **Estratégia de dezembro**: 9 posts de feed, Reels "Fim de Ano", 4 posts de LinkedIn. As turmas reabrem em 2027, então o CTA não diz "matrículas abertas".
+- **Reels Costa Concordia (ordem de leme)**: roteiro em [[Roteiro-Concordia-ordem-de-leme]]; aguarda o trecho gravado da Netflix e a gravação da Maria.
 - **Pendentes para editar**: Repeat (ênfase), Captain × Master, Restart × Resume, Carry out, SET Roteiro 02 e Chamadas por função.
 
 ## Aulas para edição (Sarto Oficial)
