@@ -188,3 +188,4 @@ atualizado: 2026-12-18
 - 2026-12-22 — LM – Mobília (corretora) v1 — chat (alta).
 - 2026-12-23 — Gravação do Lucas organizada (New Wave / Beach House / Alta Garden) — sem edição ainda.
 - 2026-12-23 — Erros de gravação · Bastidores Ricardo (RA) · New Wave · Bastidores Lucas (RA) · Beach House teaser · Alta Garden teaser · Mobília v2 — chat (alta).
+- 2026-12-23 — Capas de Reels "Projeto em obra" V1 editorial creme / V2 obra × entrega / V3 arco dourado (2160×3840, fotos reais dos flats) — chat.
