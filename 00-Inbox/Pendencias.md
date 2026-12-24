@@ -34,7 +34,8 @@
 ## 🔴 Só você pode (guia: [[05-Reconectar-Meta-e-Conectores]])
 - [ ] **Tornar o repositório `claude` privado** — hoje é público (IDs e gastos de contas, dados de cliente).
 - [x] **Pipeboard reconectado** (09/11): 20 contas lidas.
-- [ ] **Reconectar** "FACEBOOK META ADS" e vidIQ em claude.ai → Conectores (ou remover se não usar).
+- [x] **Reconectar** "FACEBOOK META ADS" e vidIQ — feito, conferido em 24/12.
+- [ ] **Supermetrics e Motion** — remover (teste expirado / sem workspace) ou assinar/configurar.
 - [ ] **Windsor** — desligar 14 contas (plano grátis = 1) ou desconectar o Windsor.
 - [x] **Campanha GPS (ADELAIDE)** — conferido em 09/11: PAUSADA.
 - [ ] **Apagar branches velhos** no GitHub (`compassionate-cori`, `skills-meta-ads`, `kind-carson`, `new-session`): o Claude foi bloqueado pela trava de segurança. GitHub → Branches → lixeira.

@@ -4,6 +4,9 @@ data: 2026-11-07
 ---
 # Reconectar o Meta Ads e arrumar os conectores (15 min, só você pode)
 
+> ✅ **24/12/2026**: Pipeboard, conector oficial e vidIQ conectados. Use este guia se algum cair de novo.
+> Status atual: [[03-Skills-e-Conectores]].
+
 ## Por que caiu
 O Facebook **invalidou a sessão** da sua conta, por troca de senha ou checagem de segurança
 (erro 190/460, visto em 07/11). Todo conector que usa esse login caiu junto: Pipeboard, Windsor,

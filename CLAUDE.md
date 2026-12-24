@@ -110,12 +110,16 @@ Plano de conectores para o modo agência: `99-Setup/06-Modo-Agencia.md`.
 - Whisper local não roda no Python 3.15 (sem PyTorch) → transcrição via ElevenLabs Scribe.
 - Windows: 815 GB livres de 931 GB. Na tomada **não suspende nem desliga a tela** — bom para sessões longas.
 
-## Conectores (claude.ai → Conectores) — conferido em 2026-11-07
-- **Funcionando**: Canva · GitHub · Gmail · Drive/Docs/Sheets/Slides · Agenda · Notion · Trello ·
-  Supabase · Lovable · Magnific · Apify · Vibehub · Brightdeck · Adobe · morphix · Motion · Supermetrics.
-- **Meta Ads**: em 15/11 o **conector oficial "FACEBOOK META ADS" voltou** (21 contas; 4 ainda sem MCP liberado pela Meta)
-  e o **Pipeboard bateu o limite semanal do plano grátis**. Usar o oficial para ler; Pipeboard quando o limite renovar. O conector oficial "FACEBOOK META ADS"
-  e o vidIQ podem ainda pedir reconexão; Windsor bloqueado (plano grátis = 1 conta); Adspirer só enxerga
-  `BM- ANTONIO JUNIOR` (cota 11/15 no mês). Antes de operar campanha, conferir qual está vivo.
+## Conectores (claude.ai → Conectores) — conferido em 2026-12-24
+- **Meta Ads, os dois funcionando** (22 contas; números iguais no teste com a Fernanda Nanda):
+  - **Pipeboard**: lê todas as contas. Plano grátis tem limite semanal.
+  - **FACEBOOK META ADS (oficial)**: usar primeiro nas contas liberadas, para poupar o Pipeboard. A Meta ainda **não liberou**
+    Antonio Junior, Maria Sarto, Madeireira Carajás e KiniBrasil ADM → nessas, só Pipeboard.
+- **Conectados**: GitHub · Canva · Adobe · Magnific · morphix · Brightdeck · Gmail · Drive/Docs/Sheets/Slides · Agenda · Notion ·
+  Trello · Supabase · Lovable · Apify · Vibehub · vidIQ (2 créditos até 02/01/2027).
+- **Limitados**: Adspirer só enxerga `BM- ANTONIO JUNIOR` e o LinkedIn da Sarto (15 usos/mês); Windsor com leitura bloqueada (plano grátis = 1 conta; há 15 ligadas).
+- **Não usar**: Supermetrics (teste expirado) e Motion (sem workspace).
+- Antes de operar campanha, conferir qual conector está vivo.
+
 Sem conector oficial: **CapCut** (usar Remotion/Magnific/vidIQ) e **Gemini** (chave de API/OpenRouter).
 Tabela completa de conectores e MCPs em `99-Setup/03-Skills-e-Conectores.md`.

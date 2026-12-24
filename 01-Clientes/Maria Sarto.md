@@ -1,6 +1,9 @@
 ---
 tipo: cliente
 status: ativo
+conta_meta: act_3884932501637940
+gasto_acumulado: R$ 2.086,29
+atualizado: 2026-12-24
 ---
 # Maria Sarto
 

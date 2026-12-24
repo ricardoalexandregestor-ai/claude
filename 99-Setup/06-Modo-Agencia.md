@@ -36,8 +36,9 @@ fazer o login de cada um (OAuth); o Claude não consegue conectar sozinho.
 | **Klaviyo** | só se algum cliente fizer e-mail marketing de e-commerce |
 
 ### Reconectar / limpar
-- **vidIQ** — pede reconexão.
-- **FACEBOOK META ADS** — reconectar ou remover (o Pipeboard é o principal).
+- **vidIQ** — conectado (24/12).
+- **FACEBOOK META ADS** — reconectado em 24/12; 4 contas ainda dependem do Pipeboard.
+- **Supermetrics** (teste expirado) e **Motion** (sem workspace): remover se não for assinar/configurar.
 - Incompletos sem uso (Atlassian, Granola, Speko, Adobe CJA, Health Data Avatar): remover para não poluir.
 
 ## Perplexity (MCP oficial, no Claude Code do notebook)

@@ -23,24 +23,27 @@ As skills de `.claude/skills/` valem sozinhas no Claude Code. No app (claude.ai/
 [[99-Setup/Skills-para-o-app/LEIA-ME|Skills-para-o-app]] em Configurações → Capacidades → Skills.
 
 ## Plugins de anúncios (ativos no projeto via `.claude/settings.json`)
+> 24/12: na sessão da nuvem nenhuma skill desses dois plugins carregou. Conferir no notebook com `/plugin`.
+
 `claude-ads` (plugin `paid-ads`, comandos `/ads audit meta|google`, `/ads plan`, `/ads report`) e `metaflow-marketing-skills`.
 Comandos de instalação e avaliação em [[03-Conhecimento/Meta-Ads-Analises-e-Auditoria]]. O conteúdo útil já está na skill `analises-meta-ads`.
 
-## Conectores do app (claude.ai → Configurações → Conectores)
+## Conectores do app (claude.ai → Configurações → Conectores) — 2026-12-24
 | Ferramenta | Status | Observação |
 |---|---|---|
-| Canva | conectado | criar/editar/exportar designs |
+| Meta Ads (oficial) | **funcionando** | reconectado em 24/12; 22 contas, 4 sem MCP liberado pela Meta (Antonio Junior, Maria Sarto, Madeireira Carajás, KiniBrasil ADM) |
+| Pipeboard Meta Ads | **funcionando** | 22 contas, token ativo; plano grátis com limite semanal |
+| Adspirer | limitado | só `BM- ANTONIO JUNIOR` (Meta) + LinkedIn Sarto; 0/15 usos no mês |
+| Windsor.ai | **leitura bloqueada** (plano grátis = 1 conta) | 11 contas Meta + 4 Instagram ligadas |
+| Supermetrics | **não usar** | teste expirado, nenhuma fonte ligada |
+| Motion | **não usar** | conectado, sem workspace |
+| vidIQ | conectado | 2 créditos; renova em 02/01/2027 |
+| Canva · Adobe · Magnific · morphix · Brightdeck | conectado | só status, sem teste |
+| Gmail · Drive · Docs · Sheets · Slides · Agenda | conectado | só status, sem teste |
+| Notion · Trello · Supabase · Lovable · Apify · Vibehub | conectado | só status, sem teste |
 | GitHub | conectado | falta escrita no `meu-primeiro-projeto` (ver Pendências) |
-| Gmail · Drive · Agenda | conectado | |
-| Notion · Trello | conectado | |
-| Meta Ads (oficial) | **reconectar** (07/11) | `needs_reconnect` no app |
-| Pipeboard Meta Ads | **reconectar o Facebook** (07/11) | https://pipeboard.co/connections |
-| Windsor.ai | **leitura pausada** | plano grátis = 1 conta; há 15 ligadas |
-| Supabase · Lovable | conectado | |
-| vidIQ | **reconectar** (07/11) | |
-| Magnific · Apify | conectado | |
-| Vibehub | conectado | aulas, arsenal, prompts, templates |
-| Adspirer | conectado | só `BM- ANTONIO JUNIOR` (Meta) + LinkedIn Sarto; cota 11/15 no mês |
+| Health Data Avatar | conectado | sem uso na agência; pode remover |
+| Higgsfield · HubSpot · Slack · Ryze AI · Granola · Chatfyre · Speko · Adobe CJA · Atlassian (×3) | incompleto | concluir o login ou remover |
 
 Auditoria completa dos conectores: [[2026-11-07-Auditoria-Geral]].
 
@@ -59,7 +62,7 @@ Auditoria completa dos conectores: [[2026-11-07-Auditoria-Geral]].
 - Documentação: https://docs.perplexity.ai/docs/getting-started/integrations/claude-code
 - Pacote oficial: `@perplexity-ai/mcp-server`
 - Ferramentas: `perplexity_search`, `perplexity_ask`, `perplexity_research`, `perplexity_reason`
-- **Exige o CLI `claude`**, que não está instalado neste notebook.
+- **Exige o CLI `claude`** (instalado no notebook desde 15/11).
 
 Passo 1 — guardar a chave como variável de ambiente (a chave nunca entra no repositório):
 ```powershell

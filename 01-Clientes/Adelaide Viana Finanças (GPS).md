@@ -4,9 +4,9 @@ status: encerrado
 nicho: educação financeira
 cidade:
 conta_meta: act_1718156955706363
-gasto_acumulado: R$ 4.001,68
+gasto_acumulado: R$ 4.002,79
 verba_mensal:
-atualizado: 2026-11-07
+atualizado: 2026-12-24
 ---
 # Adelaide Viana Finanças (GPS)
 
@@ -17,7 +17,7 @@ atualizado: 2026-11-07
 - Objetivo (leads / WhatsApp / vendas):
 
 ## Contas e acessos
-- Meta Ads: `act_1718156955706363`, gasto da vida toda R$ 4.001,68 (atualizado em 09/11/2026)
+- Meta Ads: `act_1718156955706363`, gasto da vida toda R$ 4.002,79 (atualizado em 24/12/2026)
 - Campanha GPS-FUNIL-3ETAPAS-SET26 (id 23859542649940790), 3 conjuntos e 32 anúncios, início previsto para 01/11/2026.
 - **07/11/2026 — decisão do Ricardo: a cliente não vai mais fazer tráfego pago. Desligar a campanha se estiver ativa.**
   09/11: conferido no Meta: campanha **PAUSADA** (status alterado em 08/11). Nada mais a fazer.

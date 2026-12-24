@@ -4,9 +4,9 @@ status: ativo
 nicho: 
 cidade:
 conta_meta: act_1124474800018029
-gasto_acumulado: R$ 1.212,34
+gasto_acumulado: R$ 3.328,46
 verba_mensal:
-atualizado: 2026-11-07
+atualizado: 2026-12-24
 ---
 # Antonio Junior
 
@@ -17,7 +17,7 @@ atualizado: 2026-11-07
 - Objetivo (leads / WhatsApp / vendas):
 
 ## Contas e acessos
-- Meta Ads: `act_1124474800018029`, gasto da vida toda R$ 1.212,34 (atualizado em 09/11/2026)
+- Meta Ads: `act_1124474800018029`, gasto da vida toda R$ 3.328,46 (atualizado em 24/12/2026)
 - Única conta Meta visível hoje pelo conector Adspirer.
 
 ## Métricas-alvo

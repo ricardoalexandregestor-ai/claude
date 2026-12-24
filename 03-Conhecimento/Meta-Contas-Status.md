@@ -5,6 +5,16 @@ data: 2026-10-22
 ---
 # Status das contas de anúncio — Meta Ads
 
+> ✅ **24/12/2026**: 22 contas lidas (Pipeboard e oficial): 21 ativas, KiniBrasil continua CLOSED.
+> Entraram na lista desde 09/11: LUAYNNA (`act_115468507324241`) e uma segunda conta "Pau Darco Madeiras"
+> (`act_886264520765233`, sem gasto e sem forma de pagamento).
+>
+> Gasto acumulado que mudou: Antonio Junior R$ 3.328,46 (+2.116,12) · Fernanda Nanda R$ 6.426,44 (+338,27) ·
+> LUAYNNA R$ 286,41 (+204,02 desde 15/11) · Maria Sarto R$ 2.086,29 (+65,75) · Adelaide Viana R$ 4.002,79 (+1,11).
+>
+> Com gasto de 23/11 a 22/12: Antonio Junior R$ 1.236,03 · Fernanda Nanda R$ 264,29 · LUAYNNA R$ 28,82.
+> De 16 a 22/12, só Antonio Junior (R$ 250,00).
+
 > ✅ **09/11/2026**: Pipeboard reconectado. As 20 contas foram lidas de novo: 19 ativas, KiniBrasil continua CLOSED.
 > Adelaide Viana (GPS): campanha `GPS-FUNIL-3ETAPAS-SET26` está **PAUSADA** (alterada em 08/11).
 >

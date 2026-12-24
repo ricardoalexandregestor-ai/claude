@@ -4,9 +4,9 @@ status: ativo
 nicho:
 cidade: João Pessoa (Zona Sul)
 conta_meta: act_115468507324241
-gasto_acumulado: R$ 82,39
+gasto_acumulado: R$ 286,41
 verba_mensal: ~R$ 540 (R$ 18/dia nas 2 ativas)
-atualizado: 2026-11-15
+atualizado: 2026-12-24
 ---
 # LUAYNNA
 

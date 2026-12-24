@@ -4,9 +4,9 @@ status: ativo
 nicho: 
 cidade:
 conta_meta: act_2508977786145455
-gasto_acumulado: R$ 6.088,17
+gasto_acumulado: R$ 6.426,44
 verba_mensal:
-atualizado: 2026-11-07
+atualizado: 2026-12-24
 ---
 # Fernanda Nanda
 
@@ -17,7 +17,7 @@ atualizado: 2026-11-07
 - Objetivo (leads / WhatsApp / vendas):
 
 ## Contas e acessos
-- Meta Ads: `act_2508977786145455`, gasto da vida toda R$ 6.088,17 (levantamento de 22/10/2026)
+- Meta Ads: `act_2508977786145455`, gasto da vida toda R$ 6.426,44 (atualizado em 24/12/2026)
 
 ## Métricas-alvo
 | Métrica | Meta | Real |
