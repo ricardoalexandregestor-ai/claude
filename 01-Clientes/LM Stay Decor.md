@@ -18,7 +18,7 @@ atualizado: 2026-12-24
 
 ## Contas e acessos
 - **Conta a usar (desde 24/12/2026):** TAKE HOME `act_1284238926279973`
-- Conta ligada ao Jefferson, deixar como está: `act_2204115130468584`, gasto da vida toda R$ 404,90 (atualizado em 09/11/2026)
+- Conta **Jefferson** (antes LM STAY DECOR, renomeada em 24/12/2026): `act_2204115130468584`, gasto da vida toda R$ 404,90 (atualizado em 09/11/2026)
 
 ## Métricas-alvo
 | Métrica | Meta | Real |
@@ -37,3 +37,4 @@ atualizado: 2026-12-24
     A conta `act_2204115130468584`, ligada ao Jefferson, fica como está. Não criar nada novo.
   - [ ] Ricardo: conectar @lmstaydecor à página e à conta TAKE HOME (só na tela da Meta, não dá pelos conectores).
   - [ ] Depois: Claude confere pelo conector.
+  - Conta `act_2204115130468584` renomeada na Meta de "LM STAY DECOR" para "Jefferson", a pedido do Ricardo.

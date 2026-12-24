@@ -56,7 +56,7 @@ Levantado em 22/10/2026 pelo conector Pipeboard, **sem alterar nada**.
 | BM- ANTONIO JUNIOR | act_1124474800018029 | ATIVA | R$ 930,39 | R$ 21,74 |
 | TAKE HOME | act_1284238926279973 | ATIVA | R$ 864,31 | R$ 4,61 |
 | Soul Smile Odonto | act_979465765113672 | ATIVA | R$ 351,33 | R$ 4,22 |
-| LM STAY DECOR | act_2204115130468584 | ATIVA | R$ 123,13 | R$ 21,08 |
+| Jefferson (antes LM STAY DECOR) | act_2204115130468584 | ATIVA | R$ 123,13 | R$ 21,08 |
 | BM-JOIA RARA | act_2529184487261768 | ATIVA | R$ 94,73 | R$ 0 |
 | I Love Estética | act_165512936291044 | ATIVA | R$ 0 | R$ 0 |
 | Ricardo Alexandre S. Nascimento | act_336432687108350 | ATIVA | R$ 0 | R$ 0 |
