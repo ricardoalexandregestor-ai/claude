@@ -17,7 +17,8 @@ atualizado: 2026-12-24
 - Objetivo (leads / WhatsApp / vendas):
 
 ## Contas e acessos
-- Meta Ads: `act_2204115130468584`, gasto da vida toda R$ 404,90 (atualizado em 09/11/2026)
+- **Conta a usar (desde 24/12/2026):** TAKE HOME `act_1284238926279973`
+- Conta ligada ao Jefferson, deixar como está: `act_2204115130468584`, gasto da vida toda R$ 404,90 (atualizado em 09/11/2026)
 
 ## Métricas-alvo
 | Métrica | Meta | Real |
@@ -32,5 +33,7 @@ atualizado: 2026-12-24
   - Página do Facebook "TakeHome" (`815292531661161`, portfólio TakeHome) vai virar a página da LM.
   - Situação lida no Meta: a página ainda se chama TakeHome; @lmstaydecor não aparece ligado a nenhuma página;
     a conta da LM está ligada ao Instagram @jeffersonroque_corretor.
-  - [ ] Ricardo: trocar nome, usuário, foto e capa da página e conectar @lmstaydecor (não dá pelos conectores).
-  - [ ] Depois: compartilhar a página e o Instagram com o portfólio LM STAY DECOR e conferir pelo conector.
+  - **Decisão do Ricardo:** a LM usa a estrutura da TakeHome (página + conta `act_1284238926279973`) com o @lmstaydecor.
+    A conta `act_2204115130468584`, ligada ao Jefferson, fica como está. Não criar nada novo.
+  - [ ] Ricardo: conectar @lmstaydecor à página e à conta TAKE HOME (só na tela da Meta, não dá pelos conectores).
+  - [ ] Depois: Claude confere pelo conector.

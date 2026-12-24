@@ -1,6 +1,6 @@
 ---
 tipo: cliente
-status: encerrado
+status: ativo
 nicho: 
 cidade:
 conta_meta: act_1284238926279973
@@ -10,7 +10,8 @@ atualizado: 2026-12-24
 ---
 # Take Home
 
-> **24/12/2026: a TakeHome não existe mais. Agora é [[LM Stay Decor]].**
+> **24/12/2026: a marca TakeHome virou LM Stay Decor (@lmstaydecor).** A página e esta conta de anúncios
+> continuam em uso, agora para a LM. Ver [[LM Stay Decor]].
 
 ## Briefing
 - Produto/serviço:
