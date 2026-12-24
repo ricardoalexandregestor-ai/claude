@@ -186,6 +186,7 @@ atualizado: 2026-12-18
 - Padrão: filtro RA Luxo/cinema, legenda palavra a palavra, marca LM, assinatura LM no fim (Making of com RA), −14 LUFS. Nenhum vai para o Drive. Revisados frame a frame; corrigidos rótulo largo, legenda "não dá play" e palavras grandes nas bordas.
 - Sem "LOCAMOS" gravado: entrou como palavra na tela sobre a varanda do flat.
 
+- 2026-12-24 — **Post de Natal**: arte 4:5 (creme e dourado, logo LM, "Feliz Natal" com brilho dourado, foto do flat decorado em janela em arco) e versão animada de 10 s (piano, brilho, neve dourada). Entregue no chat.
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
 - 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
