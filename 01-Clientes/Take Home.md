@@ -1,14 +1,16 @@
 ---
 tipo: cliente
-status: ativo
+status: encerrado
 nicho: 
 cidade:
 conta_meta: act_1284238926279973
 gasto_acumulado: R$ 864,31
 verba_mensal:
-atualizado: 2026-11-07
+atualizado: 2026-12-24
 ---
 # Take Home
+
+> **24/12/2026: a TakeHome não existe mais. Agora é [[LM Stay Decor]].**
 
 ## Briefing
 - Produto/serviço:
