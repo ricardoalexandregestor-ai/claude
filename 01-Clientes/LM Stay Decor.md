@@ -187,6 +187,7 @@ atualizado: 2026-12-18
 - Sem "LOCAMOS" gravado: entrou como palavra na tela sobre a varanda do flat.
 
 - 2026-12-24 — **Post de Natal**: arte 4:5 (creme e dourado, logo LM, "Feliz Natal" com brilho dourado, foto do flat decorado em janela em arco) e versão animada de 10 s (piano, brilho, neve dourada). Entregue no chat.
+- 2026-12-24 — **Post estático de Natal (2 versões, skill criativos-ads-ra, HTML + Playwright 2x)**: com a foto da equipe no terraço (fundo creme, moldura dourada) e sem foto (fundo chocolate, bolas douradas penduradas). Mensagem "Que o seu Natal seja feito de encontros, aconchego e gratidão." Entregue no chat.
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
 - 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
