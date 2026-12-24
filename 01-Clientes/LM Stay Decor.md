@@ -189,6 +189,7 @@ atualizado: 2026-12-18
 - 2026-12-24 — **Post de Natal**: arte 4:5 (creme e dourado, logo LM, "Feliz Natal" com brilho dourado, foto do flat decorado em janela em arco) e versão animada de 10 s (piano, brilho, neve dourada). Entregue no chat.
 - 2026-12-24 — **Post estático de Natal (2 versões, skill criativos-ads-ra, HTML + Playwright 2x)**: com a foto da equipe no terraço (fundo creme, moldura dourada) e sem foto (fundo chocolate, bolas douradas penduradas). Mensagem "Que o seu Natal seja feito de encontros, aconchego e gratidão." Entregue no chat.
 - 2026-12-24 — **Post de Natal, versões 3 e 4**: foto da equipe em tela cheia (título no céu, selo creme com a logo) e guirlanda dourada em volta da logo LM (fundo creme). Entregue no chat.
+- 2026-12-24 — **Stories de Natal (4 versões, 9:16 em 8K 4320x7680)**: as mesmas 4 artes do feed adaptadas para stories, respeitando as áreas seguras. A foto da equipe foi ampliada localmente (Lanczos e nitidez), sem IA. Entregue no chat.
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
 - 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
