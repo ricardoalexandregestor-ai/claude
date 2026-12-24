@@ -180,6 +180,12 @@ atualizado: 2026-12-18
 - Bastidores do Ricardo por roteiro (New Wave 6 · Beach House 11 · Nossos Serviços 4); Erros por roteiro (Mobília 13 · New Wave 1 · Beach House 7 · Nossos Serviços 7); 5 "erros" sem conteúdo → Lixeira (16).
 - Nomes padronizados (pessoa, MELHOR/alt, quem filmou). Totais: 21+2+2+45+10+44+21+23+28+16 = 212. LEIA PRIMEIRO reescrito.
 
+### 2026-12-24 — 14 vídeos novos editados (material de 22/12) — entregues no chat
+- Anúncio (donos de imóvel em JP): Beach House proprietários (gancho "Tem flat em João Pessoa?" + plataformas), Nossos Serviços vinheta (palavras gigantes no beat) e completo (cada serviço explicado), Mobília investidor ("Imóvel vazio em João Pessoa?"), cortes Beach House gancho e New Wave proprietários.
+- Orgânico: Beach House completo, New Wave B (abertura na mesa), Erros 2 Reels e Stories, Alta Garden calmo (piano) e ritmo (beat), Tour Café & Bistrô e biblioteca, Making of do dia (logo RA, relógio do dia).
+- Padrão: filtro RA Luxo/cinema, legenda palavra a palavra, marca LM, assinatura LM no fim (Making of com RA), −14 LUFS. Nenhum vai para o Drive. Revisados frame a frame; corrigidos rótulo largo, legenda "não dá play" e palavras grandes nas bordas.
+- Sem "LOCAMOS" gravado: entrou como palavra na tela sobre a varanda do flat.
+
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
 - 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
@@ -204,3 +210,4 @@ atualizado: 2026-12-18
 - 2026-12-23 — Erros de gravação · Bastidores Ricardo (RA) · New Wave · Bastidores Lucas (RA) · Beach House teaser · Alta Garden teaser · Mobília v2 — chat (alta).
 - 2026-12-23 — Capas de Reels "Projeto em obra" V1 editorial creme / V2 obra × entrega / V3 arco dourado (2160×3840, fotos reais dos flats) — chat.
 - 2026-12-23 — Drive "LM" (Lisie + Jefferson, 92 vídeos) organizado: Beach House e Nossos Serviços com falas — sem edição ainda.
+- 2026-12-24 — 14 vídeos LM (6 de anúncio + 8 orgânicos) — chat (alta).
