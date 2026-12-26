@@ -61,9 +61,11 @@ Plano de conectores para o modo agência: `99-Setup/06-Modo-Agencia.md`.
 | `.claude/skills/` (este vault) | 13 skills: 7 de Meta Ads + 6 de formato Obsidian. Versionadas no Git, valem em qualquer máquina que clonar. |
 | `~/.claude/skills` (notebook) | 26 skills do arsenal Vibehub. Só neste notebook, **não** versionadas. |
 | Plugin `anthropic-skills` | Fornece `estrutura-campanha-funil`, `matheus-zappiello`, `copy-lp-queiroz` e outras. Gerenciado pelo app, fora das duas pastas acima. |
+| Plugin `paid-ads` (notebook) | Paid Ads v3 (AgriciDaniel/claude-ads, MIT): 34 skills de auditoria, desperdício, orçamento, criativo e relatório para 12 plataformas. Só leitura por padrão. Instalar: `claude plugin install paid-ads --marketplace agricidaniel/claude-ads`. Comandos `/paid-ads:ads setup`, `/paid-ads:ads audit meta`, `/paid-ads:ads report`. |
 
 ## Skills por tarefa
 - **Tráfego pago (método)**: `gestao-trafego-ra`, `estrutura-campanha-funil`, `matheus-zappiello`.
+- **Auditoria de conta (nota, desperdício, relatório padrão)**: plugin `paid-ads` (`/paid-ads:ads audit meta` com CSV do Gerenciador). O método da agência continua sendo o `gestao-trafego-ra`.
 - **Meta Ads (operação)**: `diagnostico-de-campanha-meta`, `calculadora-de-metas-meta`,
   `estrutura-de-campanha-meta`, `estrategista-de-criativos-meta`, `copy-de-anuncio-meta`,
   `auditor-de-politicas-meta`, `relatorio-para-cliente-meta`.
