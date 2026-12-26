@@ -1,0 +1,277 @@
+{
+ "base": "papel/base.mp4",
+ "saida": "papel/final_voz.mp4",
+ "trabalho": "papel/trabalho",
+ "legenda": {
+  "palavras": "papel/palavras.json",
+  "estilo": "marcador",
+  "cor": "mk",
+  "y": 1330,
+  "esconde": [
+   [
+    0,
+    2.95
+   ],
+   [
+    2.88,
+    9.75
+   ],
+   [
+    13.35,
+    19.04
+   ],
+   [
+    29.689999999999998,
+    36.55
+   ],
+   [
+    36.5,
+    60
+   ]
+  ]
+ },
+ "pecas": [
+  {
+   "tipo": "gancho",
+   "args": {
+    "linhas": [
+     "Precisa investir no",
+     "marketing digital",
+     "da sua empresa?"
+    ],
+    "cor": "mk"
+   },
+   "em": 0.1,
+   "dur": 2.75,
+   "y": 1110,
+   "som": "whoosh"
+  },
+  {
+   "tipo": "destaque",
+   "args": {
+    "txt": "Comigo você encontra"
+   },
+   "em": 3.25,
+   "dur": 6.7,
+   "y": 230,
+   "som": "swish"
+  },
+  {
+   "tipo": "item",
+   "args": {
+    "n": 1,
+    "txt": "Consultoria especializada"
+   },
+   "em": 3.8,
+   "dur": 5.95,
+   "y": 470,
+   "som": "pop"
+  },
+  {
+   "tipo": "item",
+   "args": {
+    "n": 2,
+    "txt": "Profissionais graduados"
+   },
+   "em": 4.75,
+   "dur": 5.0,
+   "y": 595,
+   "som": "pop"
+  },
+  {
+   "tipo": "item",
+   "args": {
+    "n": 3,
+    "txt": "Gestão de mídias sociais"
+   },
+   "em": 5.7,
+   "dur": 4.05,
+   "y": 720,
+   "som": "pop"
+  },
+  {
+   "tipo": "item",
+   "args": {
+    "n": 4,
+    "txt": "Criativos"
+   },
+   "em": 6.65,
+   "dur": 3.1,
+   "y": 845,
+   "som": "pop"
+  },
+  {
+   "tipo": "item",
+   "args": {
+    "n": 5,
+    "txt": "Captação e edição de vídeos"
+   },
+   "em": 7.6,
+   "dur": 2.15,
+   "y": 970,
+   "som": "pop"
+  },
+  {
+   "tipo": "item",
+   "args": {
+    "n": 6,
+    "txt": "Tráfego pago"
+   },
+   "em": 8.55,
+   "dur": 1.2,
+   "y": 1095,
+   "som": "pop"
+  },
+  {
+   "tipo": "impacto",
+   "args": {
+    "txt": "A IA pode te ajudar"
+   },
+   "em": 10.32,
+   "dur": 2.98,
+   "y": 1120,
+   "som": "impact"
+  },
+  {
+   "tipo": "lista",
+   "args": {
+    "itens": [
+     "Pesquisa",
+     "Planejamento",
+     "Otimização de campanhas",
+     "Análise de dados"
+    ],
+    "tempos": [
+     0.15,
+     1.0,
+     2.1,
+     4.7
+    ]
+   },
+   "em": 13.4,
+   "dur": 5.64,
+   "y": 1000
+  },
+  {
+   "tipo": "impacto",
+   "args": {
+    "txt": "Grande diferença"
+   },
+   "em": 19.58,
+   "dur": 2.2,
+   "y": 1120,
+   "som": "impact"
+  },
+  {
+   "tipo": "carimbo",
+   "args": {
+    "txt": "Estrategicamente",
+    "cor": "ok"
+   },
+   "em": 21.88,
+   "dur": 2.05,
+   "y": 1120,
+   "som": "stamp"
+  },
+  {
+   "tipo": "destaque",
+   "args": {
+    "txt": "Não é substituir o humano"
+   },
+   "em": 24.62,
+   "dur": 3.33,
+   "y": 1150,
+   "som": "swish"
+  },
+  {
+   "tipo": "impacto",
+   "args": {
+    "txt": "Tecnologia"
+   },
+   "em": 28.0,
+   "dur": 1.64,
+   "y": 1120,
+   "som": "impact"
+  },
+  {
+   "tipo": "lista",
+   "args": {
+    "itens": [
+     "Trabalhar melhor",
+     "Decisões inteligentes",
+     "Resultados melhores"
+    ],
+    "tempos": [
+     0.15,
+     1.39,
+     3.81
+    ]
+   },
+   "em": 29.74,
+   "dur": 6.81,
+   "y": 1000
+  },
+  {
+   "tipo": "gancho",
+   "args": {
+    "linhas": [
+     "Vem conhecer",
+     "nossa empresa",
+     "e alavancar a sua"
+    ],
+    "cor": "mk"
+   },
+   "em": 36.85,
+   "dur": 2.55,
+   "y": 300,
+   "som": "whoosh"
+  }
+ ],
+ "sons": [
+  {
+   "som": "swish",
+   "em": 9.65,
+   "db": -17
+  },
+  {
+   "som": "ding",
+   "em": 39.5,
+   "db": -14
+  },
+  {
+   "som": "pop",
+   "em": 13.52,
+   "db": -18
+  },
+  {
+   "som": "pop",
+   "em": 14.37,
+   "db": -18
+  },
+  {
+   "som": "pop",
+   "em": 15.47,
+   "db": -18
+  },
+  {
+   "som": "pop",
+   "em": 18.07,
+   "db": -18
+  },
+  {
+   "som": "pop",
+   "em": 29.86,
+   "db": -18
+  },
+  {
+   "som": "pop",
+   "em": 31.1,
+   "db": -18
+  },
+  {
+   "som": "pop",
+   "em": 33.52,
+   "db": -18
+  }
+ ]
+}

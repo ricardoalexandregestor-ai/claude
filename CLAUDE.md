@@ -58,18 +58,25 @@ Plano de conectores para o modo agência: `99-Setup/06-Modo-Agencia.md`.
 ## Onde ficam as skills
 | Local | O que tem |
 |---|---|
-| `.claude/skills/` (este vault) | 13 skills: 7 de Meta Ads + 6 de formato Obsidian. Versionadas no Git, valem em qualquer máquina que clonar. |
+| `.claude/skills/` (este vault) | 18 skills: 11 de Meta Ads + 6 de formato Obsidian + `edicao-video-ra`. Versionadas no Git, valem em qualquer máquina que clonar. Zips para o app em `99-Setup/Skills-para-o-app/`. |
 | `~/.claude/skills` (notebook) | 26 skills do arsenal Vibehub. Só neste notebook, **não** versionadas. |
 | Plugin `anthropic-skills` | Fornece `estrutura-campanha-funil`, `matheus-zappiello`, `copy-lp-queiroz` e outras. Gerenciado pelo app, fora das duas pastas acima. |
 | Plugin `paid-ads` (notebook) | Paid Ads v3 (AgriciDaniel/claude-ads, MIT): 34 skills de auditoria, desperdício, orçamento, criativo e relatório para 12 plataformas. Só leitura por padrão. Instalar: `claude plugin install paid-ads --marketplace agricidaniel/claude-ads`. Comandos `/paid-ads:ads setup`, `/paid-ads:ads audit meta`, `/paid-ads:ads report`. |
 
 ## Skills por tarefa
 - **Tráfego pago (método)**: `gestao-trafego-ra`, `estrutura-campanha-funil`, `matheus-zappiello`.
+- **Meta Ads (rotina da conta / motor de decisão)**: `motor-de-decisao-meta` (TCPL, teto de anúncios, fair-share d7,
+  desligar/rotacionar/escalar, leitura diária com 1 proposta, auditoria mensal, script `ads.py`). Resumo: `03-Conhecimento/Meta-Ads-Motor-de-Decisao.md`.
+- **Meta Ads (auditoria e análises, só leitura)**: `analises-meta-ads` (nota 0–10 + ICE, fadiga, sobreposição, diagnóstico de CPL,
+  anomalia, pacing, desperdício, frequência, resumo semanal, prompts prontos). Resumo: `03-Conhecimento/Meta-Ads-Analises-e-Auditoria.md`.
 - **Auditoria de conta (nota, desperdício, relatório padrão)**: plugin `paid-ads` (`/paid-ads:ads audit meta` com CSV do Gerenciador). O método da agência continua sendo o `gestao-trafego-ra`.
 - **Meta Ads (operação)**: `diagnostico-de-campanha-meta`, `calculadora-de-metas-meta`,
   `estrutura-de-campanha-meta`, `estrategista-de-criativos-meta`, `copy-de-anuncio-meta`,
   `auditor-de-politicas-meta`, `relatorio-para-cliente-meta`.
-- **Conteúdo / vídeo**: `carrosseis-paper`, `recriar-carrossel`, `recriar-carrossel-image-gen`,
+- **Criativo e concorrência**: `criativo-de-anuncio` (variações em escala, iteração por dados, IA de imagem/vídeo/voz),
+  `extrator-anuncios-concorrentes` (Biblioteca de Anúncios → ângulos).
+- **Edição de vídeo (padrão RA)**: `edicao-video-ra` (motor + estilos em `03-Conhecimento/Edicao-Video/`).
+- **Conteúdo / vídeo**: `editar-video (Fábrica de Conteúdo)`, `carrosseis-paper`, `recriar-carrossel`, `recriar-carrossel-image-gen`,
   `reels-aula-paper`, `paper-design`, `edit-videos`, `cortes-multi-perfil`,
   `headlines-youtube`, `thumbnails-youtube`, `gerar-roteiros`, `roteiros-virais`,
   `gerar-sequencia-stories`, `tom-de-voz`.
@@ -77,6 +84,16 @@ Plano de conectores para o modo agência: `99-Setup/06-Modo-Agencia.md`.
 - **Prospecção e publicação**: `prospeccao-com-agentes`, `publicar-agendar-posts`, `automacao-direct`.
 - **Infra**: `setup-vibehub-os`, `revisar-seguranca`, `vha-vibe-marketing`.
 - **Formato Obsidian**: `obsidian-markdown`, `obsidian-bases`, `obsidian-cli`, `json-canvas`, `knap`, `defuddle`.
+
+## Edição de vídeo
+- **Fábrica de Conteúdo com IA** em `C:\Users\Usuario\fabrica-de-conteudo` (skill global `editar-video`, dispara sozinha).
+  Manual: `03-Conhecimento/Fabrica-de-Conteudo.md`.
+- Fluxo do Drive: bruto em `Meu Drive\Fabrica\Entrada\<cliente>\` → copiado para a Fábrica → editado →
+  final em `Meu Drive\Fabrica\Prontos\<cliente>\`.
+- **Nunca** pôr vídeo, áudio ou dado de cliente neste vault. Na nota do cliente vai só a linha em `## Vídeos (Fábrica)`.
+- Pelo celular, a porta de entrada é esta pasta (`Documents\claude`) via Remote Control.
+- Estilos RA (executivo, cinema, retrospectiva), Acervo RA (sons, luzes, LUTs) e regras do Ricardo: skill `edicao-video-ra`.
+  Usar junto com a Fábrica: a Fábrica é o motor no notebook; `edicao-video-ra` dá o padrão visual RA.
 
 ## Mapa do vault
 | Pasta | Conteúdo |

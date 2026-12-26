@@ -10,3 +10,13 @@
 .obsidian/plugins/*/main.js
 .obsidian/plugins/*/styles.css
 .obsidian/plugins/*/manifest.json
+
+# Kit de edição comprado (uso pessoal, não versionar)
+kit-edicao/
+celular*.zip
+
+# Operação de Meta Ads por cliente (token e dados de lead) — nunca versionar
+**/06-ads/.env
+**/leads.csv
+**/api-log.md
+*.ids.json

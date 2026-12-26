@@ -9,5 +9,17 @@
       "Bash(git pull:*)",
       "Bash(ls:*)"
     ]
+  },
+  "extraKnownMarketplaces": {
+    "ai-marketing-hub-claude-ads": {
+      "source": { "source": "github", "repo": "AgriciDaniel/claude-ads" }
+    },
+    "metaflow-marketing-skills": {
+      "source": { "source": "github", "repo": "narayan-metaflow/metaflow-marketing-skills" }
+    }
+  },
+  "enabledPlugins": {
+    "paid-ads@ai-marketing-hub-claude-ads": true,
+    "metaflow-marketing-skills@metaflow-marketing-skills": true
   }
 }

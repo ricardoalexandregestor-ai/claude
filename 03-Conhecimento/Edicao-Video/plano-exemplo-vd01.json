@@ -1,0 +1,272 @@
+{
+ "base": "vd01b/base.mp4",
+ "saida": "vd01b/final_voz.mp4",
+ "trabalho": "vd01b/trabalho",
+ "legenda": {
+  "palavras": "vd01b/palavras.json",
+  "y": 1300,
+  "esconde": [
+   [
+    33.2,
+    60
+   ]
+  ]
+ },
+ "pecas": [
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "hoje, a",
+    "titulo": "Inteligência artificial"
+   },
+   "em": 0.1,
+   "dur": 3.11,
+   "y": 240,
+   "som": "whoosh"
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "mas será que ela é",
+    "titulo": "Suficiente?"
+   },
+   "em": 3.26,
+   "dur": 3.14,
+   "y": 240
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "a inteligência artificial",
+    "titulo": "Pode te ajudar",
+    "fundo": true
+   },
+   "em": 8.21,
+   "dur": 1.87,
+   "y": 880
+  },
+  {
+   "tipo": "pilulas",
+   "args": {
+    "itens": [
+     "Pesquisa",
+     "Planejamento",
+     "Otimização de campanhas",
+     "Análise de dados"
+    ],
+    "icones": [
+     "check",
+     "check",
+     "check",
+     "check"
+    ],
+    "px": 36,
+    "tempos": [
+     0.1,
+     0.95,
+     2.05,
+     4.65
+    ]
+   },
+   "em": 10.13,
+   "dur": 5.64,
+   "y": 900
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "mas existe uma",
+    "titulo": "Grande diferença",
+    "fundo": true
+   },
+   "em": 16.32,
+   "dur": 1.29,
+   "y": 900
+  },
+  {
+   "tipo": "pilulas",
+   "args": {
+    "itens": [
+     "Saber usar",
+     "Saber usar estrategicamente"
+    ],
+    "icones": [
+     "x",
+     "check"
+    ],
+    "px": 34,
+    "tempos": [
+     0.05,
+     0.96
+    ]
+   },
+   "em": 17.66,
+   "dur": 3.01,
+   "y": 950
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "no fim, não é sobre",
+    "titulo": "Substituir o humano",
+    "fundo": true
+   },
+   "em": 21.36,
+   "dur": 3.31,
+   "y": 990
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "é sobre usar a",
+    "titulo": "Tecnologia",
+    "fundo": true
+   },
+   "em": 24.82,
+   "dur": 1.6,
+   "y": 1080
+  },
+  {
+   "tipo": "pilulas",
+   "args": {
+    "itens": [
+     "Trabalhar melhor"
+    ],
+    "icones": [
+     "check"
+    ],
+    "px": 36,
+    "tempos": [
+     0.05
+    ]
+   },
+   "em": 26.52,
+   "dur": 1.05,
+   "y": 1120
+  },
+  {
+   "tipo": "pilulas",
+   "args": {
+    "itens": [
+     "Decisões mais inteligentes"
+    ],
+    "icones": [
+     "check"
+    ],
+    "px": 36,
+    "tempos": [
+     0.05
+    ]
+   },
+   "em": 27.64,
+   "dur": 2.12,
+   "y": 1120
+  },
+  {
+   "tipo": "pilulas",
+   "args": {
+    "itens": [
+     "Resultados cada vez melhores"
+    ],
+    "icones": [
+     "check"
+    ],
+    "px": 36,
+    "tempos": [
+     0.05
+    ]
+   },
+   "em": 29.84,
+   "dur": 1.82,
+   "y": 1120
+  },
+  {
+   "tipo": "titulo",
+   "args": {
+    "kicker": "para os nossos",
+    "titulo": "Clientes",
+    "fundo": true
+   },
+   "em": 31.72,
+   "dur": 1.75,
+   "y": 1080
+  }
+ ],
+ "sons": [
+  {
+   "som": "whoosh",
+   "em": 6.38,
+   "db": -15
+  },
+  {
+   "som": "whoosh",
+   "em": 15.77,
+   "db": -16
+  },
+  {
+   "som": "impact",
+   "em": 20.68,
+   "db": -17
+  },
+  {
+   "som": "swish",
+   "em": 24.69,
+   "db": -21
+  },
+  {
+   "som": "swish",
+   "em": 26.42,
+   "db": -21
+  },
+  {
+   "som": "swish",
+   "em": 27.52,
+   "db": -21
+  },
+  {
+   "som": "swish",
+   "em": 29.74,
+   "db": -21
+  },
+  {
+   "som": "swish",
+   "em": 31.62,
+   "db": -21
+  },
+  {
+   "som": "pop",
+   "em": 10.2,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 11.05,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 12.15,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 14.75,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 17.68,
+   "db": -19
+  },
+  {
+   "som": "pop",
+   "em": 18.59,
+   "db": -19
+  },
+  {
+   "som": "ding",
+   "em": 33.6,
+   "db": -14
+  }
+ ]
+}

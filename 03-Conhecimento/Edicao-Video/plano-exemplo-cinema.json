@@ -1,0 +1,141 @@
+{
+ "base": "vd02/base.mp4",
+ "saida": "vd02/final_voz.mp4",
+ "trabalho": "vd02/trabalho",
+ "legenda": {
+  "palavras": "vd02/palavras.json",
+  "estilo": "impacto",
+  "cor": "#25D366",
+  "y": 1120,
+  "esconde": [
+   [
+    4.23,
+    7.51
+   ],
+   [
+    13.2,
+    60
+   ]
+  ]
+ },
+ "pecas": [
+  {
+   "tipo": "kin",
+   "args": {
+    "l1": "Você sabe fazer",
+    "l2": "tráfego pago?"
+   },
+   "em": 0.05,
+   "dur": 1.54,
+   "y": 250
+  },
+  {
+   "tipo": "kin",
+   "args": {
+    "l1": "Mas não tá chegando",
+    "l2": "gente qualificada?"
+   },
+   "em": 1.61,
+   "dur": 2.32,
+   "y": 250
+  },
+  {
+   "tipo": "kin",
+   "args": {
+    "l1": "Fale comigo",
+    "l2": "no WhatsApp"
+   },
+   "em": 4.94,
+   "dur": 2.37,
+   "y": 250
+  },
+  {
+   "tipo": "whats",
+   "args": {
+    "msg_in": "Oi! Meu tráfego não traz gente qualificada. Me ajuda?",
+    "msg_out": "Bora! Te explico agora"
+   },
+   "em": 4.23,
+   "dur": 3.23,
+   "y": 1000
+  },
+  {
+   "tipo": "kin",
+   "args": {
+    "l1": "Eu te explico como ser",
+    "l2": "mais assertivo",
+    "cor2": "#EBC77E"
+   },
+   "em": 7.41,
+   "dur": 2.03,
+   "y": 250
+  },
+  {
+   "tipo": "kin",
+   "args": {
+    "l1": "E levar sua marca",
+    "l2": "mais longe",
+    "cor2": "#EBC77E"
+   },
+   "em": 10.32,
+   "dur": 2.88,
+   "y": 250
+  },
+  {
+   "tipo": "botao",
+   "args": {
+    "txt": "Chama no WhatsApp"
+   },
+   "em": 13.75,
+   "dur": 3.0,
+   "y": 1330
+  }
+ ],
+ "sons": [
+  {
+   "som": "impact",
+   "em": 0.0,
+   "db": -14
+  },
+  {
+   "som": "whoosh",
+   "em": 1.56,
+   "db": -16
+  },
+  {
+   "som": "notif",
+   "em": 4.58,
+   "db": -14
+  },
+  {
+   "som": "pop",
+   "em": 5.33,
+   "db": -16
+  },
+  {
+   "som": "pop",
+   "em": 5.93,
+   "db": -16
+  },
+  {
+   "som": "whoosh",
+   "em": 6.76,
+   "db": -14
+  },
+  {
+   "som": "swish",
+   "em": 10.27,
+   "db": -17
+  },
+  {
+   "som": "impact",
+   "em": 13.3,
+   "db": -15
+  },
+  {
+   "som": "click",
+   "em": 13.95,
+   "db": -14
+  }
+ ]
+}
