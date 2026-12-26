@@ -1,0 +1,10 @@
+{
+ "_leia": "Marca de Ricardo Alexandre (Agência RA): azul-marinho e dourado, estilo luxo.",
+ "ricardo-celular": {
+  "_o_que": "reel do celular na marca: legenda e peças em azul e dourado",
+  "herda": "reel-camera",
+  "desenho": {
+   "tema": "marca"
+  }
+ }
+}
