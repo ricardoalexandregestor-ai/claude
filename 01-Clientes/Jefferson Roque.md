@@ -71,3 +71,11 @@ atualizado: 2026-12-21
 - **Regra**: a pasta compartilhada `1K9mbFevG7Isuy5SKWA5gV1to7XtY_fYh` é do Jefferson/compartilhada com o Ricardo — **não subir vídeo pronto lá**, só se o Ricardo pedir.
 - 2026-12-21 — **Erros de gravação APROVADO** pelo Ricardo ("ficou ótimo"), com a frase final trocada para
   "Por trás de um vídeo perfeito… …tem muito trabalho." Versão leve (HEVC 720p, 5,7 MB) no kit privado do Drive (`1BWr-leL3QxpPrPnxDTvomGjnlY7vAIZc`); alta (1080p) entregue no chat.
+- 2026-12-30 — **Reels "Resort no Cabo Branco" (roteiro maquete, 33 s)**: Jefferson "gigante" entre as torres da maquete (IMG_0401: "já pensaste em morar num resort como esse?"),
+  plantas e condição (IMG_0402) cobertas com a torre girando e a piscina da maquete, cartão branco de preço com contador, convite para o stand (IMG_0403) com voo sobre a maquete,
+  pílulas JR (nome, Vicenzo, 2 e 3 quartos, entrada facilitada, agende sua visita, WhatsApp), trilha exclusiva JR, monograma no topo, final navy com logo.
+  Brutos: pasta Vd3 + Maquete (`19GBUrtyOzpbtuvNaGT_e2xtz3PjOxPJZ`). Entregue no chat; aguardando aprovação. "Home Club" dito no gancho ficou fora da legenda (confirmar o nome).
+- 2026-12-30 — "Resort no Cabo Branco" v1 **aprovado**; pedido de enriquecer com imagens do Drive → **v2** com os renders oficiais (Drive Mediterranné → VICENZO RESIDENCIAL → FOTOS RENDERIZADAS 3D):
+  fachada no "Cabo Branco?", cartelado dos apartamentos (living, suíte, varanda) nas plantas, rooftop com vista para o mar, cartelado do lazer (piscina, academia, quadra, pet place)
+  e fachada/acesso atrás da logo no final; selo "Imagens ilustrativas" em todo render. Entregue no chat; aguardando aprovação (só então sobe no Drive privado).
+  Script `maquete_resort_v2.py` + `falas_maquete_resort.json` no kit privado. Planta humanizada do pavimento inteiro não serve no vertical (fica ilegível).
