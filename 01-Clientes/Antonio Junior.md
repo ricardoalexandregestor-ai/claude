@@ -129,3 +129,11 @@ atualizado: 2026-11-07
   - LUT RA_Luxo, grão e vinheta. Piano e cordas compostos por código (sem direitos autorais), com ducking.
   - Voz com tratamento leve. −14 LUFS.
   - Aguardando aprovação.
+- **30/12 – Fim de ano v2** (45,6 s, 1080p), pedidos do Ricardo: mais editado, filtro melhor para a noite, cenas de mais qualidade, trilha suave com ele falando, legenda dinâmica e fecho com logo oficial e efeito de fim de ano.
+  - Só os melhores trechos (12 cortes): "Final de mais um ano" → agradecer → altos e baixos → montanha-russa → perda da mãe → muito trabalho → lição do ano → "Sem o SIM de vocês" → 2027 e jornada → "Muito obrigado" (IMG_2787) → "Feliz 2027!".
+  - Imagem trabalhada direto do 4K, com redução de ruído noturno. Filtro "RA_Noite_Dourada": sombras azul-noite, luzes douradas, branco da camisa recuperado e neon azul da piscina suavizado. Brilho nas luzes da cidade, luz suave no rosto e vinheta.
+  - Câmera virtual segue o rosto: aberto, médio e fechado, alternando a cada corte, com assentamento suave. Light leak dourado na troca de local.
+  - Legenda dinâmica: 1 a 3 palavras, com palavras-chave em Cormorant itálico dourado. Em "perda da minha mãe" a legenda fica branca e sem animação.
+  - Sem imagens de apoio, só ele falando. Piano bem baixo com ducking.
+  - Final: céu noturno com fogos dourados, "Feliz 2027", logo oficial branca com brilho que atravessa e "Obrigado pela confiança".
+  - Aguardando aprovação.
