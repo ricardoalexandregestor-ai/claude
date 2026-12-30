@@ -118,3 +118,13 @@ atualizado: 2026-11-07
   - **22/12 — One Haus FINAL v7**: Ricardo não gostou da voz da v6 (tratamento agressivo demais, medido pelo Whisper como menos inteligível). Voz refeita mais natural: redução de ruído espectral leve + RNNoise em 1 passada misturado 60/40 com o original, sem gate; EQ suave (−2 dB em 250 Hz, +2 dB em 2,8 kHz, brilho leve) e compressor 2,5:1. Ruído nas pausas 12–15 dB abaixo da v5 e a melhor nota de inteligibilidade entre as versões. Aguardando aprovação.
   - **22/12 — One Haus FINAL v8**: Ricardo reprovou a voz da v7 ("horrível"). Voz refeita do áudio original com IA: modelo de realce de fala da Meta (denoiser master64) na faixa até 7 kHz + agudos naturais vindos da voz isolada pelo Demucs v4, liberados só quando ele fala. Melhor inteligibilidade até agora (Whisper −0,23 contra −0,32 do bruto); vento nas pausas de −32 para −70 dB. EQ e compressão leves para manter a voz dele. Adobe Enhance Speech não devolveu o resultado neste app, e o Magnific e o vidIQ estão sem créditos. Aguardando aprovação.
   - **23/12 — One Haus FINAL v9**: Ricardo aprovou a voz da v8 ("está ótimo"). Tirada a pausa de 0,2 s entre "consolidadas" e "do estado" (fica sobre o logo da construtora, sem rosto, então a boca não perde sincronia). O tempo foi devolvido no respiro depois de "estado", então o resto do vídeo e as legendas seguem no lugar. Aguardando aprovação.
+- **30/12 – Captação de fim de ano organizada** (126 vídeos em "Captação AJ"): pastas 1 – NEXUS ONE, 2 – O QUE CONSIDERAR, 3 – ORA LIVING, 4 – CLIENTE NÃO SABE O QUE QUER (não gravado), 5 – FIM DE ANO, 6 – LUCAS (Ricardo, bastidores, roteiros feitos na hora, apoio, 2º ângulo), 7 – ERROS, 8 – LIXEIRA. Roteiro em Doc em cada pasta, ★ no melhor take, renders e tabelas do Nexus One e book e tabela do ORA copiados, mapa "00 – LEIA". Os originais ficaram nas 5 pastas antigas, porque o conector não move arquivos de terceiros. ⚠ ORA: na gravação ele fala ~291 mil, o roteiro diz 240 mil e a tabela atual começa em R$ 289.440. Conferir antes de editar.
+- **30/12 – Vídeo "Fim de ano – Gratidão" v1** (Reels 66,6 s, 1080p), feito com o roteiro improvisado:
+  - Falas: abertura (2790), "montanha-russa / perda da mãe" (2791) e "lição + Feliz 2027" (2798), takes inteiros com zoom alternado por frase.
+  - Título "Obrigado, 2026" acima da cabeça e nome com CRECI no alto.
+  - Legenda karaokê dourada na faixa de baixo.
+  - Apoio só em 2 momentos: árvores e prédios em "muito trabalho" e praia em "um ano especial".
+  - "Feliz 2027" grande no fim e card marfim com a logo completa e "Obrigado pela confiança".
+  - LUT RA_Luxo, grão e vinheta. Piano e cordas compostos por código (sem direitos autorais), com ducking.
+  - Voz com tratamento leve. −14 LUFS.
+  - Aguardando aprovação.
