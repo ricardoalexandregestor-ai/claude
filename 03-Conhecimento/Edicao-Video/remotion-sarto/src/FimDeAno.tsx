@@ -27,11 +27,11 @@ export const SHOTS: Shot[] = [
 ];
 export const TOTAL = 1371;
 
-const Grade: React.FC = () => (
+export const Grade: React.FC = () => (
   <AbsoluteFill style={{background: 'radial-gradient(ellipse 85% 70% at 50% 45%, rgba(0,0,0,0) 55%, rgba(3,10,28,.55) 100%)'}} />
 );
 
-const Full: React.FC<{id: string; dur: number; vol: number}> = ({id, dur, vol}) => {
+export const Full: React.FC<{id: string; dur: number; vol: number}> = ({id, dur, vol}) => {
   const f = useCurrentFrame();
   const z = interpolate(f, [0, dur], [1.04, 1.12], {easing: ease});
   return (
@@ -42,7 +42,7 @@ const Full: React.FC<{id: string; dur: number; vol: number}> = ({id, dur, vol}) 
 };
 
 const WIN_TOP = 250, WIN_H = 1218;
-const Win: React.FC<{id: string; dur: number}> = ({id, dur}) => {
+export const Win: React.FC<{id: string; dur: number}> = ({id, dur}) => {
   const f = useCurrentFrame();
   const z = interpolate(f, [0, dur], [1.0, 1.05], {easing: ease});
   const src = staticFile(`clips/${id}.mp4`);
@@ -65,7 +65,7 @@ const Win: React.FC<{id: string; dur: number}> = ({id, dur}) => {
 };
 
 // legenda: frase inteira em areia, palavra falada em laranja
-const Caption: React.FC<{id: string}> = ({id}) => {
+export const Caption: React.FC<{id: string}> = ({id}) => {
   const f = useCurrentFrame();
   const t = f / 30;
   const W = (words as Record<string, [number, number, string][]>)[id] || [];
@@ -85,7 +85,7 @@ const Caption: React.FC<{id: string}> = ({id}) => {
   );
 };
 
-const Title: React.FC<{text: React.ReactNode; size?: number; top: number; from: number; to: number; italic?: boolean; color?: string; spacing?: string; font?: string; weight?: number}> =
+export const Title: React.FC<{text: React.ReactNode; size?: number; top: number; from: number; to: number; italic?: boolean; color?: string; spacing?: string; font?: string; weight?: number}> =
   ({text, size = 80, top, from, to, italic, color = C.creme, spacing = '0', font = 'Lora', weight = 400}) => {
   const f = useCurrentFrame();
   const o = fade(f, from, to, 18);
@@ -98,15 +98,15 @@ const Title: React.FC<{text: React.ReactNode; size?: number; top: number; from: 
   );
 };
 
-const Rule: React.FC<{top: number; from: number; to: number}> = ({top, from, to}) => {
+export const Rule: React.FC<{top: number; from: number; to: number}> = ({top, from, to}) => {
   const f = useCurrentFrame();
   const w = interpolate(f, [from, from + 24], [0, 140], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: ease});
   return <div style={{position: 'absolute', top, left: 540 - w / 2, width: w, height: 2, background: C.laranja, opacity: fade(f, from, to, 10)}} />;
 };
 
-const Dark: React.FC<{a: number}> = ({a}) => <AbsoluteFill style={{background: `linear-gradient(rgba(6,21,50,${a * .5}), rgba(6,21,50,${a}))`}} />;
+export const Dark: React.FC<{a: number}> = ({a}) => <AbsoluteFill style={{background: `linear-gradient(rgba(6,21,50,${a * .5}), rgba(6,21,50,${a}))`}} />;
 
-const Sfx: React.FC<{at: number; s: string; v?: number}> = ({at, s, v = 0.5}) => (
+export const Sfx: React.FC<{at: number; s: string; v?: number}> = ({at, s, v = 0.5}) => (
   <Sequence from={at} layout="none"><Audio src={staticFile(`sfx/${s}.wav`)} volume={v} /></Sequence>
 );
 
@@ -167,7 +167,7 @@ export const FimDeAno: React.FC = () => {
   );
 };
 
-const Logo: React.FC = () => {
+export const Logo: React.FC = () => {
   const f = useCurrentFrame();
   const o = interpolate(f, [0, 24], [0, 1], {extrapolateRight: 'clamp'});
   const s = interpolate(f, [0, 60], [0.94, 1], {extrapolateRight: 'clamp', easing: ease});
