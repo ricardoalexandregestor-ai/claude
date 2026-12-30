@@ -138,3 +138,7 @@ atualizado: 2026-11-07
   - Sem imagens de apoio, só ele falando. Piano bem baixo com ducking.
   - Final: céu noturno com fogos dourados, "Feliz 2027", logo oficial branca com brilho que atravessa e "Obrigado pela confiança".
   - Aguardando aprovação.
+- **30/12 – Fim de ano v3** (49,6 s): Ricardo definiu os vídeos base: IMG_2790, IMG_2780 e IMG_2798. Saíram a montanha-russa (2791) e o "Muito obrigado" (2787).
+  - Roteiro: "Final de mais um ano" → "não é de falar sobre empreendimento…" (2790) → "agradecer a você… pela confiança no meu trabalho" → "gratidão a Deus e a você, meu cliente" (2780) → lição do ano → SIM → 2027 e jornada → "nas suas aquisições… conquistas" → "Feliz 2027!" (2798).
+  - Mesmo estilo da v2. A legenda longa agora encolhe para caber na tela.
+  - O 2780 estava em "7 – ERROS" porque termina com erro no fim; o trecho até 25,6 s é bom.
