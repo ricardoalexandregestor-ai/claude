@@ -111,7 +111,7 @@ const Caption: React.FC<{id: string; y?: number}> = ({id, y = 1452}) => {
   );
 };
 // janela de luxo para os Reels dela
-const Win: React.FC<{id: string; d: number; label: string}> = ({id, d, label}) => {
+const Win: React.FC<{id: string; d: number; label?: string; cut?: number; cap?: boolean}> = ({id, d, label, cut = 99, cap = true}) => {
   const f = useCurrentFrame();
   const z = interpolate(f, [0, d], [1.0, 1.06], {...cl, easing: inout});
   const s = r(f, 0, 14, 0.96, 1);
@@ -124,10 +124,10 @@ const Win: React.FC<{id: string; d: number; label: string}> = ({id, d, label}) =
       <AbsoluteFill style={{background: 'linear-gradient(rgba(3,9,24,.7), rgba(6,21,50,.35) 35%, rgba(3,9,24,.9) 75%)'}} />
       <div style={{position: 'absolute', top: 330, left: 60, width: 960, height: 1083, borderRadius: 26, overflow: 'hidden', transform: `scale(${s})`,
         boxShadow: '0 50px 120px rgba(0,0,0,.65), 0 0 0 1.5px rgba(235,225,191,.55)'}}>
-        <OffthreadVideo src={v} volume={1} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${z})`}} />
+        <OffthreadVideo src={v} volume={(fr: number) => interpolate(fr / 30, [cut - 0.06, cut], [1, 0], cl)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${z})`}} />
       </div>
-      <Label t={label} />
-      <Caption id={id} />
+      {label && <Label t={label} />}
+      {cap && <Caption id={id} />}
     </AbsoluteFill>
   );
 };
@@ -138,8 +138,7 @@ const Aula: React.FC<{d: number}> = ({d}) => {
   return (
     <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 40%, ${C.navy}, ${C.deep} 75%)`}}>
       <AbsoluteFill style={{opacity: .22, filter: 'blur(40px)'}}><Img src={staticFile('fotos/aula_slide.jpg')} style={{width: '100%', height: '100%', objectFit: 'cover'}} /></AbsoluteFill>
-      <Label t="CAPÍTULO II · EM AULA" />
-      <div style={{position: 'absolute', top: 560, left: 40, width: 1000, transform: `scale(${s})`}}>
+            <div style={{position: 'absolute', top: 560, left: 40, width: 1000, transform: `scale(${s})`}}>
         <div style={{borderRadius: 22, overflow: 'hidden', boxShadow: '0 40px 90px rgba(0,0,0,.6), 0 0 0 1.5px rgba(235,225,191,.45)'}}>
           <Img src={staticFile('fotos/aula_slide.jpg')} style={{width: 1000, display: 'block', transform: `scale(${z})`}} />
         </div>
@@ -164,9 +163,8 @@ const Posts: React.FC<{d: number}> = ({d}) => {
     <AbsoluteFill style={{background: C.deep}}>
       <AbsoluteFill style={{filter: 'blur(30px) brightness(.45)', transform: 'scale(1.2)'}}><Img src={src('f/p33.jpg')} style={{width: '100%', height: '100%', objectFit: 'cover'}} /></AbsoluteFill>
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(11,36,87,.35), rgba(3,9,24,.9) 80%)'}} />
-      <Kicker t="CAPÍTULO III" f0={0} y={262} />
-      <Rule f0={6} y={312} w={120} />
-      <Line t="Bastidores" f0={6} y={334} size={72} italic />
+      <Line t="Bastidores" f0={0} y={290} size={76} italic />
+      <Rule f0={8} y={392} w={120} />
       {P.map(([id, x, rot], i) => {
         const a = i * bf(1) * 0.85;
         const y = r(f, a, a + 22, 900, 0); const o = r(f, a, a + 10, 0, 1);
@@ -206,9 +204,8 @@ const Thread: React.FC<{d: number}> = ({d}) => {
         return <AbsoluteFill key={b} style={{opacity: o, filter: 'blur(16px) brightness(.8)', transform: 'scale(1.12)'}}><Photo id={b} d={d} z0={1.05} z1={1.12} /></AbsoluteFill>;
       })}
       <AbsoluteFill style={{background: 'linear-gradient(rgba(3,9,24,.82), rgba(3,9,24,.55) 40%, rgba(3,9,24,.88))'}} />
-      <Kicker t="CAPÍTULO IV" f0={0} y={262} />
-      <Rule f0={6} y={312} w={120} />
-      <Line t="A voz dos alunos" f0={6} y={334} size={72} italic />
+      <Line t="A voz dos alunos" f0={0} y={290} size={76} italic />
+      <Rule f0={8} y={392} w={120} />
       <div style={{position: 'absolute', top: 520, left: 0, right: 0, height: 1000, overflow: 'hidden'}}>
         <div style={{position: 'absolute', top: 0, left: 70, right: 70, transform: `translateY(${-sc * 300}px)`}}>
           {MSG.map((m, i) => {
@@ -234,22 +231,27 @@ const Thread: React.FC<{d: number}> = ({d}) => {
 };
 const EndCard: React.FC<{d: number}> = ({d}) => {
   const f = useCurrentFrame();
-  const lo = r(f, 4, 30, 0, 1); const ls = r(f, 4, 40, 0.94, 1); const sweep = interpolate(f, [24, 60], [-500, 900], cl);
+  const lo = r(f, 2, 16, 0, 1);
+  const ls = interpolate(f, [2, 14, 22, 30], [0.72, 1.05, 0.99, 1], {...cl, easing: ease});
+  const pulse = 0.5 + 0.5 * Math.sin(f / 9);
+  const sweep = interpolate(f, [18, 54], [-60, 160], cl);
   return (
-    <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 42%, ${C.navy} 0%, ${C.deep} 62%, #02060f 100%)`}}>
-      <AbsoluteFill style={{mixBlendMode: 'screen', opacity: 0.55}}><Loop durationInFrames={180}><OffthreadVideo src={staticFile('fx/ouro.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} /></Loop></AbsoluteFill>
-      <div style={{position: 'absolute', top: 470, left: 540 - 270, width: 540, opacity: lo, transform: `scale(${ls})`}}>
-        <Img src={staticFile('img/logo_v_areia.png')} style={{width: 540, display: 'block'}} />
-        <div style={{position: 'absolute', inset: 0, background: `linear-gradient(100deg, transparent ${sweep / 9 + 40}%, rgba(255,255,255,.35) ${sweep / 9 + 46}%, transparent ${sweep / 9 + 52}%)`,
+    <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 38%, ${C.azul} 0%, ${C.navy} 34%, ${C.deep} 66%, #02060f 100%)`}}>
+      <AbsoluteFill style={{mixBlendMode: 'screen', opacity: 0.5}}><Loop durationInFrames={180}><OffthreadVideo src={staticFile('fx/ouro.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} /></Loop></AbsoluteFill>
+      <Fireworks />
+      <div style={{position: 'absolute', top: 300, left: 540 - 380, width: 760, opacity: lo, transform: `scale(${ls})`,
+        filter: `drop-shadow(0 0 ${30 + 30 * pulse}px rgba(236,102,8,${0.35 + 0.2 * pulse})) drop-shadow(0 20px 40px rgba(0,0,0,.5))`}}>
+        <Img src={staticFile('img/logo_v_areia.png')} style={{width: 760, display: 'block'}} />
+        <div style={{position: 'absolute', inset: 0, background: `linear-gradient(100deg, transparent ${sweep - 8}%, rgba(255,255,255,.55) ${sweep}%, transparent ${sweep + 8}%)`,
           WebkitMaskImage: `url(${staticFile('img/logo_v_areia.png')})`, WebkitMaskSize: '100% 100%', mixBlendMode: 'screen'}} />
       </div>
-      <Rule f0={34} y={1150} w={220} color={C.areia} />
-      <Line t="FELIZ 2027" f0={36} y={1190} size={74} font="Lora" weight={600} ls={0.16} />
-      <div style={{position: 'absolute', top: 1325, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: r(f, 50, 64, 0, 1), transform: `translateY(${r(f, 50, 70, 20, 0)}px)`}}>
-        <div style={{background: C.laranja, color: '#fff', fontFamily: 'Mont', fontWeight: 800, fontSize: 34, letterSpacing: '.3em', padding: '20px 44px 20px 56px', borderRadius: 60,
-          boxShadow: '0 16px 40px rgba(236,102,8,.35)'}}>TURMAS 2027</div>
+      <Rule f0={30} y={1200} w={240} color={C.areia} />
+      <Line t="FELIZ 2027" f0={30} y={1236} size={92} font="Lora" weight={600} ls={0.14} />
+      <div style={{position: 'absolute', top: 1390, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: r(f, 46, 60, 0, 1), transform: `translateY(${r(f, 46, 66, 20, 0)}px)`}}>
+        <div style={{background: C.laranja, color: '#fff', fontFamily: 'Mont', fontWeight: 800, fontSize: 36, letterSpacing: '.3em', padding: '22px 46px 22px 58px', borderRadius: 60,
+          boxShadow: '0 16px 40px rgba(236,102,8,.4)'}}>TURMAS 2027</div>
       </div>
-      <AbsoluteFill style={{background: '#000', opacity: r(f, d - 24, d, 0, 1, inout)}} />
+      <AbsoluteFill style={{background: '#000', opacity: r(f, d - 20, d, 0, 1, inout)}} />
     </AbsoluteFill>
   );
 };
@@ -274,6 +276,78 @@ const Bars: React.FC<{lb: (f: number) => number}> = ({lb}) => {
   </>);
 };
 
+// "TEM MAIS." batendo no impacto: entra grande e assenta, sem desfoque
+const Punch: React.FC<{t: string; y: number}> = ({t, y}) => {
+  const f = useCurrentFrame();
+  const s = interpolate(f, [0, 5, 10], [1.35, 0.97, 1], cl);
+  const o = interpolate(f, [0, 2], [0, 1], cl);
+  const glow = interpolate(f, [0, 20], [1, 0.35], cl);
+  return (
+    <div style={{position: 'absolute', top: y, left: 0, right: 0, textAlign: 'center', fontFamily: 'Mont', fontWeight: 800, fontSize: 160, letterSpacing: '.04em',
+      color: C.laranja, opacity: o, transform: `scale(${s})`, textShadow: `0 0 ${60 * glow}px rgba(236,102,8,${0.8 * glow}), 0 6px 30px rgba(0,0,0,.6)`}}>{t}</div>
+  );
+};
+// os Reels mais vistos dela, como cartões de post
+const ReelCards: React.FC<{d: number}> = ({d}) => {
+  const f = useCurrentFrame();
+  const K = [['K1', 0, -1], ['K2', 1, 1], ['K3', 2, -1], ['K4', 3, 1]] as const;
+  return (
+    <AbsoluteFill style={{background: C.deep}}>
+      <AbsoluteFill style={{filter: 'blur(36px) brightness(.4)', transform: 'scale(1.3)'}}>
+        <OffthreadVideo src={src(f < bf(2) ? 'c/K1.mp4' : 'c/K3.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+      </AbsoluteFill>
+      {K.map(([id, k, side]) => {
+        const a = bf(k); const pair = k < 2 ? 0 : 1; const vis = pair === 0 ? f < bf(2) + 4 : f >= bf(2) - 2;
+        if (!vis) return null;
+        const x = r(f, a - 2, a + 12, side * 700, 0); const o = r(f, a - 2, a + 6, 0, 1);
+        const out = pair === 0 ? r(f, bf(2) - 4, bf(2) + 4, 1, 0) : 1;
+        return (
+          <div key={id} style={{position: 'absolute', top: 300, left: side < 0 ? 40 : 550, width: 490, height: 871, borderRadius: 30, overflow: 'hidden',
+            opacity: o * out, transform: `translateX(${x}px) rotate(${side * 2}deg)`, boxShadow: '0 40px 90px rgba(0,0,0,.6), 0 0 0 1.5px rgba(235,225,191,.5)'}}>
+            <Sequence from={a - 2} layout="none"><OffthreadVideo src={src(`c/${id}.mp4`)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} /></Sequence>
+          </div>
+        );
+      })}
+      <Line t="Novas turmas." f0={4} f1={bf(2) + 2} y={1300} size={86} italic />
+      <Line t="Novos rumos." f0={bf(2) + 4} y={1300} size={86} italic color={C.areia} />
+    </AbsoluteFill>
+  );
+};
+// fogos de ano novo desenhados quadro a quadro
+const BURSTS = [
+  {t: 28, x: 300, y: 380, c: '#F2C46D'}, {t: 40, x: 800, y: 300, c: '#EC6608'}, {t: 52, x: 540, y: 220, c: '#FBF7EC'},
+  {t: 66, x: 180, y: 640, c: '#EC6608'}, {t: 78, x: 900, y: 600, c: '#F2C46D'}, {t: 92, x: 420, y: 300, c: '#EBE1BF'},
+  {t: 106, x: 720, y: 420, c: '#EC6608'}, {t: 122, x: 260, y: 260, c: '#F2C46D'}, {t: 136, x: 860, y: 280, c: '#FBF7EC'},
+  {t: 150, x: 540, y: 360, c: '#F2C46D'},
+];
+const rnd = (i: number) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const Fireworks: React.FC = () => {
+  const f = useCurrentFrame();
+  const els: React.ReactNode[] = [];
+  BURSTS.forEach((b, bi) => {
+    const lt = f - b.t;
+    // rastro de subida
+    if (lt > -18 && lt < 0) {
+      const p = (lt + 18) / 18; const yy = 1700 - (1700 - b.y) * (1 - Math.pow(1 - p, 2));
+      els.push(<circle key={`r${bi}`} cx={b.x} cy={yy} r={4} fill={b.c} opacity={0.9} />);
+      els.push(<circle key={`rg${bi}`} cx={b.x} cy={yy + 18} r={2.5} fill={b.c} opacity={0.4} />);
+    }
+    if (lt < 0 || lt > 70) return;
+    const N = 84;
+    if (lt < 6) els.push(<circle key={`c${bi}`} cx={b.x} cy={b.y} r={30 + lt * 14} fill={b.c} opacity={(1 - lt / 6) * 0.35} />);
+    for (let i = 0; i < N; i++) {
+      const ang = (i / N) * Math.PI * 2 + rnd(bi * 99 + i) * 0.2; const sp = 9 + rnd(bi * 7 + i) * 5;
+      for (let k = 0; k < 4; k++) {
+        const tt = Math.max(0, lt - k * 1.6);
+        const dist = sp * 30 * (1 - Math.exp(-tt / 12));
+        const x = b.x + Math.cos(ang) * dist; const y = b.y + Math.sin(ang) * dist + 0.045 * tt * tt;
+        const life = 1 - lt / 70; const tw = 0.6 + 0.4 * Math.sin(lt * 0.9 + i);
+        els.push(<circle key={`${bi}-${i}-${k}`} cx={x} cy={y} r={(5.2 - k * 1.0) * (0.6 + life * 0.6)} fill={k === 0 ? '#fff' : b.c} opacity={Math.max(0, life * tw * (1 - k * 0.22))} />);
+      }
+    }
+  });
+  return <svg width={1080} height={1920} style={{position: 'absolute', inset: 0, mixBlendMode: 'screen', filter: 'drop-shadow(0 0 6px rgba(242,196,109,.9))'}}>{els}</svg>;
+};
 type Sh = {a: number; b: number; el: (d: number) => React.ReactNode};
 const SH: Sh[] = [
   // PRÓLOGO
@@ -282,19 +356,19 @@ const SH: Sh[] = [
   {a: 4, b: 8, el: d => <><Clip id="A2" d={d} vol={0.15} /><Veil from={40} k={.75} />
     <Kicker t="UM ANO A BORDO" f0={6} y={1150} /><Line t="uma retrospectiva" f0={14} y={1196} size={62} italic color={C.areia} /></>},
   // I · A BORDO
-  {a: 8, b: 10, el: d => <><Photo id="p17" d={d} pos="50% 30%" z0={1.1} z1={1.02} /><Veil /><Chapter n="I" t="A bordo" f0={4} /></>},
-  {a: 10, b: 14, el: d => <><Clip id="R1" d={d} vol={0.25} z0={1.08} z1={1.0} /><Veil /><Chapter n="I" t="A bordo" f0={-bf(2) + 4} /></>},
+  {a: 8, b: 10, el: d => <><Photo id="p17" d={d} pos="50% 30%" z0={1.1} z1={1.02} /><Veil /></>},
+  {a: 10, b: 14, el: d => <><Clip id="R1" d={d} vol={0.25} z0={1.08} z1={1.0} /><Veil from={60} k={.5} /></>},
   {a: 14, b: 16, el: d => <Photo id="p15" d={d} pos="50% 30%" x0={-20} x1={20} />},
   {a: 16, b: 18, el: d => <><Photo id="p20" d={d} pos="40% 40%" /><Veil /><Line t="Antes da sala de aula," f0={4} y={1420} size={64} /></>},
   {a: 18, b: 20, el: d => <><Photo id="p19" d={d} pos="50% 30%" z0={1.12} z1={1.04} /><Veil /><Line t="Antes da sala de aula," f0={-60} y={1420} size={64} /><Line t="12 anos no mar." f0={2} y={1500} size={72} italic color={C.areia} /></>},
   {a: 20, b: 22, el: d => <><Photo id="p21" d={d} pos="50% 30%" /><Veil /><Line t="Hoje, ela ensina o inglês" f0={4} y={1420} size={60} /></>},
   {a: 22, b: 24, el: d => <><Photo id="p14" d={d} pos="50% 25%" z0={1.1} z1={1.02} /><Veil /><Line t="Hoje, ela ensina o inglês" f0={-60} y={1420} size={60} /><Line t="que se fala a bordo." f0={2} y={1496} size={66} italic color={C.areia} /></>},
   // II · EM AULA
-  {a: 24, b: 28, el: d => <Win id="D" d={d} label="CAPÍTULO II · EM AULA" />},
-  {a: 28, b: 34, el: d => <Win id="B" d={d} label="CAPÍTULO II · EM AULA" />},
-  {a: 34, b: 37, el: d => <Win id="E" d={d} label="CAPÍTULO II · EM AULA" />},
-  {a: 37, b: 40, el: d => <Aula d={d} />},
-  {a: 40, b: 44, el: d => <Win id="F" d={d} label="CAPÍTULO II · EM AULA" />},
+  {a: 24, b: 28, el: d => <Win id="D" d={d} cut={3.12} />},
+  {a: 28, b: 33, el: d => <Win id="B" d={d} cut={3.93} />},
+  {a: 33, b: 36.25, el: d => <Win id="E" d={d} />},
+  {a: 36.25, b: 40, el: d => <Aula d={d} />},
+  {a: 40, b: 44, el: d => <Win id="F" d={d} />},
   // III · BASTIDORES
   {a: 44, b: 48, el: d => <Posts d={d} />},
   {a: 48, b: 50, el: d => <><Clip id="C2" d={d} z0={1.12} z1={1.02} /><Veil /><Line t="Cada aula," f0={4} y={1430} size={70} /></>},
@@ -305,23 +379,20 @@ const SH: Sh[] = [
   {a: 64, b: 68, el: d => <><Photo id="p02" d={d} pos="50% 22%" z0={1.04} z1={1.14} /><Veil from={46} />
     <AbsoluteFill style={{mixBlendMode: 'screen', opacity: .45}}><OffthreadVideo src={staticFile('fx/bokeh.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} /></AbsoluteFill>
     <Line t="Obrigada." f0={8} y={1330} size={140} italic /><Kicker t="POR EMBARCAR COM A GENTE" f0={30} y={1520} /></>},
-  {a: 68, b: 72, el: d => <><Photo id="p33" d={d} pos="50% 25%" z0={1.0} z1={1.1} dim={0} dimTo={.6} /><Veil from={46} />
-    <Line t="2026 foi só o começo." f0={6} f1={d - 6} y={1400} size={70} italic /></>},
-  // V · 2027
+  {a: 68, b: 72, el: d => <><Photo id="p33" d={d} pos="50% 25%" z0={1.0} z1={1.1} dim={0} dimTo={1} /><Veil from={46} />
+    <Line t="2026 foi só o começo." f0={6} f1={bf(2.4)} y={1400} size={70} italic />
+    <Line t="Em 2027," f0={bf(2.6)} y={720} size={104} italic /></>},
   {a: 72, b: 76, el: d => <><Clip id="M" d={d} vol={0.1} dim={.45} /><Veil from={20} k={.7} />
-    <Kicker t="CAPÍTULO V" f0={0} y={640} /><Line t="Em 2027," f0={4} y={720} size={96} italic /><Line t="TEM MAIS." f0={bf(2)} y={850} size={150} font="Mont" weight={800} color={C.laranja} ls={0.04} /></>},
-  {a: 76, b: 77, el: d => <><Photo id="p01" d={d} pos="50% 20%" z0={1.16} z1={1.08} /><Veil /><Line t="Novas turmas." f0={2} y={1440} size={84} italic /></>},
-  {a: 77, b: 78, el: d => <><Photo id="p27" d={d} pos="50% 20%" z0={1.16} z1={1.08} /><Veil /><Line t="Novas turmas." f0={-60} y={1440} size={84} italic /></>},
-  {a: 78, b: 79, el: d => <><Photo id="p31" d={d} pos="50% 20%" z0={1.16} z1={1.08} /><Veil /><Line t="Novos rumos." f0={2} y={1440} size={84} italic color={C.areia} /></>},
-  {a: 79, b: 80, el: d => <><Photo id="p44" d={d} pos="50% 20%" z0={1.16} z1={1.08} /><Veil /><Line t="Novos rumos." f0={-60} y={1440} size={84} italic color={C.areia} /></>},
-  {a: 80, b: 84, el: d => <><Photo id="p47" d={d} pos="50% 22%" z0={1.02} z1={1.12} /><Veil from={46} />
-    <Line t="E você," f0={6} y={1360} size={80} /><Line t="a bordo com a gente." f0={18} y={1450} size={80} italic color={C.areia} /></>},
+    <Line t="Em 2027," f0={-60} y={720} size={104} italic /><Punch t="TEM MAIS." y={860} /></>},
+  {a: 76, b: 80, el: d => <ReelCards d={d} />},
+  {a: 80, b: 84, el: d => <><Win id="N" d={d} cap={false} />
+    <Line t="E você," f0={6} y={1450} size={74} /><Line t="a bordo com a gente." f0={18} y={1536} size={70} italic color={C.areia} /></>},
 ];
-export const R3END = bf(88) + 60;
+export const R3END = bf(88) + 120;
 export const R3TOTAL = R3END;
-const VOICE: [number, number][] = [[24, 34], [34, 37], [40, 44]];
-const LEAKS: [number, number][] = [[4, 1], [8, 2], [24, 3], [44, 4], [52, 2], [64, 1], [72, 3], [84, 4]];
-const FLASH = [8, 24, 44, 52, 72, 76, 77, 78, 79, 80];
+const VOICE: [number, number][] = [[24, 36.25], [40, 44]];
+const LEAKS: [number, number][] = [[4, 1], [8, 2], [24, 3], [44, 4], [52, 2], [64, 1], [72.2, 3]];
+const FLASH = [8, 24, 44, 52, 72, 76, 80];
 
 export const Retro3: React.FC = () => {
   const f = useCurrentFrame();
@@ -350,8 +421,9 @@ export const Retro3: React.FC = () => {
       <Sequence from={bf(44) - 6}><Audio src={staticFile('sfx/whoosh-air-swish-compact-01.wav')} volume={0.3} /></Sequence>
       {[0, 1, 2, 3].map(i => <Sequence key={'pw' + i} from={bf(44) + Math.round(i * bf(1) * 0.85)}><Audio src={staticFile('sfx/whoosh-short-low-01.wav')} volume={0.18} /></Sequence>)}
       {MSG.map((m, i) => <Sequence key={'m' + i} from={bf(52) + bf(m.at)}><Audio src={staticFile('sfx/ding-text-message-chime-01.wav')} volume={0.16} /></Sequence>)}
-      <Sequence from={bf(74)}><Audio src={staticFile('sfx/impacto_seco.wav')} volume={0.55} /></Sequence>
+      <Sequence from={bf(72)}><Audio src={staticFile('sfx/impacto_seco.wav')} volume={0.6} /></Sequence>
       {[76, 77, 78, 79].map(b => <Sequence key={'s' + b} from={bf(b) - 4}><Audio src={staticFile('sfx/whoosh-air-swish-compact-01.wav')} volume={0.16} /></Sequence>)}
+      {BURSTS.map((b, i) => <Sequence key={'fw' + i} from={bf(84) + b.t - 18}><Audio src={src('fogo.wav')} volume={0.22 + (i % 3) * 0.05} /></Sequence>)}
       <Sequence from={bf(84) + 20}><Audio src={staticFile('sfx/brilho_shimmer.wav')} volume={0.35} /></Sequence>
     </AbsoluteFill>
   );
