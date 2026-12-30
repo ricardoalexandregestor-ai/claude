@@ -111,9 +111,10 @@ const Caption: React.FC<{id: string; y?: number}> = ({id, y = 1452}) => {
   );
 };
 // janela de luxo para os Reels dela
-const Win: React.FC<{id: string; d: number; label?: string; cut?: number; cap?: boolean}> = ({id, d, label, cut = 99, cap = true}) => {
+const Win: React.FC<{id: string; d: number; label?: string; cut?: number; cap?: boolean; punch?: number[]}> = ({id, d, label, cut = 99, cap = true, punch = []}) => {
   const f = useCurrentFrame();
-  const z = interpolate(f, [0, d], [1.0, 1.06], {...cl, easing: inout});
+  const np = punch.filter(t => f / 30 >= t).length;
+  const z = interpolate(f, [0, d], [1.0, 1.06], {...cl, easing: inout}) * (np % 2 === 1 ? 1.16 : 1);
   const s = r(f, 0, 14, 0.96, 1);
   const v = src(`c/${id}.mp4`);
   return (
@@ -190,7 +191,7 @@ const MSG = [
 ];
 const Thread: React.FC<{d: number}> = ({d}) => {
   const f = useCurrentFrame();
-  const BG = ['p34', 'p46', 'p38'];
+  const BG = ['p06', 'p46', 'p38'];
   const shown = MSG.filter(m => f >= bf(m.at));
   // rolagem: mantém as últimas 3 mensagens visíveis
   const scrollTo = Math.max(0, shown.length - 3);
@@ -365,7 +366,7 @@ const SH: Sh[] = [
   {a: 22, b: 24, el: d => <><Photo id="p14" d={d} pos="50% 25%" z0={1.1} z1={1.02} /><Veil /><Line t="Hoje, ela ensina o inglês" f0={-60} y={1420} size={60} /><Line t="que se fala a bordo." f0={2} y={1496} size={66} italic color={C.areia} /></>},
   // II · EM AULA
   {a: 24, b: 28, el: d => <Win id="D" d={d} cut={3.12} />},
-  {a: 28, b: 33, el: d => <Win id="B" d={d} cut={3.93} />},
+  {a: 28, b: 33, el: d => <Win id="B" d={d} cut={3.93} punch={[1.767, 2.267]} />},
   {a: 33, b: 36.25, el: d => <Win id="E" d={d} />},
   {a: 36.25, b: 40, el: d => <Aula d={d} />},
   {a: 40, b: 44, el: d => <Win id="F" d={d} />},
@@ -379,7 +380,7 @@ const SH: Sh[] = [
   {a: 64, b: 68, el: d => <><Photo id="p02" d={d} pos="50% 22%" z0={1.04} z1={1.14} /><Veil from={46} />
     <AbsoluteFill style={{mixBlendMode: 'screen', opacity: .45}}><OffthreadVideo src={staticFile('fx/bokeh.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} /></AbsoluteFill>
     <Line t="Obrigada." f0={8} y={1330} size={140} italic /><Kicker t="POR EMBARCAR COM A GENTE" f0={30} y={1520} /></>},
-  {a: 68, b: 72, el: d => <><Photo id="p33" d={d} pos="50% 25%" z0={1.0} z1={1.1} dim={0} dimTo={1} /><Veil from={46} />
+  {a: 68, b: 72, el: d => <><Photo id="p34" d={d} pos="50% 18%" z0={1.0} z1={1.1} dim={0} dimTo={1} /><Veil from={46} />
     <Line t="2026 foi só o começo." f0={6} f1={bf(2.4)} y={1400} size={70} italic />
     <Line t="Em 2027," f0={bf(2.6)} y={720} size={104} italic /></>},
   {a: 72, b: 76, el: d => <><Clip id="M" d={d} vol={0.1} dim={.45} /><Veil from={20} k={.7} />

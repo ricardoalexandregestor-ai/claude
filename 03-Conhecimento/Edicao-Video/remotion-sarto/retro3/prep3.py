@@ -3,7 +3,7 @@ S='/tmp/claude-0/s/360821394362/scratchpad/'; O=S+'rv/public/r3/'
 G=open(S+'r3/grade2.txt').read().strip()
 import os; os.makedirs(O+'f',exist_ok=True); os.makedirs(O+'c',exist_ok=True)
 def run(a): subprocess.run(['ffmpeg','-v','error','-y']+a,check=True)
-FOT=['p02','p14','p15','p16','p17','p18','p19','p20','p21','p27','p31','p33','p34','p38','p44','p46','p47','p01','p03','p26','p09']
+FOT=['p02','p06','p14','p15','p16','p17','p18','p19','p20','p21','p27','p31','p33','p34','p38','p44','p46','p47','p01','p03','p26','p09']
 POST=['p22','p23','p24','p25']
 if 'f' in sys.argv:
     for p in FOT:
