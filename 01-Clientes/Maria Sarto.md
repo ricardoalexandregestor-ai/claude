@@ -72,3 +72,5 @@ Seis perguntas viram um **score de 0 a 100**, calculado sozinho pelo banco:
    "LeadQualificado" (score ≥ 60) e "Purchase" (matrícula) pela Conversions API com o `ctwa_clid`.
    Aí a campanha passa a buscar quem matricula.
 6. Teste de 14 dias quando voltar a anunciar: comparar % de leads quentes e matrículas por campanha.
+
+- 30/12: vídeo de fim de ano v2 em Remotion entregue (voz real dos Reels, sem trilha). Versão emocionante com narração IA aguardando créditos.
