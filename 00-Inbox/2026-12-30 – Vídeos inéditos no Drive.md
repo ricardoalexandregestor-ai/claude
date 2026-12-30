@@ -27,6 +27,15 @@ Contei por nome, quantidade e tamanho — os vídeos ainda não foram assistidos
 | 8 | **Drone 31/10** + celular | Org depois | 70 | triar (pode ser do Vicenzo/AJ) |
 | 9 | **Celular 22/12** | Organizar | 75 | triar (sem nome) |
 
+### Conferido no Instagram (30/12, 18 Reels desde dez/2025)
+- Captação Vd1 = Reels 07/06 ("Antes de rodar qualquer anúncio, eu olho 3 coisas") — **postado**.
+- Captação Vd2 = "não sou mais gestor de tráfego, hoje sou estrategista" (Reels 09/04) — **postado**.
+- Captação Vd3 = Reels 06/05 ("Seu negócio está pronto pra tráfego?") — **postado**.
+- Meus Videos extras = chamadas de WhatsApp/serviços (Reels 26/04 e 29/04, retrospectiva) — **postado**.
+- Barco/retrospectiva = Reels 09/12 — **postado**.
+- Gravação SET (ago/2025) — **não aparece no perfil**, mas a mensagem é antiga (gestor de tráfego); serve como "antes" e erros de gravação.
+- Sobra de material inédito de fala: só os **erros de gravação** (SET 2025, "Bota o novo" do Vd1, takes repetidos).
+
 ## Clientes (cada um na conversa própria)
 - **Antônio Júnior** — inéditos certos: Gravação Dez/2026 Roteiro 1 (Importância do corretor), 3 (ORA, locução no carro), 4 (Erros);
   Captação AJ de 30/12: AJ Dec, Aj fim de ano, Comprar imóveis JP, Nexus, VD cel Lucas (5). Captações antigas (One Haus, Armorial, VD casa, VD1/2/4): confirmar se já publicadas.
