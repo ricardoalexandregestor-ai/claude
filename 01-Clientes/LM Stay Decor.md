@@ -192,6 +192,7 @@ atualizado: 2026-12-18
 - 2026-12-24 — **Stories de Natal (4 versões, 9:16 em 8K 4320x7680)**: as mesmas 4 artes do feed adaptadas para stories, respeitando as áreas seguras. A foto da equipe foi ampliada localmente (Lanczos e nitidez), sem IA. Entregue no chat.
 - 2026-12-28 — **Post de Ano Novo (feed 4:5, 4320x5400)**: no estilo creme e dourado do Natal, mas com layout editorial novo: logo no canto, "Feliz Ano Novo" alinhado à esquerda, fogos dourados em traço fino, "2027" gigante em dourado na base. Mensagem "Que 2027 traga novos começos, casas cheias e muitas conquistas." Entregue no chat.
 - 2026-12-28 — **Stories de Ano Novo, versão "meia-noite" (9:16, 4320x7680)**: layout novo, com fundo chocolate, relógio dourado marcando meia-noite, fogos em traço fino, "À meia-noite, um novo capítulo", "Feliz Ano Novo" e 2027 espaçado. Entregue no chat.
+- 2026-12-31 — **Stories de Ano Novo (meia-noite) ajustado**: tirada a assinatura "Equipe LM Stay Decor" e logo LM maior (172 px na base 1080). 8K no chat.
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
 - 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
