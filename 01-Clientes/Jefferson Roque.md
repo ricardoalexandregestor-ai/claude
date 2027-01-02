@@ -80,15 +80,16 @@ atualizado: 2026-12-21
   e fachada/acesso atrás da logo no final; selo "Imagens ilustrativas" em todo render. Entregue no chat; aguardando aprovação (só então sobe no Drive privado).
   Script `maquete_resort_v2.py` + `falas_maquete_resort.json` no kit privado. Planta humanizada do pavimento inteiro não serve no vertical (fica ilegível).
 
-## Inventário das gravações (02/01/2027)
-Pasta compartilhada `1K9mbFev…`: VD 1, VD2, VD extra, Vd3, Maquete, Erros (+ Erros 2), Bastidor (+ LM, que é da LM Stay Decor).
-- **Já editado**: Vd3 + Maquete → Reels "Vicenzo Residencial" e "Resort no Cabo Branco"; Erros + Bastidor → "Erros de gravação".
-- **Falta editar (4 Reels)**:
-  1. **"Cabo Branco" na orla** (VD 1): 0309 visual, 0310 morar e investir, 0313 opção ideal, 0318/0320 Lisieux (qualidade de vida), 0322 projeto exclusivo,
-     DJI_105831 (2 e 3 quartos), DJI_110018 (tabela), 0330 CTA da dupla. Dá para reforçar com os bons takes que estão na pasta Erros (0307, 0308, 0312, 0319, 0321, 0335).
-  2. **Dupla, take único** (VD 1/VD2 0336, 25 s): "Sabe qual é a melhor parte de morar no Cabo Branco?" → Reels curto com b-roll.
-  3. **"Paraíso na sua porta"** (VD extra 0339 + gancho 0338): Jefferson na praia com coco, preço e CTA.
-  4. **"Por que o Cabo Branco valoriza"** (VD extra 0346 Lisieux + 0347 Jefferson "concordo com a Lisie").
-  - Opcional: versão solo do Jefferson no stand com os takes bons de Erros 2 (0374/DJI_124536, 0389, 0391, 0405).
+## Inventário das gravações (revisado em 02/01/2027, conferido no Instagram @jeffersonroque_corretor)
+Pasta compartilhada `1K9mbFev…`: VD 1, VD2, VD extra, Vd3, Maquete, Erros (+ Erros 2), Bastidor, LM.
+- **Já publicados**:
+  - 24/11: "Não perca tempo, marque sua visita já!" (87 s) = **VD 1** inteiro (0309, 0310, 0320, 0313, DJI_105831, 0322, DJI_110018, 0330).
+  - 27/11: "Fala comigo" (57 s) = **VD extra** (0339 Jefferson + 0346 Lisieux).
+  - 17/12: Reels "Vicenzo Residencial" (Vd3). 21/12: "Erros de gravação" (Erros + Bastidor). 30/12: "Resort no Cabo Branco" (Vd3 + Maquete, v1).
+- **Sobras sem uso** (não dão vídeo próprio): 0336 (VD 1/VD2, mesmo roteiro do de 27/11), 0338 e 0347 (VD extra), takes bons na pasta Erros.
+- **Falta editar (2, só da Lisieux, pasta LM)**:
+  1. **0340 (26 s)**: Lisieux se apresenta como corretora ("venda, locação por temporada, locação convencional, mobília… eu e meu esposo somos corretores").
+  2. **0343 (21 s)**: "A LM surge com a ideia de solucionar…" (administração + mobília). 0341 e 0342 são tentativas cortadas do mesmo texto.
+  Nenhum dos dois saiu nos Reels da LM (20, 22, 23 e 29/12).
 - **Organização**: duplicados em Vd3 (0392×4, 0390/0396/0400/0402/0403 ×2), Maquete (0398×2), 0336 em VD 1 e VD2, 0305/0344 em Bastidor e Erros;
-  takes bons misturados com erros na pasta Erros; Bastidor mistura brutos com 2 vídeos já editados (ACFBF380, CF47CDBC). O conector não pode mover esses arquivos.
+  takes bons misturados com erros na pasta Erros; Bastidor tem 2 vídeos já editados (ACFBF380, CF47CDBC) junto dos brutos. O conector não pode mover esses arquivos.
