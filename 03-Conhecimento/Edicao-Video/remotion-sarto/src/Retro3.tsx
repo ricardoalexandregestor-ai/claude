@@ -249,8 +249,8 @@ const EndCard: React.FC<{d: number}> = ({d}) => {
       <Rule f0={30} y={1200} w={240} color={C.areia} />
       <Line t="FELIZ 2027" f0={30} y={1236} size={92} font="Lora" weight={600} ls={0.14} />
       <div style={{position: 'absolute', top: 1390, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: r(f, 46, 60, 0, 1), transform: `translateY(${r(f, 46, 66, 20, 0)}px)`}}>
-        <div style={{background: C.laranja, color: '#fff', fontFamily: 'Mont', fontWeight: 800, fontSize: 36, letterSpacing: '.3em', padding: '22px 46px 22px 58px', borderRadius: 60,
-          boxShadow: '0 16px 40px rgba(236,102,8,.4)'}}>TURMAS 2027</div>
+        <div style={{background: C.laranja, color: '#fff', fontFamily: 'Mont', fontWeight: 800, fontSize: 32, letterSpacing: '.2em', padding: '22px 40px 22px 48px', borderRadius: 60,
+          boxShadow: '0 16px 40px rgba(236,102,8,.4)'}}>NOVAS TURMAS EM BREVE</div>
       </div>
       <AbsoluteFill style={{background: '#000', opacity: r(f, d - 20, d, 0, 1, inout)}} />
     </AbsoluteFill>
@@ -309,8 +309,8 @@ const ReelCards: React.FC<{d: number}> = ({d}) => {
           </div>
         );
       })}
-      <Line t="Novas turmas." f0={4} f1={bf(2) + 2} y={1300} size={86} italic />
-      <Line t="Novos rumos." f0={bf(2) + 4} y={1300} size={86} italic color={C.areia} />
+      <Line t="Novas turmas" f0={4} f1={bf(2) + 2} y={1300} size={86} italic />
+      <Line t="vêm aí." f0={bf(2) + 4} y={1300} size={86} italic color={C.areia} />
     </AbsoluteFill>
   );
 };
@@ -366,8 +366,8 @@ const SH: Sh[] = [
   {a: 22, b: 24, el: d => <><Photo id="p14" d={d} pos="50% 25%" z0={1.1} z1={1.02} /><Veil /><Line t="Hoje, ela ensina o inglês" f0={-60} y={1420} size={60} /><Line t="que se fala a bordo." f0={2} y={1496} size={66} italic color={C.areia} /></>},
   // II · EM AULA
   {a: 24, b: 28, el: d => <Win id="D" d={d} cut={3.12} />},
-  {a: 28, b: 33, el: d => <Win id="B" d={d} cut={3.93} punch={[1.767, 2.267]} />},
-  {a: 33, b: 36.25, el: d => <Win id="E" d={d} />},
+  {a: 28, b: 33.5, el: d => <Win id="B" d={d} cut={4.32} punch={[1.767, 2.267]} />},
+  {a: 33.5, b: 36.25, el: d => <Win id="E" d={d} cut={2.2} />},
   {a: 36.25, b: 40, el: d => <Aula d={d} />},
   {a: 40, b: 44, el: d => <Win id="F" d={d} />},
   // III · BASTIDORES
@@ -379,15 +379,15 @@ const SH: Sh[] = [
   // GRATIDÃO
   {a: 64, b: 68, el: d => <><Photo id="p02" d={d} pos="50% 22%" z0={1.04} z1={1.14} /><Veil from={46} />
     <AbsoluteFill style={{mixBlendMode: 'screen', opacity: .45}}><OffthreadVideo src={staticFile('fx/bokeh.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} /></AbsoluteFill>
-    <Line t="Obrigada." f0={8} y={1330} size={140} italic /><Kicker t="POR EMBARCAR COM A GENTE" f0={30} y={1520} /></>},
+    <Line t="Obrigada, 2026." f0={8} y={1340} size={116} italic /><Kicker t="POR EMBARCAR COM A GENTE" f0={30} y={1520} /></>},
   {a: 68, b: 72, el: d => <><Photo id="p34" d={d} pos="50% 18%" z0={1.0} z1={1.1} dim={0} dimTo={1} /><Veil from={46} />
     <Line t="2026 foi só o começo." f0={6} f1={bf(2.4)} y={1400} size={70} italic />
-    <Line t="Em 2027," f0={bf(2.6)} y={720} size={104} italic /></>},
+    <Line t="2027 já começou," f0={bf(2.6)} y={720} size={96} italic /></>},
   {a: 72, b: 76, el: d => <><Clip id="M" d={d} vol={0.1} dim={.45} /><Veil from={20} k={.7} />
-    <Line t="Em 2027," f0={-60} y={720} size={104} italic /><Punch t="TEM MAIS." y={860} /></>},
+    <Line t="2027 já começou," f0={-60} y={720} size={96} italic /><Punch t="COM TUDO." y={860} /></>},
   {a: 76, b: 80, el: d => <ReelCards d={d} />},
   {a: 80, b: 84, el: d => <><Win id="N" d={d} cap={false} />
-    <Line t="E você," f0={6} y={1450} size={74} /><Line t="a bordo com a gente." f0={18} y={1536} size={70} italic color={C.areia} /></>},
+    <Line t="Aguarde:" f0={6} y={1450} size={74} /><Line t="um ano de realizações." f0={18} y={1536} size={70} italic color={C.areia} /></>},
 ];
 export const R3END = bf(88) + 120;
 export const R3TOTAL = R3END;
