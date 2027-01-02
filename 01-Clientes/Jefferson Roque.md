@@ -93,3 +93,9 @@ Pasta compartilhada `1K9mbFev…`: VD 1, VD2, VD extra, Vd3, Maquete, Erros (+ E
   Nenhum dos dois saiu nos Reels da LM (20, 22, 23 e 29/12).
 - **Organização**: duplicados em Vd3 (0392×4, 0390/0396/0400/0402/0403 ×2), Maquete (0398×2), 0336 em VD 1 e VD2, 0305/0344 em Bastidor e Erros;
   takes bons misturados com erros na pasta Erros; Bastidor tem 2 vídeos já editados (ACFBF380, CF47CDBC) junto dos brutos. O conector não pode mover esses arquivos.
+- 2027-01-02 — 2 vídeos da Lisieux (pasta LM: 0340 apresentação como corretora, 0343 "A LM surge…") **repassados à conversa "Edição LM Stay Decor"**.
+- 2027-01-02 — **2 Reels novos com as sobras** (entregues no chat; aguardando aprovação):
+  1. **"Por que o Cabo Branco?" (41 s)**: Jefferson na praia. Gancho 0338 ("imagina morar nesse lugar…"), 0307 da pasta Erros cortado antes do "patrão"
+     ("não é só obra… qualidade de vida, tranquilidade, valorização") com mar/coqueiros do 0337, e 0347 ("o bairro que mais valoriza… me segue, fala comigo, manda um direct").
+  2. **"A melhor parte de morar no Cabo Branco" (27 s)**: take único da dupla (0336) coberto com rooftop com mar, fachada e cartelado do lazer (renders oficiais); CTA WhatsApp. Bom também para anúncio.
+  Scripts `cabobranco.py` e `dupla.py` no kit privado.
