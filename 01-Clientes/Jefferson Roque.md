@@ -79,3 +79,16 @@ atualizado: 2026-12-21
   fachada no "Cabo Branco?", cartelado dos apartamentos (living, suíte, varanda) nas plantas, rooftop com vista para o mar, cartelado do lazer (piscina, academia, quadra, pet place)
   e fachada/acesso atrás da logo no final; selo "Imagens ilustrativas" em todo render. Entregue no chat; aguardando aprovação (só então sobe no Drive privado).
   Script `maquete_resort_v2.py` + `falas_maquete_resort.json` no kit privado. Planta humanizada do pavimento inteiro não serve no vertical (fica ilegível).
+
+## Inventário das gravações (02/01/2027)
+Pasta compartilhada `1K9mbFev…`: VD 1, VD2, VD extra, Vd3, Maquete, Erros (+ Erros 2), Bastidor (+ LM, que é da LM Stay Decor).
+- **Já editado**: Vd3 + Maquete → Reels "Vicenzo Residencial" e "Resort no Cabo Branco"; Erros + Bastidor → "Erros de gravação".
+- **Falta editar (4 Reels)**:
+  1. **"Cabo Branco" na orla** (VD 1): 0309 visual, 0310 morar e investir, 0313 opção ideal, 0318/0320 Lisieux (qualidade de vida), 0322 projeto exclusivo,
+     DJI_105831 (2 e 3 quartos), DJI_110018 (tabela), 0330 CTA da dupla. Dá para reforçar com os bons takes que estão na pasta Erros (0307, 0308, 0312, 0319, 0321, 0335).
+  2. **Dupla, take único** (VD 1/VD2 0336, 25 s): "Sabe qual é a melhor parte de morar no Cabo Branco?" → Reels curto com b-roll.
+  3. **"Paraíso na sua porta"** (VD extra 0339 + gancho 0338): Jefferson na praia com coco, preço e CTA.
+  4. **"Por que o Cabo Branco valoriza"** (VD extra 0346 Lisieux + 0347 Jefferson "concordo com a Lisie").
+  - Opcional: versão solo do Jefferson no stand com os takes bons de Erros 2 (0374/DJI_124536, 0389, 0391, 0405).
+- **Organização**: duplicados em Vd3 (0392×4, 0390/0396/0400/0402/0403 ×2), Maquete (0398×2), 0336 em VD 1 e VD2, 0305/0344 em Bastidor e Erros;
+  takes bons misturados com erros na pasta Erros; Bastidor mistura brutos com 2 vídeos já editados (ACFBF380, CF47CDBC). O conector não pode mover esses arquivos.
