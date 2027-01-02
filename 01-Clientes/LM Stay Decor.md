@@ -193,6 +193,7 @@ atualizado: 2026-12-18
 - 2026-12-28 — **Post de Ano Novo (feed 4:5, 4320x5400)**: no estilo creme e dourado do Natal, mas com layout editorial novo: logo no canto, "Feliz Ano Novo" alinhado à esquerda, fogos dourados em traço fino, "2027" gigante em dourado na base. Mensagem "Que 2027 traga novos começos, casas cheias e muitas conquistas." Entregue no chat.
 - 2026-12-28 — **Stories de Ano Novo, versão "meia-noite" (9:16, 4320x7680)**: layout novo, com fundo chocolate, relógio dourado marcando meia-noite, fogos em traço fino, "À meia-noite, um novo capítulo", "Feliz Ano Novo" e 2027 espaçado. Entregue no chat.
 - 2026-12-31 — **Stories de Ano Novo (meia-noite) ajustado**: tirada a assinatura "Equipe LM Stay Decor" e logo LM maior (172 px na base 1080). 8K no chat.
+- 2027-01-02 — **Alta Garden pôr do sol v2 (34 s)**: refeito como postal de fim de tarde. Tem fusões de 0,7 s entre 8 cenas da cobertura (mármore revela o mar, plantas e orla, vaso dourado, mesa bistrô, lareira, jardim, letreiro, mar), frases em serifa itálica ("O fim de tarde tem outro ritmo aqui." até "Seu próximo pôr do sol pode ser daqui."), trilha chill original de 96 BPM e assinatura LM. Entregue no chat.
 ## Vídeos (Fábrica)
 - 2026-12-18 — LM – Gestão de Flats JP v4 (44 s) — aprovada — chat + Drive (pasta LM).
 - 2026-12-18 — LM – Investimento em Flats JP (45 s) — chat + Drive (pasta LM).
