@@ -132,6 +132,28 @@ const Win: React.FC<{id: string; d: number; label?: string; cut?: number; cap?: 
     </AbsoluteFill>
   );
 };
+// mosaico de bastidores das aulas, só com a trilha
+const Mosaic: React.FC<{d: number}> = ({d}) => {
+  const f = useCurrentFrame();
+  const M = [['C2', 0, 0, 0.2], ['D', 1, 0, 0.6], ['F', 0, 1, 0.3], ['J2', 1, 1, 0.1]] as const;
+  const z = interpolate(f, [0, d], [1, 1.05], cl);
+  return (
+    <AbsoluteFill style={{background: C.deep}}>
+      <AbsoluteFill style={{filter: 'blur(40px) brightness(.55)', transform: 'scale(1.3)'}}>
+        <OffthreadVideo src={src('c/C2.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+      </AbsoluteFill>
+      {M.map(([id, cx, cy, off], i) => {
+        const a = i * 4; const o = r(f, a, a + 10, 0, 1); const y = r(f, a, a + 16, 60, 0);
+        return (
+          <div key={id} style={{position: 'absolute', left: 60 + cx * 490, top: 290 + cy * 545, width: 470, height: 525, borderRadius: 22, overflow: 'hidden', opacity: o,
+            transform: `translateY(${y}px) scale(${z})`, boxShadow: '0 30px 70px rgba(0,0,0,.55), 0 0 0 1.5px rgba(235,225,191,.5)'}}>
+            <OffthreadVideo src={src(`c/${id}.mp4`)} muted startFrom={Math.round(off * 30)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+          </div>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
 const Aula: React.FC<{d: number}> = ({d}) => {
   const f = useCurrentFrame();
   const s = r(f, 0, 18, 0.94, 1); const z = interpolate(f, [0, d], [1, 1.05], cl);
@@ -358,7 +380,7 @@ const SH: Sh[] = [
     <Kicker t="UM ANO A BORDO" f0={6} y={1150} /><Line t="uma retrospectiva" f0={14} y={1196} size={62} italic color={C.areia} /></>},
   // I · A BORDO
   {a: 8, b: 10, el: d => <><Photo id="p17" d={d} pos="50% 30%" z0={1.1} z1={1.02} /><Veil /></>},
-  {a: 10, b: 14, el: d => <><Clip id="R1" d={d} vol={0.25} z0={1.08} z1={1.0} /><Veil from={60} k={.5} /></>},
+  {a: 10, b: 14, el: d => <><Clip id="R1" d={d} vol={0} z0={1.08} z1={1.0} /><Veil from={60} k={.5} /></>},
   {a: 14, b: 16, el: d => <Photo id="p15" d={d} pos="50% 30%" x0={-20} x1={20} />},
   {a: 16, b: 18, el: d => <><Photo id="p20" d={d} pos="40% 40%" /><Veil /><Line t="Antes da sala de aula," f0={4} y={1420} size={64} /></>},
   {a: 18, b: 20, el: d => <><Photo id="p19" d={d} pos="50% 30%" z0={1.12} z1={1.04} /><Veil /><Line t="Antes da sala de aula," f0={-60} y={1420} size={64} /><Line t="12 anos no mar." f0={2} y={1500} size={72} italic color={C.areia} /></>},
@@ -386,7 +408,7 @@ const SH: Sh[] = [
   {a: 72, b: 76, el: d => <><Clip id="M" d={d} vol={0.1} dim={.45} /><Veil from={20} k={.7} />
     <Line t="2027 já começou," f0={-60} y={720} size={96} italic /><Punch t="COM TUDO." y={860} /></>},
   {a: 76, b: 80, el: d => <ReelCards d={d} />},
-  {a: 80, b: 84, el: d => <><Win id="N" d={d} cap={false} />
+  {a: 80, b: 84, el: d => <><Mosaic d={d} />
     <Line t="Aguarde:" f0={6} y={1450} size={74} /><Line t="um ano de realizações." f0={18} y={1536} size={70} italic color={C.areia} /></>},
 ];
 export const R3END = bf(88) + 120;
